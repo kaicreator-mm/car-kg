@@ -1,0 +1,68 @@
+book_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd
+drive_file_id: 1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd
+title: 汽车转向悬架制动系统使用与维修问答（齐志鹏、洪湘主编，金盾出版社 2006）
+edition: null
+isbn: null
+publication_year: 2006
+source_sha256: d0f59e9ae85e3492170d5f2fa7b8f5b053bcbb9393a6d29b346fd1ee62072612
+pdf_page_count: 425
+rights:
+  source_access_basis: authorized Drive OAuth listing + local download
+  processing_allowed: LOCAL_ONLY_CONFIRMED
+  external_api_allowed: false
+  redistribution_allowed: UNKNOWN
+  rights_status: UNKNOWN
+  rights_evidence: no formal rights review yet; mirror-name markers checked where
+    present
+genre_route: chassis-qa-scanned-srs
+book_status: BOOK_IN_PROGRESS
+book_completed: false
+pilot_scope:
+- chapter_id: c01q0104
+  label: 第1章 Q1-Q3 带安全气囊转向盘拆装与注意事项（Q4 越界待下批）
+  pdf_pages_range:
+  - 15
+  - 22
+  printed_pages:
+  - 章首
+  - '8'
+- chapter_id: c01q04b
+  label: 第1章 Q4-Q6 不可调角度转向柱的拆卸与安装（图1-15）、可坍塌式转向柱的检查（图1-16~1-19）
+  pdf_pages_range:
+  - 23
+  - 25
+  printed_pages:
+  - '9'
+  - '11'
+- chapter_id: c01q07
+  label: 第1章 Q7 可调角度转向柱如何拆卸：设计差异、17 步拆卸序列（图1-20~1-23 分解图及图注引件，工序图 1-24~1-33；收尾配图 1-34
+    在 pdf 31 上半页）
+  pdf_pages_range:
+  - 26
+  - 30
+  printed_pages:
+  - '12'
+  - '16'
+- chapter_id: c01q08up
+  label: 第1章 Q8-Q10 可调角度转向柱的零件检查、安装、转向盘安装（含螺旋电缆与气囊控制单元，图1-35~1-46）+ Q11 转向柱故障诊断：表
+    1-1（自动变速）
+  pdf_pages_range:
+  - 31
+  - 36
+  printed_pages:
+  - '17'
+  - '22'
+page_offset_printed_minus_pdfindex: 14
+historical_artifacts: null
+graph_revision: 4
+review_status: GENERATED_REVIEW_PENDING
+markdown_layer: md-books/1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd.md (425p OCR, permanent)
+rights_gate:
+  gate: PASS
+  threshold: 25
+  flagged: 0
+  max_run: 23
+  corpus_source: markdown (OCR, approximate)
+  applied_rewrites: 23
+  skipped_rewrites: 0
+  note: 'OCR corpus: measured overlap is a lower bound (OCR errors break runs)'

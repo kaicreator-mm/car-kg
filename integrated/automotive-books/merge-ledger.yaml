@@ -1,0 +1,393 @@
+merged_at_utc: '2026-11-30T02:05:55+00:00'
+writer: zcode-main-session:global-integrator (single-writer queue)
+inputs:
+- book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  graph_revision: 6
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 300
+    pages_processed: 49
+    pages_blocked: 251
+    assets_total: 75
+    assets_processed: 67
+    sections_total: 6
+    sections_closed: 6
+  claims: 977
+  entities: 472
+  edges: 497
+  evidence: 247
+  graph_sha256: 6febbaac603423a3763e68e58feb5f50b8dc12987d7bd5d4c82e21440cb0e087
+- book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  graph_revision: 8
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 206
+    pages_processed: 47
+    pages_blocked: 159
+    assets_total: 61
+    assets_processed: 55
+    sections_total: 8
+    sections_closed: 8
+  claims: 817
+  entities: 554
+  edges: 577
+  evidence: 119
+  graph_sha256: c5815fc1cd4689639e6cd9f3d2357380ce2bbdd7c031781b929494b5f7a0723f
+- book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 53
+    pages_processed: 7
+    pages_blocked: 46
+    assets_total: 12
+    assets_processed: 6
+    sections_total: 2
+    sections_closed: 2
+  claims: 208
+  entities: 156
+  edges: 244
+  evidence: 25
+  graph_sha256: a84cc53a63297b8da8718d6f6fd69b729c437d3699b6de06a7d4e34dccb65dd4
+- book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 259
+    pages_processed: 14
+    pages_blocked: 245
+    assets_total: 16
+    assets_processed: 15
+    sections_total: 2
+    sections_closed: 2
+  claims: 266
+  entities: 99
+  edges: 72
+  evidence: 51
+  graph_sha256: 01b906f00b7803736fd4b321d4337ce3d39d4f5c22cd7d7ad544002faa4f1c98
+- book_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 109
+    pages_processed: 18
+    pages_blocked: 91
+    assets_total: 6
+    assets_processed: 6
+    sections_total: 2
+    sections_closed: 2
+  claims: 105
+  entities: 77
+  edges: 81
+  evidence: 25
+  graph_sha256: 5432651f2c18591ab723802b60eaed8e4e2f81f503f4e556bf7023c50380b6fb
+- book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  graph_revision: 3
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 299
+    pages_processed: 28
+    pages_blocked: 271
+    assets_total: 33
+    assets_processed: 33
+    sections_total: 3
+    sections_closed: 3
+  claims: 850
+  entities: 446
+  edges: 648
+  evidence: 81
+  graph_sha256: 44733e38bc8c47ba4f916a619dfb75da69895fe31fd01c98513a1b784c7e7102
+- book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  graph_revision: 5
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 404
+    pages_processed: 42
+    pages_blocked: 362
+    assets_total: 35
+    assets_processed: 35
+    sections_total: 5
+    sections_closed: 5
+  claims: 530
+  entities: 164
+  edges: 199
+  evidence: 189
+  graph_sha256: d938d969cab9dd3e64e6d31f9429b72266bff719a41243323b71a57daf43e1a1
+- book_id: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B
+  graph_revision: 1
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 278
+    pages_processed: 14
+    pages_blocked: 264
+    assets_total: 19
+    assets_processed: 19
+    sections_total: 1
+    sections_closed: 1
+  claims: 37
+  entities: 20
+  edges: 9
+  evidence: 22
+  graph_sha256: 50ba417589ea7560c7570036ed0358eba24bb2bec8087c8148c6063bc4019d9d
+- book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  graph_revision: 5
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 303
+    pages_processed: 39
+    pages_blocked: 264
+    assets_total: 60
+    assets_processed: 49
+    sections_total: 5
+    sections_closed: 5
+  claims: 406
+  entities: 197
+  edges: 99
+  evidence: 158
+  graph_sha256: 92b32bf7effd897d7596f74c83b0aa5fe363b0a3f134e39723d1d1c487ab3943
+- book_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 277
+    pages_processed: 22
+    pages_blocked: 255
+    assets_total: 34
+    assets_processed: 34
+    sections_total: 2
+    sections_closed: 2
+  claims: 243
+  entities: 101
+  edges: 41
+  evidence: 121
+  graph_sha256: 09c5484c39fb5854870de49158f43577bc36c6fb924fbcb34ff5c8df26e9143b
+- book_id: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3
+  graph_revision: 1
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 306
+    pages_processed: 7
+    pages_blocked: 299
+    assets_total: 7
+    assets_processed: 6
+    sections_total: 1
+    sections_closed: 1
+  claims: 36
+  entities: 26
+  edges: 17
+  evidence: 11
+  graph_sha256: 2679c0ac52b5bdaa946f7359d7fcf7a19f5c69fb2523800524770d0e31bc3103
+- book_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 404
+    pages_processed: 19
+    pages_blocked: 385
+    assets_total: 5
+    assets_processed: 5
+    sections_total: 2
+    sections_closed: 2
+  claims: 325
+  entities: 98
+  edges: 100
+  evidence: 87
+  graph_sha256: d87b9719d83d3cc19fcf6862b1f4810623a24a1067c8b86db3de1abe443cbf4e
+- book_id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 329
+    pages_processed: 13
+    pages_blocked: 316
+    assets_total: 15
+    assets_processed: 11
+    sections_total: 2
+    sections_closed: 2
+  claims: 217
+  entities: 127
+  edges: 106
+  evidence: 74
+  graph_sha256: be5884c555f91a6b1494348ef305c051e4726d4a7a2f731cf07b02f465c8cc43
+- book_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd
+  graph_revision: 4
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 425
+    pages_processed: 26
+    pages_blocked: 399
+    assets_total: 53
+    assets_processed: 40
+    sections_total: 4
+    sections_closed: 4
+  claims: 298
+  entities: 165
+  edges: 124
+  evidence: 56
+  graph_sha256: 5e09d3f90dba84d018064cfef25c7b5bba95256097fbf98881038e2777c92e4d
+- book_id: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 130
+    pages_processed: 17
+    pages_blocked: 113
+    assets_total: 33
+    assets_processed: 31
+    sections_total: 2
+    sections_closed: 2
+  claims: 219
+  entities: 114
+  edges: 172
+  evidence: 42
+  graph_sha256: 57087802084e89eb36b4201bdcfc85de781e0a8f4487e68080e82f63312bfb70
+- book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  graph_revision: 3
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 290
+    pages_processed: 19
+    pages_blocked: 271
+    assets_total: 17
+    assets_processed: 15
+    sections_total: 3
+    sections_closed: 3
+  claims: 257
+  entities: 150
+  edges: 145
+  evidence: 53
+  graph_sha256: 483f684df4a2968cd02deb4c63c4181e6350b6909893244db72bed4166d94ae9
+- book_id: book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 68
+    pages_processed: 8
+    pages_blocked: 60
+    assets_total: 2
+    assets_processed: 0
+    sections_total: 2
+    sections_closed: 2
+  claims: 193
+  entities: 121
+  edges: 111
+  evidence: 29
+  graph_sha256: ee77c3d335999cb4b00fadee4be97365bdaab5f8b8def048406bdfeeb39156cb
+- book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  graph_revision: 3
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 366
+    pages_processed: 21
+    pages_blocked: 345
+    assets_total: 36
+    assets_processed: 36
+    sections_total: 3
+    sections_closed: 3
+  claims: 786
+  entities: 345
+  edges: 291
+  evidence: 104
+  graph_sha256: ebb126a843d8f943ee22c0d925755644c82a5a91f35afeccbd6a26a72859a141
+- book_id: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN
+  graph_revision: 3
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 198
+    pages_processed: 16
+    pages_blocked: 182
+    assets_total: 31
+    assets_processed: 29
+    sections_total: 3
+    sections_closed: 3
+  claims: 357
+  entities: 190
+  edges: 169
+  evidence: 59
+  graph_sha256: 45bd38bf32e073a5ff3ef1d4ee39736ccc52afeaac27a2f65ca6dd6c42ac243d
+master:
+  books: 19
+  entities: 3622
+  claims: 7127
+  edges: 3702
+  evidence: 1553
+  alignment_candidates: 109
+merge_status: PROVISIONAL_NO_ENTITY_COLLAPSE
+expected_base_head: 847043ccad54b7170c19529817733ec938f58969
+rights_gate_this_round:
+  17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:
+    gate: PASS
+    flagged: 0
+    corpus: pdf text-layer dump
+  15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:
+    gate: PASS
+    flagged: 0
+    corpus: pdf text-layer dump
+  144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:
+    gate: PASS
+    flagged: 0
+    corpus: pdf text-layer dump
+  1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:
+    gate: PASS
+    flagged: 0
+    corpus: pdf text-layer dump
+  1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:
+    gate: PASS
+    flagged: 0
+    corpus: pdf text-layer dump
+  1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1wtxnL2CnwTklePxerazLQICo9-lrxzj3:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  197fgux-sQ8YPhRkInFu0ojbah88W_plL:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:
+    gate: PASS
+    flagged: 0
+    corpus: vision transcription, 8 pages, compared in simplified script
+  1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
+  1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)

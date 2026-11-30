@@ -1,0 +1,523 @@
+# QA report — book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY (revision 2)
+
+- Scope: lab11, lab11b; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 19/404 processed (blocked/pending 385 honestly PENDING in ledger).
+- Assets: 5/5 INTERPRETED_SCOPED.
+- Claims: 325 total = 325 book-direct + 0 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 87; every direct claim carries matching-kind evidence registered in page ledger.
+- Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
+- External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
+
+## Normalization notes (single-writer integrator)
+
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0001: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0002: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0003: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0004: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0005: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0006: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0007: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0008: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0009: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0010: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0011: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0012: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0013: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0014: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0015: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0016: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0017: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0018: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0019: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0020: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0021: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0022: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0023: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0024: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0025: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0026: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0027: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0028: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0029: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0030: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0031: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0032: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0033: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0034: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0035: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0036: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0037: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0038: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0039: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0040: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0041: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0042: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0043: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0044: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0045: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0046: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0047: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0048: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0049: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0050: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0051: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0052: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0053: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0054: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0055: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0056: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0057: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0058: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0059: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0060: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0061: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0062: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0063: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0064: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0065: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0066: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0067: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0068: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0069: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0070: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0071: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0072: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0073: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0074: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0075: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0076: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0077: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0078: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0079: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0080: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0081: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0082: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0083: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0084: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0085: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0086: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0087: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0088: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0089: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0090: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0091: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0092: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0093: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0094: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0095: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0096: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0097: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0098: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0099: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0100: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0101: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0102: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0103: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0104: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0105: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0106: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0107: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0108: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0109: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0110: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0111: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0112: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0113: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0114: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0115: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0116: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0117: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0118: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0119: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0120: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0121: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0122: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0123: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0124: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0125: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0126: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0127: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0128: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0129: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0130: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0131: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0132: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0133: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0134: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0135: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0136: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0137: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0138: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0139: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0140: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0141: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0142: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0143: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0144: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0145: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0146: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0147: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0148: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0149: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0150: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0151: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0152: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0153: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0154: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0155: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0156: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0157: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0158: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0159: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0160: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0161: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0162: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0163: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0164: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0165: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0166: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0167: statement missing -> backfilled from value
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0168: statement missing -> backfilled from value
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k01 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0202 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0203 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k04 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0204 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k05 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0205 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k06 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k07 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0207 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k08 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0208 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k09 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0209 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k10 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k11 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k12 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0212 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k13 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0213 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k14 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0214 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k15 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0215 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k16 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0216 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k17 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0217 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k18 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0218 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k19 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0219 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k20 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0220 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k21 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0221 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k22 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0222 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k23 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0223 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k24 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0224 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k25 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0225 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k26 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0226 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k27 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0227 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k28 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0228 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k29 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0229 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k30 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0230 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k31 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0231 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k32 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0232 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k33 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0233 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k34 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0234 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k35 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0235 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k36 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k37 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k38 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0238 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k39 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0239 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k40 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0240 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k41 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0241 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k42 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0242 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k43 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0243 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k44 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0244 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k45 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0245 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k46 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0246 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k47 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0247 (cross-chapter id dedup, chapter serial 2)
+- entity book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k48 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0248 (cross-chapter id dedup, chapter serial 2)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0001: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0001: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0002: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0002: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0003: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0003: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0004: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0004: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0005: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0005: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0006: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0006: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0007: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0007: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0008: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0009: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0009: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0010: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0010: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0011: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0011: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0012: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0012: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0013: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0013: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0014: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0014: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0015: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0015: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0016: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0016: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0017: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0017: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0018: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0018: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0019: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0020: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0020: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0021: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0021: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0022: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0022: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0023: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0023: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0024: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0024: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0025: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0025: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0026: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0026: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0027: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0027: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0028: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0028: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0029: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0030: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0030: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0031: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0031: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0032: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0032: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0033: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0033: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0034: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0034: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0035: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0035: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0036: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0036: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0037: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0037: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0038: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0038: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0039: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0039: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0040: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0040: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0041: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0041: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0042: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0042: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0043: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0043: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0044: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0044: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0045: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0045: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0046: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0047: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0048: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0049: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0050: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0051: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0052: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0053: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0054: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0055: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0056: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0057: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0058: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0059: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0060: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0061: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0061: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0062: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0062: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0063: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0063: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0064: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0064: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0065: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0065: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0066: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0066: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0067: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0067: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0068: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0068: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0069: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0069: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0070: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0070: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0071: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0071: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0072: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0072: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0073: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0073: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0074: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0074: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0075: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0076: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0077: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0078: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0079: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0080: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0081: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0082: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0083: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0084: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0085: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0086: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0087: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0087: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0088: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0088: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0089: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0089: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0090: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0090: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0091: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0091: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0092: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0092: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0093: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0093: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0094: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0094: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0095: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0095: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0096: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0096: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0097: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0097: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0098: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0098: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0099: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0099: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0100: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0101: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0102: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0103: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0104: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0104: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0105: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0105: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0106: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0106: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0107: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0107: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0108: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0108: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0109: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0109: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0110: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0110: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0111: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0111: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0112: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0112: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0113: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0114: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0115: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0115: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0116: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0116: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0117: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0117: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0118: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0119: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0120: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0120: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0121: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0121: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0122: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0122: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0123: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0123: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0124: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0125: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0125: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0126: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0126: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0127: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0127: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0128: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0128: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0129: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0129: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0130: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0130: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0131: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0131: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0132: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0132: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0133: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0133: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0134: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0134: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0135: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0136: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0136: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0137: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0137: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0138: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0138: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0139: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0139: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0140: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0140: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0141: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0141: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0142: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0143: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0143: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0144: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0144: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0145: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0145: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0146: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0146: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0147: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0147: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0148: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0148: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0149: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0150: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0150: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0151: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0151: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0152: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0152: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0153: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0153: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0154: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0155: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0155: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0156: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0156: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0157: string applicability moved to conditions (not a vehicle tuple)
+- claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0157: no object and no value -> value set to the statement text (honest duplicate)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0001 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0086 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0002 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0087 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0003 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0088 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0004 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0089 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0005 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0090 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0006 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0091 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0007 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0092 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0008 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0093 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0009 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0094 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0010 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0095 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0011 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0096 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0012 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0097 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0013 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0098 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0014 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0099 (cross-chapter id dedup)
+- edge book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0015 -> book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0100 (cross-chapter id dedup)
+
+## Residual risks / unfinished
+- Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
+- 实训1.2 的 (9) 安装分电器只抽到第 1 步（找一缸压缩上止点），后续在 pdf 76 起
+- pdf 68 装配流程未在本页标注机型，其点火次序 1-5-3-6-2-4 的适用范围留空
+- OCR 漏步两处（pdf 72、75）已按页面图像补齐，并在对应 claim 的 unknowns 注明
+- p58 为 1.9.6 尾页（边界登记未抽取）
+- pdf 76 起、其余章节 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (798 fields checked against markdown (OCR, approximate)).

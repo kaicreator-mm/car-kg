@@ -1,0 +1,102 @@
+book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+drive_file_id: 15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+title: 汽车简单维修百问百答（第2版）
+edition: 第2版
+isbn: null
+publication_year: null
+source_sha256: 986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60
+pdf_page_count: 206
+rights:
+  source_access_basis: authorized Drive OAuth listing + local download
+  processing_allowed: LOCAL_ONLY_CONFIRMED
+  external_api_allowed: false
+  redistribution_allowed: UNKNOWN
+  rights_status: UNKNOWN
+  rights_evidence: no formal rights review yet; mirror-name markers checked where
+    present
+genre_route: repair-qa
+book_status: BOOK_IN_PROGRESS
+book_completed: false
+pilot_scope:
+- chapter_id: c01q0509
+  label: 第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）
+  pdf_pages_range:
+  - 16
+  - 22
+  printed_pages:
+  - '6'
+  - '12'
+- chapter_id: c01q1014
+  label: 第一篇 基础知识篇 Q10-Q14（传动系组成、离合器结构、离合器气压助力/液压操作机构、长安微型三轴式变速器）
+  pdf_pages_range:
+  - 23
+  - 29
+  printed_pages:
+  - '13'
+  - '19'
+- chapter_id: c01q1417
+  label: 第一篇 基础知识篇 图1-20 图注后半（编号 27-61）+ Q15 万向传动装置 + Q16 驱动桥 + Q17 转向系统（图1-21 至图1-24）
+  pdf_pages_range:
+  - 30
+  - 35
+  printed_pages:
+  - '20'
+  - '25'
+- chapter_id: c01q18up
+  label: 第一篇 基础知识篇 Q18 东风 EQ1118GA 主减速器与差速器 + Q19/Q20 五菱微型车前、后悬架 + Q21 制动系统组成与 EQ2102
+    排气制动（图1-25 至图1-29）
+  pdf_pages_range:
+  - 35
+  - 40
+  printed_pages:
+  - '25'
+  - '30'
+- chapter_id: c01q22up
+  label: 第一篇 基础知识篇 图1-30 东风 EQ2102 排气制动系统电路图 + Q22 五菱微型车 ABS 组成及部件功能（图1-31）+ Q23 蓄电池的组成及功用（图1-32）——第一篇至此完
+  pdf_pages_range:
+  - 41
+  - 43
+  printed_pages:
+  - '31'
+  - '33'
+- chapter_id: c02q01up
+  label: 第二篇 使用维修篇 Q1 如何检修气缸的圆度、圆柱度误差（测量位置、量具与步骤 1)-8)、注意事项、读数方法、表 2-1；图 2-1~2-9）——答案在
+    pdf 49 末截断，第 (5) 条修理尺寸计算公式由下一章接续
+  pdf_pages_range:
+  - 44
+  - 49
+  printed_pages:
+  - '34'
+  - '39'
+- chapter_id: c02q01c
+  label: 第二篇 Q1 收尾（气缸修理尺寸与镗削量计算公式、修理级数）+ Q2 选配与检修活塞 + Q3 检修连杆 + Q4 选配活塞销与连杆衬套（图 2-10~2-13）
+  pdf_pages_range:
+  - 50
+  - 55
+  printed_pages:
+  - '40'
+  - '45'
+- chapter_id: c02q05up
+  label: 第二篇 Q5 如何刮配连杆轴瓦 + Q6 选配、安装活塞环及测量“三隙”（弹力、漏光度、端隙、侧隙、背隙；图 2-14~2-17）+ Q7 活塞与缸壁间隙的测量（图
+    2-18）+ Q8 如何选配轴承（1-5 条；图 2-19；第 5 条末句在 pdf 61 截断）
+  pdf_pages_range:
+  - 55
+  - 61
+  printed_pages:
+  - '45'
+  - '51'
+page_offset_printed_minus_pdfindex: 10
+historical_artifacts: '#60 lane-4 M01-M03 TOC-only candidates exist (MODEL_GENERATED_UNVERIFIED);
+  not reused as body evidence; separate historical path preserved'
+graph_revision: 8
+review_status: GENERATED_REVIEW_PENDING
+markdown_layer: md-books/15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y.md (206p text layer, permanent)
+rights_gate:
+  gate: PASS
+  threshold: 25
+  flagged: 0
+  max_run: 23
+  corpus_source: pdf text-layer dump
+  applied_rewrites: 21
+  skipped_rewrites: 0
+  note: null

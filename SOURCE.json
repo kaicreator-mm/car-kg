@@ -1,0 +1,16 @@
+{
+  "source_repo": "kaicreator-mm/kg-data",
+  "source_commit": "ffe588bb1db292ebeabec24890555ec916aacc54",
+  "target_repo": "kaicreator-mm/car-kg",
+  "generated_utc": "2026-11-30T02:51:51+00:00",
+  "books_with_graphs": 19,
+  "master_claims": 7127,
+  "master_entities": 3622,
+  "book_claims_total": 7127,
+  "pages_processed": "426/5004",
+  "books_never_started": 745,
+  "blocked_books": 1,
+  "all_claims_qualification": "EXTRACTED_UNCHECKED",
+  "independent_review": "NOT_RUN",
+  "contains_source_pdfs_or_page_images": false
+}

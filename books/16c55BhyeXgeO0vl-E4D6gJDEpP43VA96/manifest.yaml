@@ -1,0 +1,59 @@
+book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+drive_file_id: 16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+title: 汽车防抱死制动系统（ABS）结构与使用维护（田沛然、陈丙辰编著）
+edition: null
+isbn: null
+publication_year: null
+source_sha256: ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24
+pdf_page_count: 290
+rights:
+  source_access_basis: authorized Drive OAuth listing + local download
+  processing_allowed: LOCAL_ONLY_CONFIRMED
+  external_api_allowed: false
+  redistribution_allowed: UNKNOWN
+  rights_status: UNKNOWN
+  rights_evidence: no formal rights review yet; mirror-name markers checked where
+    present
+genre_route: abs-brake-specialist
+book_status: BOOK_IN_PROGRESS
+book_completed: false
+pilot_scope:
+- chapter_id: c02s1s2a
+  label: 第二章 第一节 车轮速度传感器 + 第二节 制动压力调节器功用与类型
+  pdf_pages_range:
+  - 38
+  - 43
+  printed_pages:
+  - null
+  - null
+- chapter_id: c02b
+  label: 第二章（续）整体式压力调节器分解图（图2-9）、表2-1、供能装置（电动液压泵、蓄压器、压力控制/警告开关、限压阀、储液箱与液位开关）、电磁阀功用与类型（图2-10~2-13）
+  pdf_pages_range:
+  - 44
+  - 49
+  printed_pages:
+  - '34'
+  - '39'
+- chapter_id: c03a
+  label: 第二章（续）电磁阀：二位二通（常开/常闭）、三位三通（图2-14，增压/保压/减压）、二位三通（图2-15）、电磁阀体、主电磁阀；四、组合式液压制动压力调节器的结构特点（图2-16，未完）
+  pdf_pages_range:
+  - 50
+  - 55
+  printed_pages:
+  - '40'
+  - '45'
+page_offset_printed_minus_pdfindex: 10
+historical_artifacts: null
+graph_revision: 3
+review_status: GENERATED_REVIEW_PENDING
+markdown_layer: md-books/16c55BhyeXgeO0vl-E4D6gJDEpP43VA96.md (290p OCR, 0 failed,
+  permanent)
+rights_gate:
+  gate: PASS
+  threshold: 25
+  flagged: 0
+  max_run: 24
+  corpus_source: markdown (OCR, approximate)
+  applied_rewrites: 26
+  skipped_rewrites: 0
+  note: 'OCR corpus: measured overlap is a lower bound (OCR errors break runs)'

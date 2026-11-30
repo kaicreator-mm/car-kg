@@ -1,0 +1,1642 @@
+# Automotive book knowledge (canonical-derived)
+
+Source: `book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y`
+
+Review: `GENERATED_REVIEW_PENDING`
+
+This is an original summary, not a reproduction of source text; scope and evidence follow each claim.
+
+- **has_component**: 书中说明起动系统主要由起动机等组成（Q5 正文列出四个主要组成部件之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1.  
+- **has_component**: 书中说明起动系统主要由起动机继电器等组成（Q5 正文列出四个主要组成部件之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1.  
+- **has_component**: 书中说明起动系统主要由点火开关等组成（Q5 正文列出四个主要组成部件之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1.  
+- **has_component**: 书中说明起动系统主要由蓄电池等组成（Q5 正文列出四个主要组成部件之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1.  
+- **performs_function**: Q5 正文给出起动系统的功用：把蓄电池电能转化为机械能，经飞轮齿圈带动发动机由静止进入自行运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1.  
+- **has_component**: 图1-6 中起动机内部标出吸拉线圈（与保持线圈共同构成电磁开关线圈部分）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e2.  
+- **has_component**: 图1-6 中起动机内部标出保持线圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e2.  
+- **has_component**: 图1-6 中起动机输出侧标出单向离合器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e2.  
+- **has_component**: 图1-6 中起动机标出拨叉（经支点拨动单向离合器一侧）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e2.  
+- **has_component**: 图1-6 中起动机标出电枢与磁场绕组（电动机本体部分）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e2.  
+- **realizes_mechanism**: 图1-6 示意起动系统的组成及工作原理：控制回路各元件与起动机端子的连接关系，以及电磁开关经拨叉驱动单向离合器的内部传动链。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e2.  
+- **associated_with**: 图1-6 起动控制回路中串有空档起动开关（MT/AT 触点），正文的组成文字未单独列出该部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e2.  
+- **part_of**: Q6 正文称点火系统是汽油发动机上的重要组成部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e3.  
+- **has_component**: Q6 正文列出点火系统主要组成部件之一：点火线圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e3.  
+- **has_component**: Q6 正文列出点火系统主要组成部件之一：火花塞（图1-7 编号6 亦示出）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e3.  
+- **has_component**: Q6 正文列出点火系统主要组成部件之一：高压线；图1-7 编号1 对应部件名为点火高压线。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e3.  
+- **has_component**: Q6 正文泛称点火系统含传感器；图1-7 具体示出爆燃传感器1（编号10）与爆燃传感器2（编号8）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p17:e1.  
+- **has_component**: 图1-7 编号14 示出点火系统组成中的霍尔传感器（正文仅泛称传感器，未点名霍尔传感器）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p17:e1.  
+- **affects**: Q6 正文给出点火系统工作性能与发动机动力性、环保性、经济性的直接影响关系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e3.  
+- **realizes_mechanism**: Q6 正文给出点火系统工作机理：低压12V 升压为15000～30000V、高压电引入燃烧室、火花塞跳火并按工作循环与点火顺序逐缸点燃。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e3.  
+- **has_component**: 图1-7 以编号爆炸图登记点火系统组成部件（含功能件与插头、紧固件、垫片、隔板等安装件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p17:e1.  
+- **performs_function**: Q7 正文给出燃油供给系统功用：按工况定量供给可燃混合气或雾状燃料，燃烧后把热能转化为机械能；供什么介质随机型而异。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p17:e2.  
+- **has_component**: 图1-8 与图1-9 均示出燃油供给系统中的燃油箱（图1-9 编号19 称油箱）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e2.  
+- **has_component**: 图1-8 示出燃油供给系统中的电动燃油泵（置于燃油箱内）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1.  
+- **has_component**: 图1-8 供油管路中示出燃油滤清器（图1-9 编号24 亦列为燃油箱附属件之一）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e2.  
+- **has_component**: 图1-8 示出燃油分配管（各缸喷油器装于其上）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1.  
+- **has_component**: 图1-8 示出燃油分配管下方的4只喷油器（雾状喷射部位）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1.  
+- **has_component**: 图1-8 示出油压调节器（带回油口）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1.  
+- **realizes_mechanism**: 图1-8 示意燃油供给系统的供油-回油路线：从燃油箱内电动燃油泵到喷油器喷射，油压调节器带回油。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1.  
+- **has_component**: 图1-9 以编号爆炸图登记燃油箱及其附属件（加油/通气/回油/供油/泵与油量表传感器/安装紧固件等）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e2.  
+- **part_of**: 图1-9 编号5 的重力阀属燃油箱附属件（通气管一侧）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e2.  
+- **has_component**: 图1-10 以编号图登记活性炭罐装置的组成部件（罐体、电磁阀、节气门体接口、通风管与安装件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e1.  
+- **part_of**: 图1-10 编号7 的活性炭罐是活性炭罐装置的主体部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e1.  
+- **part_of**: 图1-10 编号4 的活性炭罐电磁阀是活性炭罐装置的组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e1.  
+- **associated_with**: 图1-10 编号9 通风管接燃油箱重力阀，把活性炭罐装置与燃油箱通气侧连通。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e1.  
+- **part_of**: Q7 正文称燃油供给系统（与电子控制系统）的组成如图1-8、图1-9和图1-10所示，活性炭罐装置（图1-10）在该组图之内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p17:e2.  
+- **performs_function**: Q7 电控释文段给出电子控制系统功用：按工况定最佳控制方案并执行，含故障自诊断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
+- **has_component**: 书中说明电控系统由3大环节构成——传感器、电子控制器（ECU）以及执行器；本条指其中的传感器环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
+- **has_component**: 书中说明电控系统由3大环节构成——传感器、电子控制器（ECU）以及执行器；本条指其中的电子控制器（ECU）环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
+- **has_component**: 书中说明电控系统由3大环节构成——传感器、电子控制器（ECU）以及执行器；本条指其中的执行器环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
+- **realizes_mechanism**: 正文说明电子控制系统的体系结构（单片机为中心的微型计算机控制系统）与核心部件（ECU）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
+- **realizes_mechanism**: 图1-11 示出汽油机电子控制系统的组成和流程：传感器清单、发动机电控单元、执行器清单及诊断插座与附加信号。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 传感器侧列出空气流量计。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 传感器侧列出曲轴位置传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 传感器侧列出上止点位置传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 中节气门组件同时出现在传感器侧（内含节气门电位计、节气门定位电位计、怠速开关）与执行器侧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 传感器侧列出进气温度传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 传感器侧列出冷却液温度传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 传感器侧列出氧传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 传感器侧列出爆燃传感器I 与爆燃传感器II（与图1-7 编号8/10 的爆燃传感器2/1 同为爆燃传感器，称谓与编号不同）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p17:e1.  
+- **has_component**: 图1-11 执行器侧列出燃油泵继电器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **associated_with**: 图1-11 执行器侧标注'燃油泵继电器'指向'燃油泵'，示意由继电器控制燃油泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 执行器侧列出点火线圈总成（含点火模块）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 执行器侧列出炭罐清污电磁阀；图1-10 中对应部件名为活性炭罐电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e1.  
+- **has_component**: 图1-11 执行器侧列出氧传感器加热器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 中故障检测诊断插座接于电控单元下方，属汽油机电子控制系统的组成环节。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1.  
+- **has_component**: 图1-11 执行器侧列出喷油器（与图1-8 燃油供给系统中的喷油器同名称谓一致）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p18:e1.  
+- **has_component**: Q8 正文列出润滑系统组成之一：油底壳（图1-12 编号13 亦示出）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: Q8 正文把机油列为润滑系统的组成（作为被循环供给的工作介质）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: Q8 正文列出润滑系统组成之一：机油滤清器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: Q8 正文列出润滑系统组成之一：机油泵（图1-12 编号19 称带链轮的机油泵）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: Q8 正文列出润滑系统组成之一：机油集滤器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: Q8 正文列出润滑系统组成之一：主油道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: Q8 正文列出润滑系统组成之一：分油道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: Q8 正文把'各摩擦表面'与油道等并列为润滑系统组成，语义上为机油的供给对象而非独立部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **performs_function**: Q8 正文给出润滑系统的核心功用：持续向各运动件摩擦表面供油，减摩耐磨。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **performs_function**: Q8 正文给出机油的清洗功用：流动机油带走摩擦表面磨屑等杂质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **performs_function**: Q8 正文给出机油的冷却功用：流动机油冷却摩擦表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **performs_function**: Q8 正文给出机油油膜的密封功用：气缸壁与活塞环间油膜提高气缸密封性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **performs_function**: Q8 正文给出机油的防锈防护功用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e2.  
+- **has_component**: 图1-12 以编号爆炸图登记润滑系统部件（加油/测量件、油底壳组件、带链轮机油泵及链条传动、前密封法兰与曲轴端同步带轮等）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p21:e1.  
+- **part_of**: 图1-12 编号1 的机油加油口盖属润滑系统部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p21:e1.  
+- **part_of**: 图1-12 编号2 的机油标尺属润滑系统部件（油面测量件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p21:e1.  
+- **associated_with**: 图1-12 中机油泵为'带链轮的机油泵'（编号19），配机油泵链条（编号21）与链条张紧器（编号27）、链轮（编号26），示意链条传动布置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p21:e1.  
+- **part_of**: 图1-12 编号18 的放油螺栓装于油底壳（编号13）上。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p21:e1.  
+- **has_component**: Q9 正文列出冷却系统主要组成之一：水泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_component**: Q9 正文列出冷却系统主要组成之一：散热器（图1-13 编号1 亦示出）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_component**: Q9 正文列出冷却系统主要组成之一：节温器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_component**: Q9 正文列出冷却系统主要组成之一：冷却液温度传感器（图1-11 传感器侧亦列有同名部件）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_component**: Q9 正文列出冷却系统主要组成之一：冷却风扇（图1-13 编号11 称风扇）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_component**: Q9 正文列出冷却系统主要组成之一：膨胀罐；图1-13 编号14 对应部件名为膨胀箱（另有编号13 冷却液膨胀箱盖）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **performs_function**: Q9 正文给出冷却系统的功用：任何工况下对高温机件适当冷却，维持最适宜工作温度范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **provides_for**: Q9 正文说明冷却系统还为暖风系统提供热源。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_parameter**: Q9 正文给出冷却系统正常工作压力数值范围 0.13～0.15MPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_parameter**: Q9 正文给出冷却系统工作温度数值范围 80～120℃。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_parameter**: Q9 正文给出冷却液量约 6.0L。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e1.  
+- **has_component**: 图1-13 以编号爆炸图登记冷却系统部件（散热器及导板、软管与卡箍、风扇与护圈、膨胀箱及盖、热敏开关等）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2.  
+- **part_of**: 图1-13 编号6 的热敏开关属冷却系统部件（正文的组成文字未单独点名该件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2.  
+- **part_of**: 图1-13 编号8 的冷却液上软管属冷却系统管路部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2.  
+- **part_of**: 图1-13 编号10 的冷却液下软管属冷却系统管路部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2.  
+- **part_of**: 图1-13 编号12 的风扇护圈属冷却系统部件（护风罩类安装件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2.  
+- **part_of**: 图1-13 编号13 的冷却液膨胀箱盖属冷却系统部件（配膨胀箱编号14）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2.  
+- **part_of**: 图1-13 编号4 的空气导板属冷却系统部件（散热器周边导流件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2.  
+- **performs_function**: 汽车传动系统的功用是把发动机产生的动力按需要输送给驱动轮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **has_function**: 汽车传动系统具有减速功能  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **has_function**: 汽车传动系统具有变速功能  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **has_function**: 汽车传动系统具有倒车功能  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **has_function**: 汽车传动系统具有中断动力功能  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **has_function**: 汽车传动系统具有轮间差速功能  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **has_function**: 汽车传动系统具有轴间差速功能  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **works_with**: 汽车传动系统要与发动机配合工作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **performs_function**: 传动系统与发动机配合，可使汽车在各种工况下都正常行驶  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **performs_function**: 书中称传动系统与发动机配合后，汽车还具有良好的动力性和经济性  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e1.  
+- **is_a**: 图1-14在图题“传动系统的组成”之下把所绘布置标注为“机械式传动系统”，即以机械式传动系统作为传动系统的示例  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e2.  
+- **has_component**: 图1-14（传动系统的组成）的机械式传动系统布置示意图中以文字直接标出离合器  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e2.  
+- **has_component**: 图1-14（传动系统的组成）的机械式传动系统布置示意图中以文字直接标出变速器  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e2.  
+- **has_component**: 图1-14（传动系统的组成）的机械式传动系统布置示意图中以文字直接标出万向传动装置  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e2.  
+- **has_component**: 图1-14（传动系统的组成）的机械式传动系统布置示意图中以文字直接标出主减速器  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e2.  
+- **has_component**: 图1-14（传动系统的组成）的机械式传动系统布置示意图中以文字直接标出差速器  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e2.  
+- **has_component**: 图1-14（传动系统的组成）的机械式传动系统布置示意图中以文字直接标出半轴  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e2.  
+- **is_a**: 书中所述的离合器属于单片、干式、膜片弹簧式离合器  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **is_a**: 该离合器所用的膜片弹簧是锥指式膜片弹簧  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_structure_feature**: 膜片弹簧的外圈是一整个圆环  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_structure_feature**: 膜片弹簧带有一组向内的锥指  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_component**: 离合器片上装有3根扭力螺旋弹簧  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **mounted_on**: 离合器片以花键连接的方式装在变速器输入轴上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **slides_on**: 离合器片装在变速器输入轴上之后还可在轴上滑动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **fixed_to**: 离合器盖总成被固定在飞轮上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **acts_on**: 膜片弹簧的安装状态应达到：分离轴承退回时，其固边部分能把压力板压靠到飞轮上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **installed_between**: 压力板靠住飞轮时，两者之间夹装着离合器片  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_state**: 分离轴承退回、压力板被膜片弹簧压靠在飞轮上且两者之间夹有离合器片时，离合器处于接合状态  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **actuates**: 踩下离合器踏板后，分离轴承向前移动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **acts_on**: 分离轴承前移时顶推膜片弹簧的锥指尖  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **acts_on**: 分离轴承顶推膜片弹簧锥指尖时，膜片弹簧推动压力板使之脱离飞轮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **results_in**: 上述动作的结果是飞轮经离合器片传往变速器输入轴的动力被切断  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **transmits_power_via**: 飞轮传出的动力要经过离合器片  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **transmits_power_to**: 经离合器片传来的动力到达变速器输入轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_part**: 按书中的说法，离合器包含四大部分——主动部分、从动部分、压紧机构以及分离机构；本条对应的是主动部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_part**: 按书中的说法，离合器包含四大部分——主动部分、从动部分、压紧机构以及分离机构；本条对应的是从动部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_part**: 按书中的说法，离合器包含四大部分——主动部分、从动部分、压紧机构以及分离机构；本条对应的是压紧机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **has_part**: 按书中的说法，离合器包含四大部分——主动部分、从动部分、压紧机构以及分离机构；本条对应的是分离机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **illustrated_in**: 书中称离合器总成的结构见图1-15和图1-16  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p23:e3.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号1标为“离合器盖”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号2标为“压盘”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号3标为“膜片弹簧”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号4标为“分离轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号5标为“分离叉”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号6标为“变速器上箱体”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号7标为“离合器片”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号8标为“分离叉回位弹簧”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号9标为“输入轴轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号10标为“输入轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号11标为“曲轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-15（离合器结构（一））的图注中，编号12标为“飞轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p24:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号1标为“输入轴轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号2标为“飞轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号3标为“离合器片”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号4标为“离合器盖”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号5标为“离合器螺栓盖”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号6标为“分离轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号7标为“分离叉”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号8标为“分离叉卡子”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号9标为“分离轴承卡子”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **shown_in_figure**: 图1-16（离合器结构（二））的图注中，编号10标为“回位弹簧”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e1.  
+- **adopted_by**: 离合器采用液压操纵、气压助力形式的做法在东风系列载货车上占多数  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e2.  
+- **has_manipulation_form**: 该机构属于液压操纵、气压助力的形式  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e2.  
+- **has_component**: 离合器气压助力机构主要由储液罐、离合器主缸、离合器助力器组成，此条为其中的储液罐  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e2.  
+- **has_component**: 离合器气压助力机构主要由储液罐、离合器主缸、离合器助力器组成，此条为其中的离合器主缸  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e2.  
+- **has_component**: 离合器气压助力机构主要由储液罐、离合器主缸、离合器助力器组成，此条为其中的离合器助力器  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e2.  
+- **illustrated_in**: 书中称该机构的组成见图1-17  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p25:e2.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号1标为“储油罐”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号2标为“飞轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号3标为“从动盘”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号4标为“压盘”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号5标为“离合器盖”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号6标为“膜片弹簧”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号7标为“分离轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号8标为“分离套筒”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号9标为“储气筒”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号10标为“气管”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号11标为“助力器”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号12、18标为“油管”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号13标为“分离臂”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号14标为“分离叉轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号15标为“分离叉”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号16标为“踏板”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **shown_in_figure**: 图1-17（图题“离合器”）的图注中，编号17标为“主缸”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **has_inlet**: 图1-17图内有带箭头的“进气”字样，箭头指向助力器（编号11）的左侧  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **has_inlet**: 图1-17图内有带箭头的“进油”字样，箭头指向助力器（编号11）下部的接口  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **connects**: 图1-17中编号10的气管一端接在储气筒（编号9）上  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **connects**: 图1-17中编号10的气管另一端接到图内“进气”箭头所指的助力器（编号11）处  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **connects**: 图1-17中编号18的油管把储油罐（编号1）与主缸（编号17）连通  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **connects**: 图1-17中编号18的油管接在主缸（编号17）的上端，编号12的油管从主缸下端引出  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **connects**: 图1-17中编号12的油管接到图内“进油”箭头所指的助力器（编号11）处  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **linked_to**: 图1-17中踏板（编号16）与主缸（编号17）的推杆端相接  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **linked_to**: 图1-17中助力器（编号11）伸出的推杆以球铰接在分离臂（编号13）的上端  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **mounted_on**: 图1-17中分离臂（编号13）的下端铰接在分离叉轴（编号14）上  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e1.  
+- **has_component**: 液压式操纵机构主要由主缸、工作缸以及管路系统组成，此条为其中的主缸  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e2.  
+- **has_component**: 液压式操纵机构主要由主缸、工作缸以及管路系统组成，此条为其中的工作缸  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e2.  
+- **has_component**: 液压式操纵机构主要由主缸、工作缸以及管路系统组成，此条为其中的管路系统  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e2.  
+- **illustrated_in**: 书中称液压式操纵机构的示意见图1-18  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号1标为“变速器壳体”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号2标为“分离板”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号3标为“工作缸”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号4标为“储液罐”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号5标为“进油软管”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号6标为“回位弹簧”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号7标为“推杆接头”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号8标为“离合器踏板”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号9标为“油管总成”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号10标为“主缸”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **shown_in_figure**: 图1-18（离合器液压操纵机构）的图注中，编号11标为“分离轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e2.  
+- **is_a**: 长安微型三轴式变速器是全同步变速器  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_gear_count**: 该变速器有5个前进档  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_gear_count**: 该变速器有1个倒档  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **synchronizer_count**: 该变速器共使用3个同步器  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **shaft_count**: 该变速器共有4个轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_component**: 4个轴为输入轴、输出轴、中间轴和倒档齿轮轴，此条为其中的输入轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_component**: 4个轴为输入轴、输出轴、中间轴和倒档齿轮轴，此条为其中的输出轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_component**: 4个轴为输入轴、输出轴、中间轴和倒档齿轮轴，此条为其中的中间轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_component**: 4个轴为输入轴、输出轴、中间轴和倒档齿轮轴，此条为其中的倒档齿轮轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **performs_function**: 该变速器借助3个同步器和上述4个轴实现变速  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_property**: 所有前进档齿轮都是常啮合式  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **has_structure**: 倒档齿轮采用惰轮结构  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **mounted_on**: 1、2档同步器装在中间轴上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **engages_with**: 1、2档同步器可与中间轴上的第1档齿轮啮合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **engages_with**: 1、2档同步器可与中间轴上的第2档齿轮啮合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3.  
+- **mounted_on**: 3、4档同步器位于输入轴上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p26:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **engages_with**: 3、4档同步器可与输入轴上的第3档齿轮啮合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **engages_with**: 3、4档同步器可与输入轴上的第4档齿轮啮合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **mounted_on**: 5档同步器位于输入轴上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **engages_with**: 输入轴上的5档同步器与装在输出轴上的第5档齿轮啮合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **mounted_on**: 第5档齿轮装在输出轴上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **mounted_on**: 换档机构固定在变速器壳体上方  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **mounted_on**: 选档轴固定在变速器壳体上方  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **has_component**: 该变速器设有凸轮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **performs_function**: 凸轮用于防止换档时由第5档直接换入倒档  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **illustrated_in**: 书中称变速器的结构见图1-19和图1-20  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p27:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号1标为“输入轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号2标为“输入轴油封”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号3标为“前壳体”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号4标为“倒档惰轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号5标为“倒档齿轮轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号6标为“后壳体”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号7标为“输入轴第3档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号8标为“3、4档同步器齿毂”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号9标为“3、4档同步器齿套”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号10标为“输入轴第4档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号11标为“加长箱”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号12标为“加油塞”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号13标为“车速表从动齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号14标为“输出轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号15标为“变速器加长壳体后油封”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号16标为“车速表驱动齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号17标为“放油塞”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号18标为“5档同步器齿毂”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号19标为“5档同步器齿套”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号20标为“中间轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号21标为“中间轴第2档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号22标为“1、2档同步器齿套”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号23标为“1、2档同步器齿毂”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-19（变速器结构（一））的图注中，编号24标为“中间轴第1档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p28:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号1标为“输入轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号2标为“输入轴3档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号3标为“4档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号4标为“4档齿轮滚子轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号5标为“输入轴后轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号6标为“输入轴前轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号7标为“3档齿轮滚子轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号8标为“输入轴油封”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号9标为“输入轴后箱后轴承卡圈”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号10标为“输入轴前箱后轴承卡圈”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号11标为“输入轴滚子轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号12标为“输入轴前箱后卡圈”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号13标为“输出轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号14标为“输出轴前箱后轴承压板”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号15标为“输出轴前箱后轴承压板螺栓”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号16标为“输出轴前箱后轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号17标为“输出轴前箱后轴承卡圈”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号18标为“输出轴后箱后轴承卡圈”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号19标为“输出轴后箱后轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号20标为“中间轴”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号21标为“中间轴1档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号22标为“中间轴2档齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号23标为“中间轴传动齿轮”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号24标为“1档齿轮滚子轴承”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **shown_in_figure**: 图1-20（变速器结构（二））本页可见的图注中，编号25标为“中间轴后箱后轴承衬套”  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p29:e1.  
+- **likely_same_as**: 第11问正文所称“压力板”与图1-15、图1-17图注所称“压盘”疑为同一类零件的不同叫法  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 第11问正文及图1-15、图1-16图注所称“离合器片”与图1-17图注所称“从动盘”疑为同一类零件的不同叫法  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 第11问正文所称“离合器盖总成”与图1-15、图1-16、图1-17图注所称“离合器盖”疑指同一件，或为总成与其壳体的关系  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 第12问正文所称“离合器主缸”与图1-17、图1-18图注及第13问正文所称“主缸”疑为同类零件  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 第12问正文所称“离合器助力器”与图1-17图注所称“助力器”疑为同一部件  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 第12问正文与图1-18图注写“储液罐”，图1-17图注写“储油罐”，疑为同一部件的两种写法  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 第11问正文与图1-18图注写“离合器踏板”，图1-17图注仅写“踏板”，疑为同一部件  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 第11问正文所称“变速器输入轴”与图1-15图注编号10所称“输入轴”疑为同一部件  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_same_as**: 图1-20图注编号3仅写“4档齿轮”，疑即图1-19图注编号10及正文所称输入轴上的第4档齿轮  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_consists_of**: 由图注名称“3、4档同步器齿毂”“3、4档同步器齿套”推知二者是3、4档同步器的组成件，并随之位于输入轴上  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_consists_of**: 由图注名称“1、2档同步器齿毂”“1、2档同步器齿套”推知二者是1、2档同步器的组成件，并随之位于中间轴上  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_consists_of**: 由图注名称“5档同步器齿毂”“5档同步器齿套”推知二者是5档同步器的组成件，并随之位于输入轴上  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_component_layout**: 按图1-19、图1-20图注名称可推知：输入轴第3、4档齿轮、输入轴油封、输入轴各轴承与卡圈、输入轴滚子轴承、3档齿轮滚子轴承等位于输入轴上；中间轴第1、2档齿轮与中间轴传动齿轮位于中间轴上；输出轴各轴承、压板、压板螺栓与卡圈位于输出轴上；4档、3档、1档齿轮滚子轴承分别用于相应档位的齿轮；车速表驱动齿轮与车速表从动齿轮相配合  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **likely_component_layout**: 按图1-15、图1-16的零件名称与布置推知：离合器盖、压盘、膜片弹簧、离合器片、分离轴承、分离叉及其回位弹簧、卡子等属于离合器及其分离机构，而曲轴、飞轮、变速器上箱体、输入轴、输入轴轴承是图中为表示装配关系画出的周边件  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **has_answer**: 问15问的是万向传动装置的组成与功用，本条把该问题实体连到答案核心实体万向传动装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_component**: 按问15答案，万向传动装置主要由万向节和传动轴两大部分构成；本条记录其中的万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_component**: 按问15答案，万向传动装置主要由万向节和传动轴两大部分构成；本条记录其中的传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_component**: 当传动距离较远、传动轴分段布置时，还要加装中间支承；本条把中间支承记为万向传动装置的组成件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_function**: 问15给出的功用：万向传动装置用来在轴线相交且相互位置经常变化的两转轴之间传力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **supplies_power_to**: 图1-21画出的布置：变速器经万向节和传动轴把动力传给驱动桥，分段处设中间支承（图上标出球轴承与中间轴承）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e3.  
+- **labelled_as**: 图1-20图注中编号27的零件为中间轴螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号28的零件为中间轴前箱后轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号29的零件为中间轴后轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号30的零件为2档齿轮滚子轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号31的零件为中间轴前箱后轴承卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号32的零件为中间轴后轴承卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号33的零件为1、2档同步器组件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号34的零件为3、4档同步器组件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号35的零件为5档同步器组件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号36的零件为1档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号37的零件为2档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号38的零件为3、4档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号39的零件为5档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号40的零件为1、2档同步器弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号41的零件为3、4档同步器弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号42的零件为5档同步器弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号43的零件为1、2档同步器卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号44的零件为3、4档同步器卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号45的零件为5档同步器卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号46的零件为1、2档同步器滑块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号47的零件为5档同步器滑块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号48的零件为3、4档同步器滑块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号49的零件为倒档齿轮轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号50的零件为倒档空转齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号51的零件为倒档齿轮轴螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号52的零件为倒档齿轮轴垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号53的零件亦印作倒档齿轮轴垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号54的零件为里程表蜗杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号55的零件为里程表蜗轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号56的零件为O形密封圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号57的零件为蜗轮油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号58的零件为蜗杆卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号59的零件为蜗轮轴套螺栓，规格M8×60-6g。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号60的零件为倒档换档锁紧钢球。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号61的零件为倒档锥度环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **has_answer**: 问16问的是驱动桥的组成与功用，本条把该问题实体连到答案核心实体驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的主减速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的差速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的桥壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_function**: 问16给出的驱动桥功用：转矩先进入主减速器完成增扭降速，随后经差速器分往左右半轴，末端经凸缘盘到达驱动轮轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supplies_power_to**: 按问16所述转矩路线，动力先到主减速器，增扭降速之后交给差速器分配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supplies_power_to**: 按问16所述转矩路线，差速器把动力分配给左右两根半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supplies_power_to**: 按问16所述转矩路线，动力从半轴末端经凸缘盘传到驱动车轮的轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_function**: 问16答案指出转矩在主减速器处完成两件事：增大转矩，同时按比例降低转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 问16答案指出桥壳由主减速器壳与半轴套管两部分构成；本条记录主减速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 问16答案指出桥壳由主减速器壳与半轴套管两部分构成；本条记录半轴套管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supported_on**: 轮毂经由轴承安装支承于半轴套管之上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **labelled_as**: 图1-22图注中编号1、15对应的零件名称为球壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号2、14对应的零件名称为保持架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号3、12对应的零件名称为球毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号4、10对应的零件名称为卡簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号5、13对应的零件名称为钢球。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号6、8、19对应的零件名称为抱箍。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号7、20对应的零件名称为防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号9对应的零件为半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号11对应的零件名称为密封垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号16对应的零件名称为外球壳罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号17对应的零件名称为螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号18对应的零件名称为锁片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **has_answer**: 问17问的是转向系统的组成与功用，本条把该问题实体连到答案核心实体转向系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_component**: 问17答案称转向系统虽结构形式多样，但都由三部分构成；本条记录转向传动机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_component**: 问17答案称转向系统虽结构形式多样，但都由三部分构成；本条记录机械转向器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_component**: 问17答案称转向系统虽结构形式多样，但都由三部分构成；本条记录转向操纵机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_function**: 问17给出的功用：使前轮偏转（个别情况下后轮也偏转），途径是驾驶人操纵专设机构让转向桥车轮相对车身纵轴线转出角度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_function**: 问17答案的收尾句（接印刷页22末尾）：转向使汽车在换道、急转和避让障碍等场合能够不间断地更改行驶方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e2.  
+- **labelled_as**: 图1-23图注中编号1的零件为主减速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号2的零件为锥形套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号3的零件为半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号4、12对应的零件名称为衬垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号5的零件为双头螺柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号6的零件为轮毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号7的零件为油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号8的零件为通气塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号9的零件为止动螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号10的零件为监视孔螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号11的零件为后桥壳盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号13的零件为放油螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号14的零件为后桥壳（即桥壳）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号15的零件为半轴套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-24a图注中编号1的零件为转向盘总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号2的零件为转向管柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号3的零件为转向传动轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号4的零件为防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号5的零件为转向器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号6的零件为左拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号7的零件为右拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24b图注中编号1的零件为开口销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号2的零件为开槽螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号3的零件为右拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号4的零件为左拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号5的零件为箍带。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号6的零件为防松垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号7的零件为转向器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号8的零件为转向器安装胶套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号9的零件为转向器安装支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号10的零件为垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号11的零件为螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号12、25对应的零件名称为防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号13的零件为卡箍。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号14的零件为右接头座合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号15的零件为左接头座合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号16、35对应的零件名称为锁紧螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号17的零件为球头拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号18的零件为自紧弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号19的零件为右伸缩胶套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号20的零件为左伸缩胶套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号21的零件为紧固套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号22的零件为齿条导套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号23的零件为转向齿条。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号24的零件为油封总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号26、27对应的零件名称为挡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号28的零件为轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号29的零件印作第一转向齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号30的零件为滚子轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号31的零件为转向器壳体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号32的零件为调整楔块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号33的零件为调整弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号34的零件为调整螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **has_answer**: 问18询问东风EQ1118GA主减速器和差速器的功用与结构，其回答核心之一是主减速器的功用与组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e1.  
+- **has_answer**: 问18回答的另一核心是差速器在转弯及颠簸路面工况下的作用与内部构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e1.  
+- **has_function**: 主减速器的功用是降低转速、增大转矩，并把转矩的传递方向改变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e1.  
+- **has_component**: 构成主减速器的一对弧齿锥齿轮中，主动锥齿轮即图1-25的8号件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e1.  
+- **has_component**: 这对弧齿锥齿轮中的从动锥齿轮为图1-25的31号件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e1.  
+- **has_component**: 主减速器壳是主减速器的组成件之一，对应图1-25编号13。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e1.  
+- **has_value**: 主动齿轮的齿数为6个。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e1.  
+- **has_value**: 从动轮的齿数为39个。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e1.  
+- **has_function**: 差速器的作用体现在转弯或路面起伏工况：允许左右车轮按各自需要的转速滚动，从而让两侧驱动轮保持纯滚动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e3.  
+- **has_component**: 差速器的主要组成件中有差速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e1.  
+- **has_component**: 差速器的主要组成件中有十字轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e1.  
+- **has_component**: 差速器的主要组成件中有行星轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e1.  
+- **has_component**: 差速器的主要组成件中还有半轴齿轮，原文以“等”字表明列举未穷尽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e1.  
+- **labelled_as**: 图1-25图注编号1对应的零件名为槽形螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号2对应的零件名为垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号3对应的零件名为叉形凸缘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号4对应的零件名为油封座垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号5对应的零件名为锥轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号6对应的零件名为轴承调整垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号7对应的零件名为锥轴承座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号8对应的零件名为主动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号9对应的零件名为后轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号10对应的零件名为主动锥齿轮调整垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号11对应的零件名为加油孔螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号12对应的零件名为螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号13对应的零件名为主减速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号14对应的零件名为衬垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号15对应的零件名为差速器左壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号16对应的零件名为差速器轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号17对应的零件名为调整螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号18对应的零件名为螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号19对应的零件名为调整螺母止动片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号20与22所指零件同为锁片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号21对应的零件名为轴承盖螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号23对应的零件名为轴承盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号24对应的零件名为半轴齿轮垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号25对应的零件名为半轴齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号26对应的零件名为十字轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号27对应的零件名为行星轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号28对应的零件名为行星轮垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号29对应的零件名为差速器右壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号30对应的零件名为差速器壳螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号31对应的零件名为从动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **labelled_as**: 图1-25图注编号32对应的零件名为从动齿轮螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p35:e2.  
+- **has_answer**: 问19询问五菱微型车前悬架的构造，答案核心是该滑柱摆臂式独立悬架的组成与连接关系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **has_type**: 五菱微型车的前悬架属于滑柱摆臂式的独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **is_connected_to**: 支柱的上端借助支撑件实现与车体的连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **is_separated_from**: 支柱与支撑件并非直接贴合，中间由橡胶安装件隔开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **has_part**: 橡胶安装件的下方还装设有一个支柱轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **is_connected_to**: 支柱的下端与转向节的上端彼此连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **is_connected_to**: 转向节的下端连接着球头销。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **is_connected_to**: 球头销和摆臂合在一起构成一个装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **is_connected_to**: 横拉杆端与转向节相连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **drives**: 转向盘的运动首先被传递到横拉杆端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **drives**: 运动随后由横拉杆端传至转向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **drives**: 最终由转向节带动车轮和轮胎实现转向偏转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **rotates_via**: 转向过程中支柱随转向节一起运动，借助其上部的支柱轴承及下端的球头销转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **checked_by**: 维修提示给出减振器总成的就车检查法：用力按压车身再突然松开，若车身随之摆动3～4次，说明减振器的减振作用已偏弱，可视情况更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e2.  
+- **labelled_as**: 图1-26图注编号1对应的部件为前支柱总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号2对应的部件为万向节。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号3对应的部件为前轴摆臂总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号4对应的部件为车轮轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号5对应的部件为连杆总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号6对应的部件为前轮毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号7对应的部件为车轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号8对应的部件为前稳定杆总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号9对应的部件为前悬架压杆总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号10对应的部件为前轴本体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-26图注编号11对应的部件为横拉杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p36:e3.  
+- **labelled_as**: 图1-27图注编号1与5所指零件同为螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号2、6与25所指零件同为弹性垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号3与7所指零件同为垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号4对应的零件为支座盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号8对应的零件为定位套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号9对应的零件为支座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号10对应的零件为减振块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号11对应的零件为防尘座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号12对应的零件为密封圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号13对应的零件为减磨垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号14对应的零件为上弹簧座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号15对应的零件为缓冲块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号16对应的零件为防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号17对应的零件为螺旋弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号18对应的零件为端盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号19对应的零件为O形密封圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号20对应的零件为衬套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号21对应的零件为活塞杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号22对应的零件为活塞环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号23对应的零件为减振器总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号24对应的零件为螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **labelled_as**: 图1-27图注编号26对应的零件为转向节臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e1.  
+- **has_answer**: 问20询问五菱微型车后悬架的构造，答案核心是后悬架的组成件及各件安装方式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含钢板弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含后桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含缓冲垫。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含钢板弹簧压板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含鞍式垫板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含钢板弹簧衬垫。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含内外连接板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件包含U形螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_component**: 后悬架的主要组成件最后还包括后衬套，至此原文列举完毕。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p37:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **is_mounted_between**: 减振器的安装位置处于车身与后桥之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **has_function**: 该减振器用来衰减车身上下的振动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **is_mounted_on**: 钢板弹簧分左右两侧安装在后桥上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **is_connected_to**: 钢板弹簧的前端借助衬套直接固定到车身上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **is_connected_to**: 钢板弹簧的后端则通过内外连接板接到车身上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **moves_with**: 车辆运动时后桥跟着弹簧一起做上下移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e1.  
+- **labelled_as**: 图1-28图注编号1、9、17与23所指零件同为螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号2、10、18与24所指零件同为弹性垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号3、7与27所指零件同为垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号4与6所指零件同为橡胶衬套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号5对应的零件为减振器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号8对应的零件为锁紧螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号11对应的零件为钢板弹簧座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号12对应的零件为下垫板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号13对应的零件为U形螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号14对应的零件为缓冲块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号15对应的零件为钢板弹簧压板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号16对应的零件同为钢板弹簧座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号19与21所指零件同为吊耳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号20与25所指零件同为衬套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号22对应的零件为轴销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号26对应的零件为套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号28对应的零件为螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **labelled_as**: 图1-28图注编号29对应的零件为钢板弹簧总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p38:e2.  
+- **has_answer**: 问21的第一部分回答汽车制动系统的功用与组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_answer**: 问21的第二部分回答东风EQ2102越野车排气制动系统的原理、组成及其气路与电路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **has_function**: 制动系统的作用是让驾驶人能够依实际行车情况对车辆实施强制减速或停车，以此保证行车安全。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_component**: 构成制动系统的两套彼此独立子系统之一是行车制动系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_component**: 构成制动系统的另一套独立子系统是驻车制动系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_function**: 行车制动即脚制动，供车辆行进过程中使用，用来控制车速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_function**: 驻车制动供车辆停驶后使用以防溜车；若行进中遇紧急情况，也可配合脚制动一起控制车速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_component**: 行车制动系统本身由制动器和制动控制操纵机构两部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_component**: 行车制动系统的另一组成部分是制动控制操纵机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_component**: 驻车制动系统同样由制动器和制动控制操纵机构两部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_component**: 驻车制动系统的另一组成部分同样是制动控制操纵机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_type**: 依操纵原理不同，制动系统分为气压式和液压式两类，小轿车基本都采用液压式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_type**: 依制动器结构特点区分，制动又分鼓式与盘式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e1.  
+- **has_component**: 排气制动系统主要由排气制动开关等部件组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2.  
+- **has_component**: 排气制动系统的主要组成件还包括排气制动电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2.  
+- **has_component**: 排气制动系统的主要组成件还包括排气制动阀，原文以“等”字表明列举未穷尽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2.  
+- **works_by**: 排气制动的工作方式：操纵开关后，压缩空气经电磁阀充入排气制动阀，装在阀上的蝶形阀随即关住排气管，让发动机运转阻力加大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2.  
+- **is_deactivated_by**: 控制电路里布置了节气门开关与离合器开关，驾驶人一踩加速踏板或离合器，排气制动便会自动解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2.  
+- **controls**: 踩下加速踏板时，节气门开关会使排气制动自动解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2.  
+- **controls**: 踩下离合器时，离合器开关同样会让排气制动解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e2.  
+- **flows_to**: 气路工作时，空气从空气压缩机的压力口流向空气干燥器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e3.  
+- **flows_to**: 空气在干燥器内冷凝干燥，随后进入湿储气筒。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e3.  
+- **flows_to**: 湿储气筒里的压缩空气接着送往四回路保护阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e3.  
+- **flows_to**: 经四回路保护阀之后，气流传至排气制动电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e3.  
+- **flows_to**: 排气制动电磁阀之后的气路通向排气制动阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e3.  
+- **drives**: 排气制动阀工作缸的活塞被压缩空气推动后带动推杆移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p39:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e1.  
+- **drives**: 推杆进而带动排气制动蝶阀动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e1.  
+- **has_function**: 蝶阀一经转动便把排气管封住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e1.  
+- **supplies_power_to**: 排气制动的控制电流自蓄电池出发，先经过200A熔丝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 200A熔丝之后接点火钥匙开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 经点火钥匙开关后的电流使点火继电器的吸引线圈得电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **has_component**: 点火继电器带有吸引线圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **has_component**: 点火继电器还带有常开触点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **controls**: 吸引线圈一旦得电，点火继电器的常开触点随之闭合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 电磁阀的工作电流从蓄电池正极引出，首先流经300A熔丝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 300A熔丝之后是点火继电器的常开触点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 触点之后串有10A熔丝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 10A熔丝后面接到离合器开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 再往后电流通往排气制动开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 排气制动开关之后，电流供给排气制动电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **supplies_power_to**: 电磁阀后面串接节气门开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **wired_to**: 经节气门开关后，电流回到蓄电池负极形成回路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **drives**: 排气制动电磁阀投入工作的同时，也接通了排气制动指示灯的电路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e2.  
+- **labelled_as**: 图1-29图注编号1为空气压缩机，型号A3960069。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号2为再生储气筒。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号3为空气干燥器，型号3543B-010。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号4为四回路保护阀，型号3515N-010。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号5为湿储气筒，型号513DJ10-C。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号6为前桥储气筒。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号7为放水阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号8为中后桥储气筒。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号9为弹簧制动气室。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号10为手控阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号11为排气制动阀，型号3541N-020。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号12为排气制动电磁阀，型号3541N-010。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号13为前桥气室。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号14为快放阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号15为串联制动阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号16为气压表。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号17为继动阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号18同样为快放阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号19为中桥气室。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号20为后桥气室。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号21为挂车控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号22为分离开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **labelled_as**: 图1-29图注编号23为连接头。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **supplies_power_to**: 图1-30中蓄电池引出的供电母线分成两路，其中上面一路串接300A熔丝后形成上部供电轨。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 图1-30中蓄电池供电母线的下面一路串接200A熔丝后形成下部供电轨。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **wired_to**: 图1-30中蓄电池的一端与电源总开关串接，该开关画在蓄电池与底部搭铁线之间。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 电源总开关的下端接到图1-30底部的搭铁线，左下角画有搭铁符号。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 点火钥匙开关从200A熔丝之后的下部供电轨取电。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **wired_to**: 点火钥匙开关的出线接点火继电器的线圈侧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 点火继电器线圈的另一端沿竖线下接到图1-30底部的搭铁线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 上部供电轨（300A熔丝之后）接点火继电器的触点侧，为继电器输出供电。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 点火继电器触点的输出向下串接10A熔丝。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 10A熔丝的出线串接离合器开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 离合器开关的出线串接排气制动开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 排气制动开关的出线向下接排气制动电磁阀，图中该阀画成线圈与阀一体的组合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 排气制动开关的出线在电磁阀之前分出一条并联支路接排气制动指示灯。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **wired_to**: 排气制动电磁阀线圈的出线向下串接油门开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 油门开关的下端接到图1-30底部的搭铁线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 排气制动指示灯的另一端接到图1-30底部的搭铁线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **has_answer**: 问22问的是五菱微型车ABS的构成与各部件功能，答案核心即ABS系统本身及其主要零部件的功能清单。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_component**: 书中给出的ABS构成清单为：电子液压控制单元（即ECU）、轮速传感器、液压装置等，ECU是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_component**: ABS的组成清单中包含轮速传感器；文中提到ECU接收4个轮速传感器送来的信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_component**: ABS组成清单中的液压装置，与功能条目3及图1-31图注编号12所写的ABS液压单元按同一部件归并。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: ECU接收4个轮速传感器送来的信号，算出每个车轮的速度与加减速度，据此判断车轮的滑移状态，再驱动电磁阀及电动机，使液压制动管路实现增压、减压与维持三种状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: 轮速传感器的功用是感知每个车轮的转速，并把信号送到ABS电控单元。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: ABS电控单元依据各轮速传感器的信号形成操作信号并输出，同时对每个车轮的制动轮缸进行液压控制，从而防止车轮抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: ABS液压单元按照ABS电控单元的指令进行操作，控制每一个车轮轮缸的液压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: 电磁阀继电器装在ABS电控单元内，其作用是向电磁阀提供动力（供电）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_function**: ABS泵电动机继电器装在ABS电控单元内，负责向ABS泵电动机供电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_function**: 当系统运行出现错误时，ABS警告灯闪亮提示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **labelled_as**: 图1-31图注中编号1、4、5、11对应的部件是轮速传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号2对应的部件是制动灯开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号3对应的部件是组合仪表上的ABS警告灯。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号6对应的部件是二极管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号7对应的部件是ABS电控单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号8对应的部件是ABS电磁阀继电器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号9对应的部件是故障诊断座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号10对应的部件是ABS泵电动机继电器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号12对应的部件是ABS液压单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号13对应的部件是轮速传感器转子（齿圈）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **has_answer**: 问23问蓄电池的组成及功用，答案核心是蓄电池的单格串联结构、内部组成部件以及免维护蓄电池的状态判断方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_composition**: 蓄电池由3个或6个单格电池串联构成，每个单格的电压约2V，串联后得到6V或12V两种规格供汽车选用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_composition**: 普通铅酸蓄电池的主要组成部件为极板、隔板、电解液、外壳和极桩等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **has_component**: 现代汽车一般装用免维护蓄电池，除两个极桩外不再设加液塞与通气孔，但一般都布置蓄电池性能观察孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **indicates**: 观察孔显示绿色时，表示蓄电池工作状态良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **indicates**: 充电量低于额定容量的65%时，内部小球会沉到笼底，电量指示器的显示变模糊；呈淡绿色或黑色说明蓄电池充电不足，需要充电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **indicates**: 电解液少于极限值时，密度计顶端的指示窗会变成透明无色或淡黄色，意味着电解液已降到极限或电池内部受损，即蓄电池已达寿命，应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **located_at**: 性能观察孔布置在蓄电池顶部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **has_value**: 书中问1末尾给出的修理尺寸算式：气缸修理尺寸等于气缸最大磨损直径与镗缸余量之和。式中气缸最大磨损直径指测得的缸径最大磨损值（mm），镗缸余量为预留的镗削加工量（mm），书中注明其一般取值0.10～0.20mm。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e1.  
+- **has_value**: 镗削量按四项代数和求出：取活塞最大直径，减去气缸最小直径，加上配合间隙，再减去磨缸余量。各量均为直径或间隙尺寸（mm）；书中注明磨缸余量一般取0.03～0.05mm。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e1.  
+- **has_value**: 算出的修理尺寸要和修理级数核对选用；气缸修理尺寸在标准尺寸之外，通常按每级加大0.25mm划分级差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e2.  
+- **has_step**: 问1检测流程的收尾步骤（书中第6条）：把所有量具清洁干净、台面收拾妥当，并在千分尺和卡尺上涂抹防锈油防锈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e2.  
+- **has_answer**: 问2（第二篇第2问）为“如何选配检修活塞？”其回答核心是活塞选配的五项要求（修理尺寸、与气缸加大级别一致、质量、裙部圆度圆柱度、头部裙部直径差）以及活塞清洁、圆度检验、直径测量等检修操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_value**: 活塞选配的总前提：凡遇发动机大修，或换装新气缸体、气缸套的场合，所有活塞都应一齐换新，不能只换部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_value**: 活塞修理尺寸的含义：活塞直径在标准尺寸基础上加大一个或若干个级差，每级0.25mm；加大用“+”号表示，加大的数值一般标注在活塞顶面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 选配时活塞的修理尺寸须与气缸的加大级别对应；同一台发动机应装用同一厂牌、同一组别的活塞，使材料、性能、质量、尺寸一致，且同组活塞间直径差不得大于0.02～0.025mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 同组各活塞的质量应基本一致，相互质量差不超过3%；对高速发动机此项要求还要更严格。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_step**: 若同组活塞质量差超出允许值，可对活塞质量进行调整，书中给出的做法是在活塞裙部内壁上车削，加工范围从下部向上延伸至20mm处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 活塞裙部的圆度与圆柱度须符合规定值：汽油机活塞裙部呈锥形时，其圆柱度应控制在0.005～0.015mm范围内，上限0.025mm；膨胀槽开到底的活塞取0.015～0.03mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4.  
+- **has_limit**: 活塞圆度偏差的一般允许范围为0.10～0.20mm；对膨胀槽开到底的活塞，该偏差为0～0.075mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4.  
+- **has_value**: 因活塞头部壁厚大、工作温度又明显高于其余部位，故对头部与裙部的直径差提出要求，以免顶部受热膨胀后头部外径过大，同时保障活塞环工作可靠。书中未给出该项直径差的具体数值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **has_step**: 活塞检修第一步是清洁：顶部与环槽积炭先用煤油泡软，顶部以软刷或钝口刮刀除炭且不得留下刮痕；环槽内装入专用工具后夹紧手把，沿槽周旋转把积炭除净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **has_value**: 活塞受侧压力作用会呈椭圆形，其圆度误差在圆度检验仪上按图2-10所示方式检验；测得值若超出标准范围，该活塞应报废换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **labelled_as**: 图2-10（活塞的圆度检查）中右侧带文字引出线的大圆标注为“活塞”，即被检工件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10左侧引出线标注为“百分表支柱”，即支承百分表的立柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10左下方引出线标注为“T形槽”，为固定百分表支柱用的槽座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10右下方引出线标注为“V形架”，即承托活塞的V形支承块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **has_step**: 圆度检验程序第一步：把百分表支柱装进检验仪的T形槽并加以固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第二步：将待检活塞轻轻搁置到V形架上，避免磕碰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第三步：把百分表装到支柱上，让量头与活塞圆柱表面保持垂直接触，转动刻度盘使指针停在“0”位，随后拧紧螺母把刻度盘锁定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第四步：缓缓转动活塞，每转过36°读一次数并做记录；旋转一整周回到起始位置后，核对指针是否仍停在原先的“0”位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 活塞直径测量前先明确配套原则：同一台发动机须装同一厂牌、同一规格且同组的活塞；活塞组别不是任选的，要依据实测出的气缸直径来选定对应组。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_step**: 测量部位按图2-11：用外径千分尺从活塞裙部底边缘向上约15mm的位置，测量活塞的横向直径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 配合间隙由两项实测值求差得到：气缸直径减去活塞直径即活塞与气缸的配合间隙，结果应落在标准范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 图2-11（活塞直径测量）画出了双手持外径千分尺测量活塞裙部直径的操作姿势，图内仅有一个代号H，标示从裙部底边向上的测量高度位置，与正文“约15mm”对应。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e3.  
+- **has_answer**: 问3（第二篇第3问）为“如何检修连杆？”其回答核心是连杆常见损伤形式、变形的成因与后果、大头内孔磨损的修复条件、大端止推间隙的限值与施焊处理，以及在校正器上检查弯曲扭曲变形的方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_value**: 连杆工作中承受复杂交变载荷，书中列出的常见损伤有：杆身弯曲、扭曲及双重弯曲，大小头内孔磨损，螺栓孔损坏，大端接触面损伤，以及连杆裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_value**: 书上将连杆弯曲、扭曲和双重弯曲归因于发动机超负荷、爆燃等原因；这些变形会使活塞在气缸内歪斜，进而造成活塞与气缸、连杆轴承与连杆轴颈的偏磨。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_limit**: 连杆大头内孔磨损后会出现失圆和锥形；当其圆度、圆柱度超过0.025mm时，书给出的两种处理途径是在轴承盖端面加垫调整，或用堆焊修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_limit**: 连杆大头端面与曲柄侧面之间通常留有0.10～0.35mm的间隙；该间隙值一旦超过0.50mm，就应在大头侧面施焊补救，测量方式见图2-12。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e1.  
+- **has_step**: 变形检查做法：将连杆安装到连杆校正器上，配合三点规与塞尺测出弯曲和扭曲变形量，如图2-13所示（a图测弯曲变形量、b图测扭曲变形量）；变形超出使用极限的连杆应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e1.  
+- **labelled_as**: 图2-13图注编号1对应连杆校正器，即a)图中带竖立立柱的测量夹持装置本体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-13图注编号2对应塞尺，即a)图中手持插入测隙的薄片量具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-13图注编号3对应三点规，即装卡在连杆小头上的三点检测规。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-12下部圆圈编号①标在两个斜剖面曲柄侧壁之间的开档宽度处，即大端止推间隙所在的位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e3.  
+- **labelled_as**: 图2-12上部圆圈编号②横跨一个带孔零件的宽度方向（两端为虚线轮廓），按图题推断为连杆大端宽度的测量部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e3.  
+- **has_answer**: 问4（第二篇第4问）为“如何选配活塞销、连杆衬套？”其回答核心是活塞销的磨损与变形危害、大修时随活塞更换的原则、4级加大修理尺寸、新销选配质量要求、全浮式配合的过盈与间隙数据，以及连杆衬套过盈量选择与压装装配要点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 书中说明活塞销两种失效后果：磨损过大时会导致气缸偏磨并产生不正常的金属敲击声响；弯曲变形量过大时会在销座引起很大的应力集中，严重时销座可能破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 更换原则：凡发动机大修，活塞销必须跟着活塞一起换新，不允许沿用旧销配新活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 活塞销修理尺寸共分4级加大，用于满足发动机两次大修之间的修理需要；从标准尺寸到第一级的级差为0.08mm，其余各级的级差均为0.04mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 选配新活塞销的质量要求：表面粗糙度Ra的上限为0.63μm，表面不得有锈蚀斑点，圆度和圆柱度均不超过0.0025mm，同组内的质量差应控制在10g以内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 采用修理尺寸活塞销时的依据：一是原活塞销尺寸的加大量，二是连杆衬套与活塞销座孔的磨损程度，两者结合决定选用级别，且必须成组更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 全浮式活塞销与销座孔的配合要求分机型给出：汽油机在常温下应有微量过盈，过盈量一般0.0025～0.0075mm，两者接触面积须达75%以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 同为全浮式活塞销，柴油机在常温下与销座孔采用过渡配合，允许存在轻微间隙，与汽油机的微量过盈要求不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 连杆衬套压入连杆小头座孔须有一定过盈，书中给出一般取0.045～0.150mm：过盈量过大会压装困难，甚至令衬套变形损坏；过小时衬套虽能压入，工作中易松动并加剧小头座孔磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e2.  
+- **has_step**: 过盈量的测法：一般用游标卡尺分别量出新衬套外径与连杆小头内径，按两者差值得出的过盈量大小挑选合适的新衬套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e2.  
+- **has_limit**: 活塞销装入连杆衬套后，常温下的配合间隙应为0.02～0.05mm，两者的接触面积同样要求在75%以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e1.  
+- **has_value**: 书中给出衬套与销配合松紧的经验判据：衬套若能勉强套上活塞销即属合适；套不进去说明加工余量偏大；套上后手感松旷则说明余量偏小——出现后两种情况都要重新选配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e1.  
+- **has_step**: 更换衬套的第一步操作：压装新衬套之前先用冲子把旧衬套顶出，随后检查连杆小头座孔内部有无毛糙、卷边等缺陷，发现则先修整处理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e2.  
+- **has_step**: 压装新衬套的装配要点：带倒角的一端要朝向连杆小头有倒角的一侧对正后压入；衬套油孔须与连杆上的油孔对准；若为两半截式衬套，应压到连杆小头油孔边缘以保证机油流通；最后把露出小头端面的部分用锉刀修平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e2.  
+- **has_answer**: 第二篇问1问的是气缸圆度、圆柱度误差怎样检修；书中的回答是一套完整的气缸磨损测量流程，涵盖测量断面选取、量具准备、量缸表组装校对、进缸测量与读数计算。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_step**: 测缸径时在活塞全行程范围内选①、②、③三个断面附近测取数据，这样才能正确测出气缸的最大磨损量以及圆度、圆柱度误差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 上部断面①取在第1道活塞环到达上止点时稍靠下的位置，书中指出该断面通常就是气缸磨损最严重的地方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 中部断面②取在气缸中部，对应活塞位于上止点与下止点之间行程的中点处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 下部断面③选在活塞行至下止点时最下面一道活塞环所对着的缸壁位置附近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **labelled_as**: 图2-1（气缸体的测量部位）中编号①标在缸筒上部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **labelled_as**: 图2-1中编号②标在缸筒中部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **labelled_as**: 图2-1中编号③标在缸筒下部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_value**: 图2-1在断面①处画出两个互相垂直的双向箭头：A沿气缸轴线方向、B垂直于轴线（沿直径方向），示意每个断面要测的两个方向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_value**: 图2-1在断面①与缸顶之间、断面③与缸底附近各画有数值为10的尺寸线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_step**: 准备工作的第一步是把被检气缸的缸筒及缸体上平面清洗、擦干，同时把此次测量要用的各量具都清洁干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 钢直尺在本流程中的用途是量取气缸长度，并据此在缸筒内标画出计划测量的轴向与径向位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_step**: 准备工作的第二步是用卡尺测量气缸口处的直径，测量时卡尺必须与气缸平面保持垂直。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **illustrated_by**: 图2-2（测量气缸直径）为双手持卡尺在缸体缸口上测量直径的操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e2.  
+- **has_step**: 第三步是把千分尺校零：校量杆必须放平，放得不平校零就不准；若发现零位有误差，用校正扳手对固定套筒或旋转套筒进行调校，并把误差值记录下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **illustrated_by**: 图2-3（千分尺校零及调整）为千分尺校零与套筒调整的多幅操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e3.  
+- **has_step**: 第四步按被测气缸直径的名义尺寸，把千分尺预先调到该气缸的标准直径值，为校对量缸表做准备。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_step**: 第五步按气缸直径大小选接杆旋进量缸表下端：用百分表时测量杆长度应比缸径大0.5～1.0mm，例如缸径81.01mm时接杆取80～90mm、调整垫片取2mm；改用千分表时则选与气缸尺寸相近的规格，同样算例下垫片取1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_value**: 量缸表的杆件有两种结构形式：一种靠垫片调整，另一种靠螺旋调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_step**: 第六步把已装好紧固螺母的测量杆装到支架上；装百分表时要预留0.5～1.0mm的预压缩量，若用千分表则预压缩0.1～0.2mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1.  
+- **illustrated_by**: 图2-4（装上量缸表进行预压缩）并列两幅表盘照片，a)为百分表预压缩状态，b)为千分表预压缩状态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e2.  
+- **has_step**: 第七步：量缸表组装完成后先做一次简单检查并再次清洁；持表时一手拿住隔热套，另一只手托住下部靠近本体的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1.  
+- **illustrated_by**: 图2-5（量缸表的正确拿法）为单手拿隔热套、另一手托住表体下部的持表姿势照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e3.  
+- **has_step**: 第八步按被测气缸的标准尺寸，用外径千分尺校对量缸表：给测杆留出适当伸长量（预压0.5～1.0mm），右手拇指轻旋表盘让大指针的零位对正指针，记住小针指示的毫米数，固定接杆螺母后再复核一次；校对时测头要分别顶在千分尺前后测砧的中央，保证量缸表处于垂直位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 正式测量从气缸上部开始：把内径百分表的测杆伸进缸筒上部，对准第一道活塞环处于上止点位置时所对着的缸壁处，先测垂直于曲轴轴线方向那个方位的直径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 进缸手法：先把导向轮端倾斜着放进气缸，再让测量接杆端进入，然后贴着缸壁摆动表杆，直到量缸表的测量杆与气缸轴线成直角为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 测量端必须放进缸体内测量；如果塞不进去，绝不能用力硬放，否则会把量缸表损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **illustrated_by**: 图2-6（量缸表校零）为手持量缸表与表盘（盘面标0.01mm）特写的照片组合。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e2.  
+- **has_step**: 测量中还要求导向轮的两个支脚与气缸壁贴合紧密，不得悬空。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **illustrated_by**: 图2-7（量缸表的使用方法）为量缸表伸入缸筒内测量位置的两幅照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e3.  
+- **has_value**: 量缸表所配百分表的圆表盘刻度共100格，指针在盘上每转过一格对应0.01mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 千分表表盘每一格代表0.001mm；它的小表盘每转一格是0.1mm，指针转满一圈相当于1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 量缸表表盘上的小指针每移动一格代表1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 读数方向规则：测量中表针顺时针离开零位，说明缸径比标准尺寸小，测量值是标准缸径减去偏离格数对应的量；表针逆时针离开零位，说明缸径比标准尺寸大，测量值是标准缸径加上偏离格数对应的量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 若测量期间小指针移动量超过1mm，应在实际测量结果中相应地加上或减去1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 书例：按标准缸径81.01mm对零后，若测量时大指针逆时针偏转2格，读数为81.01mm加0.02mm即81.03mm；若顺时针偏转2格，读数为81.01mm减0.02mm即80.99mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **illustrated_by**: 图2-8（量缸表的读法）并列两幅表盘照片：a)指针逆时针离开0位，b)指针顺时针离开0位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e2.  
+- **has_step**: 读取数值时把量缸表放进气缸后前后轻轻摆动，当指针偏转达到最大——也就是量缸表与气缸真正成直角的瞬间——读取该数值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 书中特别提示：量缸表放进或取出气缸的过程中，不允许让测头在缸壁上拖擦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 读数的第一条提示是让视线与表盘表面处于同一水平面，避免斜视读数引入偏差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 第二条提示：测量时必须让量缸表的活动测杆与气缸轴线保持垂直，测量结果才准确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **uses_record_sheet**: 第三条提示：完成各点测量后，按表2-1的格式记录并计算气缸的圆度与圆柱度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 表2-1是一张空白计算记录表，列为气缸号、位置号、直径1（轴或纵向）、直径2（横或径向）、圆度、圆柱度六栏。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3.  
+- **has_value**: 表2-1按每个气缸三行编排，对应同一缸的上部、中部、下部三个测量位置；书中的样表列出两个气缸（位置1系列与位置2系列）共六行。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3.  
+- **illustrated_by**: 图2-9（用同样方法测其他位置）左侧线图示意量表在缸筒内摆动读数的动作，右侧照片显示量表伸入缸筒测量其他位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e2.  
+- **has_answer**: 问1所问的圆度误差部分，答案落在按三个断面测得的缸径数据计算气缸圆度并按表2-1记录这一环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_answer**: 问1所问的圆柱度误差部分，答案落在同一批断面直径数据的整理与按表2-1计算圆柱度这一环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_answer**: 第二篇问5提出如何刮配连杆轴瓦；其答案为一套五步刮配作业方法及对应的合格判据，见连杆轴瓦刮配工艺实体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **has_purpose**: 连杆轴瓦刮配作业要达成的目标是：轴瓦与轴颈之间既有良好的接触面，又有正常的配合间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **has_value**: 新轴瓦与服役过的旧轴瓦在刮配上走的是同一套流程；区别在于旧瓦表面合金已经硬化、还可能嵌进不少硬粒杂质，所以刮配时要先把这层旧合金刮掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **applies_to**: 刮削对象按书的限定通常仅限巴氏合金材质的轴瓦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **has_step**: 刮配第1步：先将曲轴放置在专用的支架上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4.  
+- **uses_material**: 刮配第2步要在连杆轴颈表面抹上薄薄一层红丹油，也可以改用其他有色涂料做显色层。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4.  
+- **has_step**: 第2步续：把连杆按正确的位置和方向装配到轴颈上，对角均匀拧紧连杆螺栓；松紧程度以用手能转动连杆且略有阻力为合适。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4.  
+- **has_step**: 第3步：让连杆转几圈，再松开螺栓将其拆下，察看瓦面与轴颈的接触着色状态；若着色深浅不一而且不均匀处位于轴瓦两端，应把染有色迹的凸出部位刮除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e5.  
+- **has_step**: 第4步刮削手法：左手握稳连杆盖或连杆，右手拿刮刀并保持平正，借腕部力量驱动刮刀从外向内刮；刮削方向要不断变换——第一刀与轴瓦轴线呈30°，第二刀同样呈30°但偏向另一边；全程保持刮刀锐利、施力适中，用力过头会产生波纹；掌握刮大留小、刮重留轻、重迹重刮、轻迹轻刮的原则，起刀与落刀做到准、轻、稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e1.  
+- **requires_tool**: 刮削环节以刮刀为作业刀具，并要求刀刃保持锋利。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6.  
+- **has_step**: 第5步为刮配质量验收：接触面积与接触点分布、轴瓦圆度圆柱度、配合间隙是否达标，以及曲轴转动力矩或连杆甩动转动的圈数是否在限值内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标一：刮好的轴瓦与轴颈接触面积须达到75%以上，接触点还要分布均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标二：刮配完成后轴瓦的圆度与圆柱度应控制在0.02～0.03mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标三：配合间隙以技术说明书的规定为准；在单道主轴承配合间隙合格的前提下，曲轴的转动力矩不得超过10N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标四：连杆轴承的配合间隙达到标准值、连杆按规定装到轴颈上以后，用手甩一下连杆的小头，连杆应当能转上 1.25～1.75 圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_answer**: 第二篇问6提出如何选配、安装活塞环以及测量活塞环三隙；答案对应活塞环选配、安装与三隙检验工艺实体，下分选配、检验、安装三部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3.  
+- **has_step**: 选配规则：活塞环直径尺寸与活塞一样分标准尺寸和加大修理尺寸，但没有分组尺寸；标准尺寸的气缸和活塞用标准活塞环，加大尺寸的气缸和活塞则选同一修理尺寸级别的活塞环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3.  
+- **applies_when**: 换环时机：发动机处于两次大修之间做二级维护时，若测得气缸最大圆柱度误差已到0.09～0.11mm，可采用更换活塞环的办法改善发动机性能，从而拉长下次大修的间隔里程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e4.  
+- **has_value**: 活塞环弹力的意义：它是气缸获得密封的必要条件；弹力偏大会加重气缸磨损，偏小则密封性能下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5.  
+- **measured_by**: 弹力检验操作：把环放到弹力仪上并让环的开口处于水平位置，移动量块将活塞环端隙压缩到标准值，此时从量块刻度位置读出作用在环上的力，该数值就是活塞环的弹力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5.  
+- **has_step**: 漏光度的简易检查办法：把环平着装进气缸上部，再用活塞头部把它推到缸内；在环的上方盖一块比缸径略小的遮光板，缸的下方放置灯光，从上面观察环与缸壁之间是否透光；漏光程度用塞尺配合量角器量出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第一项要求：环开口左右各约 30° 的范围内不能有透光。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第二项要求：同一道环上透光处不得超过两处，而且每一处透光弧长所对应的圆心角不能大于 25°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第三项要求：同一道环上各处透光弧长对应的圆心角加在一起，不能超过 45°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第四项要求：透光缝隙不得大于 0.03mm；如果缝隙小于 0.015mm，圆心角之和可以放宽到 120°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **shown_in_figure**: 图 2-14 画出了漏光度检查的布置：一块遮光板盖在缸内的活塞环上方，灯泡放在气缸下面往上照。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e2.  
+- **has_definition**: 端隙的定义：环平装到气缸里以后两端之间留出的间隙，这一间隙通常在 0.25～0.50mm 之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3.  
+- **has_step**: 检查端隙时要把环送进气缸，书中特别提醒：送入时应借助活塞的头部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3.  
+- **shown_in_figure**: 图 2-15 画的是端隙检查：在气缸内用塞尺测量活塞环开口的间隙。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e4.  
+- **has_step**: 侧隙的滚动手感检查：把环放进环槽，沿环槽滚一整圈，环应当滚动顺畅，既不晃动，也没有卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e5.  
+- **has_limit**: 用塞尺量侧隙得到的数值：通常落在 0.02～0.05mm 之间，最大允许到 0.15mm；其余各类环是 0.03～0.07mm；油环则是 0.025～0.07mm。书中没有点明第一档数值对应的是哪一类环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **has_consequence**: 侧隙偏大带来的后果：活塞环的泵油作用变得更厉害，活塞环岸也容易因疲劳而碎裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **has_consequence**: 侧隙偏小带来的后果：环会被卡死在环槽里，结果造成拉缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **has_remedy**: 侧隙过小时的处理：可以用车削的办法把活塞环槽加宽。现代汽车的活塞环一般经过表面喷钼之类的强化处理，所以不提倡用研磨环的办法来修整侧隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **shown_in_figure**: 图 2-16 画的是侧隙检查：一只手把活塞持平，另一只手用塞尺在环与环槽之间测量。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e2.  
+- **has_definition**: 背隙的定义：活塞连同活塞环装进气缸之后，活塞环的外圆柱面与活塞环槽底面之间留出的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **measured_by**: 为了测量方便，通常把环装进环槽后，取环槽深度与活塞环径向厚度之差作为背隙值：让环落到槽底，再用深度游标卡尺读出环的外圆柱面比环岸低多少。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **has_step**: 另一种更准确的测法：把活塞环放进缸内测量环的内径，再测量活塞环槽的底径，然后计算得到背隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **has_limit**: 背隙通常在 0.5～1.0mm；如果偏小，应更换活塞环或者把环槽车深一些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **has_constraint**: 安装活塞环的一条禁令：不许把环硬性扭曲，也不许把它撑得过大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4.  
+- **has_step**: 安装顺序：先在活塞环和环槽表面抹上润滑油，然后从最下面的油环装起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4.  
+- **has_step**: 撑簧油环的装法：弹簧先装，环体后装，弹簧的接头要放在环体开口的正对面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4.  
+- **has_step**: 钢带组合油环的装法：衬簧先装，上下刮片后装；衬簧接头与上下刮片开口之间沿圆周方向要错开 3cm 以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **has_step**: 气环的朝向：带有标记的一面要朝向活塞顶部；若没有标记，就把带内台阶或内倒角的那一面朝下，千万不能装反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **has_step**: 各道环装进环槽之后，开口要彼此错开 90°～120°，并且开口部位不要正对活塞销。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **has_step**: 用活塞环卡箍把各道环收紧，再把活塞连杆组平稳、小心地推入气缸；装配时注意活塞顶上的箭头要指向发动机前端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **shown_in_figure**: 图 2-17 分两幅：a）从活塞顶看，第 1 道压缩环、第 2 道压缩环、油环刮片 1 和刮片 2 的开口相互错开，箭头指向前端；b）活塞顶的前端标记以及把活塞向下推入的方向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e2.  
+- **has_answer**: 第二篇问 7 问的是怎样测量活塞与缸壁的间隙；答案给出一种用塞尺加弹簧秤的拉力测量法，并提到用千分尺和量缸表计算的办法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **has_value**: 书中给出的活塞与气缸壁之间的间隙是 0.02～0.04mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **has_step**: 塞尺拉力法的准备：把气缸和活塞擦干净；把规格为长 200mm、宽 13mm、厚 0.03mm 的塞尺预先放在缸内承受侧压力较大的那一侧（发动机右侧）；活塞倒置且前后方向不变，让裙部大径方向对正塞尺后推入，直到下缘与气缸上平面齐平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **has_step**: 一手握住活塞，另一手用弹簧秤把塞尺拉出来；拉力应当符合规定，各缸之间的拉力差不得超过 9.8N，书中所列拉力计的标准值为 22.5～36.5N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **measured_by**: 另一种做法：用外径千分尺测出活塞的最大直径，再用量缸表测出气缸的最大直径，两者相减即得到气缸与活塞的配合间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **shown_in_figure**: 图 2-18 画的是配合间隙的测量：活塞倒置在气缸体内，拉力计勾住塞尺向上拉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e2.  
+- **has_answer**: 第二篇问 8 问的是怎样选配轴承；答案从轴颈尺寸、圆弧长度、经验检查、定位凸点与瓦背、弹性五个方面提出要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3.  
+- **has_step**: 按轴颈选配：连杆轴颈和主轴颈的修理尺寸每一级减小 0.25mm，并在数值前加“-”号表示轴颈缩小；轴承座孔的圆度和圆柱度误差不得大于 0.025mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1.  
+- **has_value**: 轴承高出量通常在 0.03～0.05mm，连杆轴承的高出量为 0.035～0.06mm；柴油机的高出量比汽油机略大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1.  
+- **measured_by**: 高出量的一种测法：把轴承装进承孔，按规定力矩拧紧两个轴承螺栓，然后将其中的一个完全松开，用间隙规检查承孔剖分面处的间隙，这个间隙就是高出量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1.  
+- **has_step**: 经验检查的做法：把轴承装好、扣上轴承盖，按规定力矩先拧紧一端的螺栓，再在另一端轴承座与盖之间的平面上插入一片 0.05mm 厚的垫片。把这一端的螺栓拧至 10～20N·m 时垫片仍抽不出来，说明轴承长度合适；能抽出来说明偏长；还没加力就已经抽不动，说明偏短，要重新选配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e2.  
+- **has_function**: 轴承定位凸点的作用：让轴承在座孔内沿圆周方向和轴向得到定位；凸点损坏失效后，轴承会发生走外圆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3.  
+- **has_remedy**: 凸点偏低的处理：可以用尖铣铣出一点来；修不好的就要重新选配轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3.  
+- **has_requirement**: 对瓦背的要求：背面应光滑且没有斑点，表面粗糙度 Ra 不得超过 1.25μm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3.  
+- **has_value**: 弹性方面的要求：新轴承的曲率半径要比轴承座孔的半径大，这样压入座孔后才能靠自身的弹力与座孔贴紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4.  
+- **has_requirement**: 其他要求：轴承合金表面不得有裂缝和砂眼；合金与瓦背之间要有一定的结合强度，用锤轻敲瓦背时声音应当清脆而不带嘶哑声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4.  
+- **shown_in_figure**: 图 2-19 用两个尺寸 P、D 以及它们之间的差值来标注轴承的弹开量。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5.  

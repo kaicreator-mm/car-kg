@@ -1,0 +1,2720 @@
+book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+page_count: 300
+pages:
+- pdf_index: 0
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+- pdf_index: 1
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 2
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 3
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 4
+  page_status: PROCESSED_TEXT
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: TOC_ALIGNED_NO_BODY_CLAIMS
+- pdf_index: 5
+  page_status: PROCESSED_TEXT
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: TOC_ALIGNED_NO_BODY_CLAIMS
+- pdf_index: 6
+  page_status: PROCESSED_TEXT
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: TOC_ALIGNED_NO_BODY_CLAIMS
+- pdf_index: 7
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 8
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 9
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 10
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 11
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 12
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 13
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 14
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 15
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 16
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 17
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 18
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 19
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 20
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 21
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 22
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 23
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 24
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 25
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 26
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 27
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 28
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 29
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 30
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 31
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 32
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 33
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 34
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 35
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 36
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 37
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 38
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 39
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 40
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 41
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 42
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 43
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 44
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 45
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 46
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 47
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 48
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 49
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 50
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 51
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 52
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 53
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 54
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 55
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 56
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 57
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 58
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 59
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 60
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 61
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 62
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 63
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 64
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 65
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 66
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 67
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 68
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 69
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 70
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 71
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 72
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 73
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 74
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 75
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 76
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 77
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 78
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 79
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 80
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 81
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 82
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 83
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 84
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 85
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 86
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 87
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 88
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 89
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 90
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 91
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 92
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 93
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 94
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 95
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 96
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 97
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 98
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 99
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 100
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 101
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 102
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 103
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 104
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 105
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 106
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 107
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 108
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 109
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 110
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 111
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 112
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 113
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 114
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 115
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 116
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 117
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 118
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 119
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 120
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 121
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 122
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 123
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 124
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 125
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 126
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 127
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 128
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F128-1
+    asset_kind: component_cutaway_figure
+    asset_status: IDENTIFIED
+    bbox:
+    - 187.3
+    - 76.1
+    - 327.3
+    - 232.6
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e2
+  note: markdown text layer + page images
+- pdf_index: 129
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F129-1
+    asset_kind: selection_chart
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 115.4
+    - 361.9
+    - 413.3
+    - 614.5
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p129:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p129:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p129:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p129:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p129:e5
+  note: markdown text layer + page images
+- pdf_index: 130
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F130-1
+    asset_kind: exploded_assembly_figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 172.1
+    - 337.8
+    - 342.5
+    - 614.4
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p130:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p130:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p130:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p130:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p130:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p130:e6
+  note: markdown text layer + page images
+- pdf_index: 131
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F131-1
+    asset_kind: lubrication_circuit_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 301.2
+    - 264.1
+    - 453.2
+    - 439.6
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p131:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p131:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p131:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p131:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p131:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p131:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p131:e7
+  note: markdown text layer + page images
+- pdf_index: 132
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F132-1
+    asset_kind: lubrication_circuit_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 130.6
+    - 154.6
+    - 383.9
+    - 374.2
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p132:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p132:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p132:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p132:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p132:e5
+  note: markdown text layer + page images
+- pdf_index: 133
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F133-1
+    asset_kind: lubrication_circuit_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 98.2
+    - 76.1
+    - 430.6
+    - 546.6
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p133:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p133:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p133:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p133:e4
+  note: markdown text layer + page images
+- pdf_index: 134
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F134-1
+    asset_kind: working_principle_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 96.6
+    - 122.6
+    - 229.0
+    - 279.2
+    note: null
+  - asset_id: c06s2-F134-2
+    asset_kind: exploded_assembly_figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 269.5
+    - 88.1
+    - 418.0
+    - 279.3
+    note: null
+  - asset_id: c06s2-F134-3
+    asset_kind: working_principle_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 150.5
+    - 429.7
+    - 364.0
+    - 603.1
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p134:e8
+  note: markdown text layer + page images
+- pdf_index: 135
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F135-1
+    asset_kind: structure_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 112.2
+    - 242.3
+    - 416.4
+    - 439.1
+    note: null
+  - asset_id: c06s2-F135-2
+    asset_kind: working_principle_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 337.2
+    - 75.1
+    - 470.6
+    - 200.1
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e8
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p135:e9
+  note: markdown text layer + page images
+- pdf_index: 136
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F136-1
+    asset_kind: schematic_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 125.9
+    - 161.0
+    - 388.6
+    - 289.4
+    note: null
+  - asset_id: c06s2-F136-2
+    asset_kind: component_cutaway_figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 317.0
+    - 386.5
+    - 465.6
+    - 615.7
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e8
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e9
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e10
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e11
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p136:e12
+  note: markdown text layer + page images
+- pdf_index: 137
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F137-1
+    asset_kind: component_cutaway_figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 244.3
+    - 186.2
+    - 476.4
+    - 362.6
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e8
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p137:e9
+  note: markdown text layer + page images
+- pdf_index: 138
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c06s2
+  assets:
+  - asset_id: c06s2-F138-1
+    asset_kind: system_layout_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 148.3
+    - 76.1
+    - 366.3
+    - 250.0
+    note: null
+  - asset_id: c06s2-F138-2
+    asset_kind: component_cutaway_figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 78.2
+    - 337.7
+    - 191.8
+    - 489.0
+    note: null
+  - asset_id: c06s2-F138-3
+    asset_kind: working_principle_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 227.0
+    - 288.1
+    - 436.2
+    - 489.0
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p138:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p138:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p138:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p138:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p138:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p138:e6
+  note: markdown text layer + page images
+- pdf_index: 139
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F139-1
+    asset_kind: circuit_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 292.2
+    - 499.3
+    - 481.0
+    - 601.2
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e8
+  note: markdown text layer + page images
+- pdf_index: 140
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F140-1
+    asset_kind: circuit_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 134.6
+    - 161.0
+    - 379.9
+    - 245.8
+    note: null
+  - asset_id: c07-F140-2
+    asset_kind: system_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 50.2
+    - 308.0
+    - 464.3
+    - 600.8
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p140:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p140:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p140:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p140:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p140:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p140:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p140:e7
+  note: markdown text layer + page images
+- pdf_index: 141
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F141-1
+    asset_kind: structure_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 91.0
+    - 223.3
+    - 437.7
+    - 358.7
+    note: null
+  - asset_id: c07-F141-2
+    asset_kind: cutaway_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 352.8
+    - 402.0
+    - 434.3
+    - 615.6
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e8
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p141:e9
+  note: markdown text layer + page images
+- pdf_index: 142
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F142-1
+    asset_kind: pictorial_view
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 84.0
+    - 260.5
+    - 430.4
+    - 549.6
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p142:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p142:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p142:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p142:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p142:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p142:e6
+  note: markdown text layer + page images
+- pdf_index: 143
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F143-1
+    asset_kind: cutaway_view
+    asset_status: NEEDS_HIGH_RES
+    bbox:
+    - 162.6
+    - 76.1
+    - 366.0
+    - 238.7
+    note: 编号16（移动衬套）、22（制动盘）等个别细小零件的引线落点在300dpi裁块下难以精确对应到零件实体，零件名称以图注文字层为准
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e8
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p143:e9
+  note: markdown text layer + page images
+- pdf_index: 144
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F144-1
+    asset_kind: assembly_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 134.6
+    - 130.3
+    - 379.9
+    - 362.5
+    note: null
+  - asset_id: c07-F144-2
+    asset_kind: principle_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 264.2
+    - 424.4
+    - 467.6
+    - 520.0
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p144:e8
+  note: markdown text layer + page images
+- pdf_index: 145
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F145-1
+    asset_kind: circuit_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 140.2
+    - 392.6
+    - 388.5
+    - 557.0
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p145:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p145:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p145:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p145:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p145:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p145:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p145:e7
+  note: markdown text layer + page images
+- pdf_index: 146
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c07
+  assets:
+  - asset_id: c07-F146-1
+    asset_kind: wiring_diagram
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 109.7
+    - 127.4
+    - 404.9
+    - 341.2
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p146:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p146:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p146:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p146:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p146:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p146:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p146:e7
+  note: markdown text layer + page images
+- pdf_index: 147
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F147-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 100.3
+    - 457.7
+    - 428.4
+    - 585.9
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p147:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p147:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p147:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p147:e4
+  note: markdown text layer + page images
+- pdf_index: 148
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F148-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 87.8
+    - 140.6
+    - 426.6
+    - 352.2
+    note: null
+  - asset_id: c08-F148-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 68.2
+    - 377.3
+    - 446.3
+    - 629.9
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p148:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p148:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p148:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p148:e4
+  note: markdown text layer + page images
+- pdf_index: 149
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F149-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 121.1
+    - 161.6
+    - 407.5
+    - 318.0
+    note: null
+  - asset_id: c08-F149-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 151.4
+    - 413.3
+    - 377.2
+    - 595.8
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p149:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p149:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p149:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p149:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p149:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p149:e6
+  note: markdown text layer + page images
+- pdf_index: 150
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F150-1
+    asset_kind: DIAGRAM
+    asset_status: PARTIAL
+    bbox:
+    - 46.6
+    - 130.3
+    - 467.9
+    - 363.3
+    note: 图内左上、右下两个无内部细节的圆角矩形没有任何标注，所指部件无法确认; 前桥下方标有'万向节'的短轴所连接的矩形没有标注，所指部件无法确认
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p150:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p150:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p150:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p150:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p150:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p150:e6
+  note: markdown text layer + page images
+- pdf_index: 151
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F151-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 115.4
+    - 131.5
+    - 413.3
+    - 415.7
+    note: null
+  - asset_id: c08-F151-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 91.0
+    - 466.4
+    - 437.6
+    - 641.6
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p151:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p151:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p151:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p151:e4
+  note: markdown text layer + page images
+- pdf_index: 152
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F152-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 145.9
+    - 76.2
+    - 368.5
+    - 204.0
+    note: null
+  - asset_id: c08-F152-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 195.4
+    - 229.0
+    - 319.2
+    - 436.8
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p152:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p152:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p152:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p152:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p152:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p152:e6
+  note: markdown text layer + page images
+- pdf_index: 153
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F153-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 56.2
+    - 88.2
+    - 472.5
+    - 451.7
+    note: null
+  - asset_id: c08-F153-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 290.0
+    - 519.2
+    - 480.0
+    - 636.0
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p153:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p153:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p153:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p153:e4
+  note: markdown text layer + page images
+- pdf_index: 154
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F154-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 87.8
+    - 269.5
+    - 426.6
+    - 432.1
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p154:e8
+  note: markdown text layer + page images
+- pdf_index: 155
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08
+  assets:
+  - asset_id: c08-F155-1
+    asset_kind: DIAGRAM
+    asset_status: PARTIAL
+    bbox:
+    - 50.5
+    - 137.4
+    - 253.6
+    - 281.3
+    note: 图8-14 图内没有文字标注或编号，各杆件和铰点的名称无法从图上读出
+  - asset_id: c08-F155-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 278.3
+    - 151.0
+    - 478.1
+    - 281.3
+    note: null
+  - asset_id: c08-F155-3
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 162.0
+    - 348.1
+    - 366.6
+    - 529.1
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e6
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e7
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p155:e8
+  note: markdown text layer + page images
+- pdf_index: 156
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08b
+  assets:
+  - asset_id: c08b-F156-1
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 72.8
+    - 76.2
+    - 441.7
+    - 298.3
+    note: null
+  - asset_id: c08b-F156-2
+    asset_kind: figure
+    asset_status: PARTIAL
+    bbox:
+    - 143.3
+    - 375.1
+    - 371.3
+    - 502.5
+    note: 编号 5、6、8、9 的引线终点在活塞左端及固定法兰附近密集，未能逐条确认各自落点; 补偿孔 A、进油孔 B 在剖视图中各自对应的具体孔道未能在图上逐一指认（仅引线端可见）;
+      图注编号 6 印作“间芯”，是否为“阀芯”的排印差错原书未说明
+  - asset_id: c08b-F156-3
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 283.4
+    - 545.9
+    - 469.9
+    - 633.5
+    note: 图中未画出正文所述的放气螺塞零件，A、B 仅以孔口引线标出
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p156:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p156:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p156:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p156:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p156:e5
+  note: markdown text layer + page images
+- pdf_index: 157
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08b
+  assets:
+  - asset_id: c08b-F157-1
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 73.3
+    - 443.0
+    - 455.4
+    - 622.4
+    note: null
+  - asset_id: c08b-F157-2
+    asset_kind: formula
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 224.3
+    - 362.0
+    - 303.1
+    - 376.9
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p157:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p157:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p157:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p157:e4
+  note: markdown text layer + page images
+- pdf_index: 158
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08b
+  assets:
+  - asset_id: c08b-F158-1
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 157.4
+    - 287.9
+    - 357.0
+    - 468.3
+    note: null
+  - asset_id: c08b-F158-2
+    asset_kind: formula
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 68.1
+    - 99.7
+    - 429.5
+    - 111.4
+    note: null
+  - asset_id: c08b-F158-3
+    asset_kind: formula
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 205.5
+    - 130.7
+    - 310.4
+    - 142.9
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p158:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p158:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p158:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p158:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p158:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p158:e6
+  note: markdown text layer + page images
+- pdf_index: 159
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08b
+  assets:
+  - asset_id: c08b-F159-1
+    asset_kind: figure
+    asset_status: PARTIAL
+    bbox:
+    - 167.3
+    - 76.1
+    - 361.5
+    - 330.9
+    note: 编号 4、5、6、7、8 的引线终点在齿轮组中部密集，未能逐条确认各自所指的具体齿轮; 倒档惰轮（7）所装轴的位置在图中未能确认; 原图内嵌位图原生分辨率约
+      70dpi，再放大无更多信息
+  - asset_id: c08b-F159-2
+    asset_kind: figure
+    asset_status: PARTIAL
+    bbox:
+    - 49.4
+    - 419.6
+    - 243.2
+    - 599.6
+    note: 编号 4、6、7 的引线终点相互靠近，未能逐条确认各自所指的齿轮或同步器; 粗黑折线折弯处对应的具体齿轮对，只能按其相对位置判断，未能由引线确认;
+      轴端的弧形转向箭头只能判断上下两轴转向相反，未能可靠判别顺时针或逆时针
+  - asset_id: c08b-F159-3
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 273.2
+    - 394.0
+    - 479.3
+    - 599.7
+    note: 轴端的弧形转向箭头只能判断上下两轴转向相反，未能可靠判别顺时针或逆时针
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p159:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p159:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p159:e3
+  note: markdown text layer + page images
+- pdf_index: 160
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08b
+  assets:
+  - asset_id: c08b-F160-1
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 42.2
+    - 162.1
+    - 254.5
+    - 344.7
+    note: “三档齿轮”与“三档/四档同步器套的运动”两条引线的精确落点处于齿轮密集区，仅能按相对位置判断
+  - asset_id: c08b-F160-2
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 268.8
+    - 157.7
+    - 472.2
+    - 344.7
+    note: null
+  - asset_id: c08b-F160-3
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 50.9
+    - 442.3
+    - 463.6
+    - 588.5
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e4
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e5
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e6
+  note: markdown text layer + page images
+- pdf_index: 161
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08b
+  assets:
+  - asset_id: c08b-F161-1
+    asset_kind: figure
+    asset_status: PARTIAL
+    bbox:
+    - 134.8
+    - 76.1
+    - 393.9
+    - 224.8
+    note: 编号 2、3、4、5、11、13 的引线终点落在齿轮与同步器密集区，未能逐条确证各自所指
+  - asset_id: c08b-F161-2
+    asset_kind: figure
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 111.5
+    - 288.0
+    - 417.1
+    - 531.0
+    note: 编号 3、4 引线所指的接合套符号画在两轴之间区段，其归属轴在图上未逐条确认（正文明确三、四档与五档同步器装在输入轴上）
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p161:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p161:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p161:e3
+  note: markdown text layer + page images
+- pdf_index: 162
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08c
+  assets:
+  - asset_id: c08c-162-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中下部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2
+  note: markdown text layer; extracted by the main session (page images opened except
+    pdf 165, text only)
+- pdf_index: 163
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08c
+  assets:
+  - asset_id: c08c-163-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部约四分之三
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e2
+  note: markdown text layer; extracted by the main session (page images opened except
+    pdf 165, text only)
+- pdf_index: 164
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08c
+  assets:
+  - asset_id: c08c-164-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部
+    note: null
+  - asset_id: c08c-164-2
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中下部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3
+  note: markdown text layer; extracted by the main session (page images opened except
+    pdf 165, text only)
+- pdf_index: 165
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08c
+  assets: []
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e3
+  note: markdown text layer; extracted by the main session (page images opened except
+    pdf 165, text only)
+- pdf_index: 166
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08c
+  assets:
+  - asset_id: c08c-166-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部约四分之三
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e2
+  note: markdown text layer; extracted by the main session (page images opened except
+    pdf 165, text only)
+- pdf_index: 167
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08c
+  assets:
+  - asset_id: c08c-167-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部约二分之一
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3
+  note: markdown text layer; extracted by the main session (page images opened except
+    pdf 165, text only)
+- pdf_index: 168
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08d
+  assets:
+  - asset_id: c08d-168-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下半部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2
+  note: markdown text layer + page images; extracted by the main session
+- pdf_index: 169
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08d
+  assets:
+  - asset_id: c08d-169-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中下部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3
+  note: markdown text layer + page images; extracted by the main session
+- pdf_index: 170
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08d
+  assets:
+  - asset_id: c08d-170-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部
+    note: null
+  - asset_id: c08d-170-2
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e4
+  note: markdown text layer + page images; extracted by the main session
+- pdf_index: 171
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08d
+  assets:
+  - asset_id: c08d-171-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部
+    note: null
+  - asset_id: c08d-171-2
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4
+  note: markdown text layer + page images; extracted by the main session
+- pdf_index: 172
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08d
+  assets:
+  - asset_id: c08d-172-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面右上
+    note: null
+  - asset_id: c08d-172-2
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下半部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e4
+  note: markdown text layer + page images; extracted by the main session
+- pdf_index: 173
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c08d
+  assets:
+  - asset_id: c08d-173-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部
+    note: null
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e2
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e4
+  note: markdown text layer + page images; extracted by the main session
+- pdf_index: 174
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 175
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 176
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 177
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 178
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 179
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 180
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 181
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 182
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 183
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 184
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 185
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 186
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 187
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 188
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 189
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 190
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 191
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 192
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 193
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 194
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 195
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 196
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 197
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 198
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 199
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 200
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 201
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 202
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 203
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 204
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 205
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 206
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 207
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 208
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 209
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 210
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 211
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 212
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 213
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 214
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 215
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 216
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 217
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 218
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 219
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 220
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 221
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 222
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 223
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 224
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 225
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 226
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 227
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 228
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 229
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 230
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 231
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 232
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 233
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 234
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 235
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 236
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 237
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 238
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 239
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 240
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 241
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 242
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 243
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 244
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 245
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 246
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 247
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 248
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 249
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 250
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 251
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 252
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 253
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 254
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 255
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 256
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 257
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 258
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 259
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 260
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 261
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 262
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 263
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 264
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 265
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 266
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 267
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 268
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 269
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 270
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 271
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 272
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 273
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 274
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 275
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 276
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 277
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 278
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 279
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 280
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 281
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 282
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 283
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 284
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 285
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 286
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 287
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 288
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 289
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 290
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 291
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 292
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 293
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 294
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 295
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 296
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 297
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 298
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+- pdf_index: 299
+  page_status: PENDING
+  section_ids: []
+  assets: []
+  evidence_ids: []
+  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'

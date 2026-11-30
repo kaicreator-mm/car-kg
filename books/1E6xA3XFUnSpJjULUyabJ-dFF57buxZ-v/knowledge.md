@@ -1,0 +1,878 @@
+# Automotive book knowledge (canonical-derived)
+
+Source: `book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v`
+
+Review: `GENERATED_REVIEW_PENDING`
+
+This is an original summary, not a reproduction of source text; scope and evidence follow each claim.
+
+- **primary_failure_mode**: 阀体本身的失效主要是阀孔或滑阀的机械磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
+- **may_cause**: 阀孔或滑阀磨损会使滑阀（在电磁阀调节后的油压作用下）反应迟钝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
+- **may_cause**: 阀孔或滑阀磨损会使滑阀出现卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
+- **may_cause**: 滑阀反应迟钝等异常超出变速器电控单元的调节范围后，会出现故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
+- **may_cause**: 滑阀卡滞等异常超出变速器电控单元的调节范围后，会出现换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
+- **receives_pressure_commands_from**: 大多数阀体内装有电磁阀；电磁阀按变速器电控单元发出的指令来对液压实施调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
+- **inspection_scope**: 作者定位：阀体检查实质是对机械磨损的检查；电磁阀检测同等重要但另行成章。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
+- **may_cause**: 滑阀与阀孔的磨损会导致油压泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e2.  
+- **tcu_compensation_capability**: 磨损泄漏若走向是漏进油底壳，电控单元还能将其补偿掉一部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e2.  
+- **may_cause**: 磨损导致油压从一个油路漏向另一个油路时，形成油路的交叉泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e2.  
+- **tcu_compensation_capability**: 对油路交叉泄漏，电控单元就很难补偿了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e2.  
+- **root_cure_requirement**: 作者论断：想从根源上消除阀体故障，就得保证阀体（含阀芯与阀孔两方）不存在机械磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e2.  
+- **normal_operation_effect**: 油压从阀体上方进入分别作用于主调压阀滑阀两端，滑阀在液压推力与弹簧力平衡作用下轴向运动，这本身并不会导致阀体磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e4.  
+- **depicted_assembly**: 图3-3为一幅典型主调压阀-增压阀系列剖视渲染图，带14处部件/油路标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e3.  
+- **applies_to**: 图3-3标注提示：注意阀和孔的配合间隙，可目测此处或做真空测试。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e3.  
+- **visual_signature**: 偏磨的典型表现形式是边缘呈现出月牙形的光亮区域（图3-4和图3-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e1.  
+- **prevalence**: 作者经验：偏磨（月牙形光亮区域）是阀体中最普遍的磨损原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e1.  
+- **formation_mechanism**: 偏磨机理：单向油压使滑阀单边受力，运动过程中单边磨损阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e1.  
+- **inspects**: 检查阀孔时应换用不同角度观察，必要时借助聚焦的手电筒，留意阀孔表面有无光亮区域。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e1.  
+- **depicted_example**: 图3-4为月牙形磨损区域的第一张实拍特写。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e3.  
+- **depicted_example**: 图3-5为月牙形磨损区域的第二张实拍特写（从孔口向内观察）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e4.  
+- **may_cause**: 作用于滑阀一端的调压弹簧在挤压时给滑阀一个偏出中线的作用力，推动滑阀轴向运动的同时把滑阀往阀孔壁上挤压，造成偏磨。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e2.  
+- **indicates**: 边缘带尖角的磨损形式（图3-6）与月牙形不同，是弹簧作用的结果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e2.  
+- **depicted_example**: 图3-6为弹簧引起磨损的实拍，磨损边缘带尖角。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e5.  
+- **applies_to**: 检查阀体过程中碰到弹簧时，应对其长度与有无偏斜进行检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e2.  
+- **observable_effect**: 受疲劳强度影响，同种弹簧失效后会明显变短且有一定偏斜，这种弹簧需要更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e2.  
+- **triggered_by**: 明显变短且有偏斜的疲劳弹簧就是需要更换的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e2.  
+- **depicted_example**: 图3-7展示同一种弹簧失效前后的对比。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e6.  
+- **reference_data_source**: 弹簧长度基准的两种来源：查资料，或实测新阀体自建资料。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e2.  
+- **primary_inspection_target**: 检查阀体时不能只盯着阀芯，最要紧的部位是阀孔，特别是其两端位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e8.  
+- **harder_than**: 阀芯表面硬度高于阀体，所以很多情况下滑阀看起来没有磨损，阀孔却已经出现磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e8.  
+- **depicted_example**: 图3-8展示的滑阀在工作面的边缘上已出现明显磨损。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e7.  
+- **wear_implication**: 滑阀工作面边缘已见明显磨损时务必检查阀孔，此时阀孔往往已磨得很严重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e8, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e1.  
+- **shape_features**: 图3-6这种阀最容易磨损：一头长杆连接较硬调压弹簧，弹簧偏向作用力引起滑阀运动中摆动，油压下更易偏磨；边缘尖角易磨损且更易磨损阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e1.  
+- **earliest_wear_site_in**: 大多数阀体内的电磁阀调节阀都是这种形状，导致几乎所有变速器阀体中电磁阀调压阀基本都是最先磨损的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e1.  
+- **premature_failure_risk**: 高电控车型电磁阀调压阀运动频率更高、更易过早失效，应作为阀体重点检查部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e1.  
+  Applicability: `{"transmissions":["大众09G","宝马ZF6HP","爱信AW55-50","丰田U660","丰田U760","丰田U250","奔驰722.9"]}`  
+- **part_number**: 图3-9显示5HP19上后阀板中容易磨损的降压阀（85755-09K）与配合弹簧；正文称其为帕萨特01V阀体上方小阀板的降压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e2.  
+  Applicability: `{"transmission":"大众01V（ZF 5HP19）"}`  
+- **may_cause**: 帕萨特01V阀体上方小阀板内的降压阀常把阀孔磨坏，使电磁阀输出油压变得不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e3.  
+  Applicability: `{"transmission":"大众01V（ZF 5HP19）"}`  
+- **may_cause**: 电磁阀输出油压不正常会产生换档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e3.  
+  Applicability: `{"transmission":"大众01V（ZF 5HP19）"}`  
+- **may_cause**: 电磁阀输出油压不正常会产生换档打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e3.  
+  Applicability: `{"transmission":"大众01V（ZF 5HP19）"}`  
+- **may_cause**: 电磁阀输出油压不正常可导致离合器烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e3.  
+  Applicability: `{"transmission":"大众01V（ZF 5HP19）"}`  
+- **may_damage**: 滑阀失效的另一原因是阀芯表面镀膜质量不佳：后市场粗制滥造阀芯只用普通软阳极电镀而非硬度最高的硬阳极电镀，在电泳和机械磨损综合作用下阀芯易被破坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e4.  
+- **structural_property**: 硬阳极电镀层结构特性：50%厚度长入铝基体、膜不导电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e4.  
+- **may_cause**: 阀芯表面镀膜质量不佳时，阀体上驱动电磁阀的电流会通过阀芯表面，基体金属在电流作用下发生电泳，造成阀芯腐蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e4.  
+- **depicted_example**: 图3-10展示阀芯电泳腐蚀的实际形貌。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e5.  
+- **hardness_relation**: 作者提醒：阳极电镀膜表面硬度约为钢的2倍，但表面有镀层不等于硬阳极电镀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e4.  
+- **assesses**: 检测阀芯质量是否合格可用刀片或锉刀划阀芯表面，看是否留下痕迹；若滑阀表面被划伤，应立刻丢弃此阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e4.  
+- **depicted_procedure**: 图3-11用HRC60与HRC40两种锉刀对比演示硬阳极电镀的硬度测试判据。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p38:e6.  
+- **wear_timing_variance**: 磨损并非遍及所有滑阀，出现与否及早晚取决于阀的设计和工作状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **prone_to**: 一般来说所有的调压阀都容易出现磨损，主调压阀在列。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **prone_to**: 一般来说所有调压阀都容易出现磨损，电磁阀调压阀（次级调压阀之一）在列。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **prone_to**: 次级调压阀类别（电磁阀调压阀、离合器控制阀或锁止调压阀等）一般来说容易出现磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **prone_to**: 离合器控制阀作为次级调压阀之一，一般来说容易出现磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **prone_to**: 锁止调压阀作为次级调压阀之一，一般来说容易出现磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **cause_for_regulator_valves**: 调压阀易磨损的原因之一：频繁的小振幅高频率往复振动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **aggravating_factor**: 易偏斜的阀形状加较硬弹簧会加重偏磨。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e1.  
+- **circled_wear_prone_valves**: 图3-12奔驰722.9阀体油路示意图以椭圆圈出四处易磨损阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e3.  
+  Applicability: `{"transmission":"奔驰722.9"}`  
+- **wear_prone_sites**: 奔驰722.9某些阀体因材质较软，上述调压阀类易出现阀孔严重磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e2.  
+  Applicability: `{"transmission":"奔驰722.9"}`  
+- **first_wear_site**: 大众09G下阀板上最先磨、最常见的易损点是电磁阀调压阀，多表现为阀孔严重磨坏，令电磁阀的控制出问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e4.  
+  Applicability: `{"area":"下阀板","transmission":"大众09G"}`  
+- **next_common_wear_site**: 大众09G下阀板上仅次于电磁阀调压阀的常见阀孔磨损部位是次级调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e4.  
+  Applicability: `{"area":"下阀板","transmission":"大众09G"}`  
+- **next_common_wear_site**: 大众09G下阀板上主调压阀也是常见的阀孔磨损部位（次序在次级调压阀之后）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e4.  
+  Applicability: `{"area":"下阀板","transmission":"大众09G"}`  
+- **clutch_control_valve_feature**: 09G离合器控制阀结构特征与对应阀孔易损区的成因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e4.  
+  Applicability: `{"transmission":"大众09G"}`  
+- **may_cause**: 这些离合器控制阀的阀孔磨坏后，经电磁阀调节的油压作用其上，阀动作会变得迟缓或走不到位，从而破坏离合器控制的正时性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e4.  
+  Applicability: `{"transmission":"大众09G"}`  
+- **may_cause**: 离合器控制正时性被破坏会出现换档打滑的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e4.  
+  Applicability: `{"transmission":"大众09G"}`  
+- **may_cause**: 离合器控制正时性被破坏会出现换档冲击的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e4.  
+  Applicability: `{"transmission":"大众09G"}`  
+- **frequent_failure_site**: 现代/起亚A4CF1/2的下阀板之所以经常要整体更换，在于其下阀板上的电磁阀调压阀几乎总在发生阀孔磨损；该阀形状与图3-9类似，弹簧作用下更易磨损阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p39:e5, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e1.  
+  Applicability: `{"area":"下阀板","transmission":"现代/起亚A4CF1/2"}`  
+- **material_property**: A4CF1/2阀体材质偏软是其阀孔易磨损的内在原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e1.  
+  Applicability: `{"transmission":"现代/起亚A4CF1/2"}`  
+- **repair_limitation**: 对A4CF1/2电磁阀调压阀阀孔磨损，单纯换阀体或换单个阀芯都不能根治。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e1.  
+  Applicability: `{"transmission":"现代/起亚A4CF1/2"}`  
+- **repair_target**: 要修复A4CF1/2电磁阀调压阀阀孔磨损部位而不是更换整个阀体，需要使用图3-15中这种加以阀套设计的改良阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e1.  
+  Applicability: `{"transmission":"现代/起亚A4CF1/2"}`  
+- **prevents**: 图3-15的改良阀芯与阀套经精密配合设计并采用升级耐磨材质，可让阀孔、阀芯和阀套三者不再发生磨损，解决该部位使用寿命问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e1.  
+  Applicability: `{"transmission":"现代/起亚A4CF1/2"}`  
+- **inspection_summary**: 作者小结：检查阀体应着重查看各种压力调节阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e2.  
+- **circled_wear_prone_sites**: 图3-13以圈选标注大众09G下阀板维修中看到的易损点。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e3.  
+  Applicability: `{"transmission":"大众09G"}`  
+- **depicted_damage**: 图3-14展示A4CF1下阀板电磁阀调压阀阀孔严重磨损的实例。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p40:e4.  
+  Applicability: `{"transmission":"现代/起亚A4CF1/2"}`  
+- **kit_composition**: 图3-15展示阀套式改良修复件及其安装工具包的组成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e1.  
+  Applicability: `{"transmission":"现代/起亚A4CF1/2"}`  
+- **fault_root_share**: 作者论断：电控自动变速器大部分故障根源在阀体，机理由运动频率与磨损解释。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e2.  
+- **typical_usage**: 行业现状：阀体修复是自动变速器机械部件中最复杂的部分，换总成是主流排查手段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e2.  
+- **industry_status**: 作者对国内阀体翻新检测行业现状的评价性论断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e2.  
+- **reliability**: 作者反例：拆阀体后在耳边晃动加肉眼观察是多数工人判断阀体好坏的步骤，但信息方向相反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e3.  
+- **applicability_scope**: 作者对铜棒蘸水研磨法的适用范围与风险的限定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e4.  
+- **may_aggravate**: 在新型电控变速器阀孔已磨损的情况下再用铜棒蘸水研磨阀孔内壁，会加剧滑阀卡滞的风险。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e4.  
+- **clearance_wear_feedback**: 由滑阀在阀孔内的受力状态与偏磨因素可理解的道理：间隙越大越易磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e4.  
+- **depicted_example**: 图3-4、图3-5为偏磨月牙形光亮区域的两张实拍记录。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e4.  
+- **quality_requirement**: 第三节点题句：阀体质量保证依赖科学的检测与修复工艺及系统（培训），句子跨页未完。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e5.  
+- **requires_precondition**: 作者要求相关人员接受这些工艺培训，日常操作中严格按照既定的工艺规范来做，并得到有效监督；本句开头在上一页，主语未出现在本页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **has_source_basis**: 书中说明，下文关于如何对完整阀体做翻新的工艺流程介绍，取材于国外行业的一些经验总结，定位为可供参考，面向阀体维修和翻新的技术人员。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **depends_on**: 作者观点：维修阀体最关键的因素在于操作者做事是否细心认真、是否善于学习和思考，这比昂贵的设备重要得多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **is_assessed_as**: 书中先澄清一种常见误解：很多人以为要维修阀体，就必须有大量设备投入，并对油路有非常深入的知识；作者认为事实并非如此。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **leads_to**: 作者认为这种认识往往把人引向两种结果：一是害怕阀体维修，靠更换阀体总成来解决问题；二是把重金投到昂贵的阀体设备上，最终收效甚微。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **can_be_solved_with**: 作者称有很多阀体问题其实可以靠成本很低的小工具来解决，而能否合理使用这些工具，依靠的是人员的技术素养。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **cannot_replace**: 再制造概念流行之后，不少人以为靠规范的再制造流程就能把人员因素降到最低，从而减少人为随意操作造成的质量问题；作者认为，没有好的技术人员和维修人员，既不可能设计出好的工艺规范，也不可能把已制定好的工艺规范执行好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **differs_from**: 变速器后市场企业（书中包括维修企业和再制造企业）要再利用大量旧零件，作者认为其难点和技术侧重点与原厂制造新件完全不同，对人员素质的依赖比生产厂商大很多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **differs_from**: 作者特别把这一点与发动机的再制造工艺区分开：发动机再制造主要依赖机加工的水平，而变速器后市场企业对人员素质的依赖要大得多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **requires**: 作者认为，如果不对人员的技术培训加以重视，一定是事倍功半。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **has_process_guidance**: 作者建议阀体从变速器上拆下来之后先别急着完全解体，因为在完全解体之前还有不少简单而实用的检测步骤可以进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_inspection_item**: 完全解体之前首先可以检查的一项是阀体密封垫，见图3-16。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **may_cause**: 密封垫不良会造成阀体油路之间的交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **may_cause**: 密封垫不良会造成变速器入档滞后。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **may_cause**: 密封垫不良会造成离合器损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_design_characteristic**: 按书中数据，美款变速器新的阀体垫厚度通常在 0.20～0.23 mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_design_characteristic**: 在正常的阀体紧固力矩之下，新阀体垫的厚度会减小到 0.15～0.18 mm（同为美款变速器的数据）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_defect**: 密封垫上出现任何缺陷都会带来问题：比如一个被单向锁球压出的印记，就可能使密封垫局部的厚度增大 0.2 mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_defect**: 一个原先已经使用过的衬垫，被书中列为会造成油路交叉渗漏的密封垫缺陷之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_defect**: 阀体隔板没有和密封垫对准也属密封垫缺陷，可能会使厚度增大 0.3 mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_possible_cause**: 书中指出，上述这些密封垫缺陷（锁球压痕、用过的衬垫、隔板未对准）都会造成油路交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **performs_function**: 阀体的初步检查能够提前把一些明显的故障点排除掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **has_known_fault_site**: 书中以图3-17 中的 4L60E 阀体为例：图上显示的 3 个地方（A、B、C）就是可以最先确定的故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **leads_to**: A 处的 L 形定位销没有放准确，会导致无 4 档的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **leads_to**: B 处的冷却阀被卡滞在关闭位置，会导致油温过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **leads_to**: B 处冷却阀卡在关闭位置，还会使 TCC 的表现变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **may_cause**: C 处的油路板上出现冲孔印记，可能会造成油路交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **has_inspection_guidance**: 作者提示，接手的阀体若已被别人修理过，问题往往反而更复杂，这时需要更多地关注一些细节地方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **tested_by**: 在油路板上观察各滑阀的边缘有没有撬痕时（见图3-18），用指甲去检查阀芯的边缘是一个常用的好办法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **has_inspection_criterion**: 书中的要求是：滑阀工作表面的边缘一定不能有撬痕。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **leads_to**: 滑阀的尖锐表面一旦被破坏，将会引起滑阀卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **uses_tool**: 图3-19 显示了正确挑动滑阀的方法：使用一字旋具去挑动滑阀的内侧面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **prohibits_contact_with**: 挑动滑阀时绝对不要触及滑阀工作面的边缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **illustrated_by**: 图3-16 是阀体密封垫的实物照片：深色垫片上分布着大小、形状不一的孔，图中没有标注文字和尺寸数据。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e2.  
+- **illustrated_by**: 图3-17（阀体的密封面）是 4L60E 阀体油路板的局部照片，上面用虚线圆加字母标出三处：A 在右上、C 在中部、B 在右下。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **illustrated_by**: 图3-18 的照片显示：手指捏住一根阶梯形滑阀，用拇指指甲贴着阀芯的棱边进行检查。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e4.  
+- **illustrated_by**: 图3-19 的照片显示：一字旋具的刀头伸到阀体内滑阀的内侧面处，旁边放着弯钩状挑针和另一把旋具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e5.  
+- **has_principle**: 阀体各油路是相互联系的，其中一些油路是从别的油路分支出来的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **has_check_order**: 对具体的换档故障，要按“执行元件、分支油路、主油路”这一次序倒过来检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **diagnosed_by**: 遇到档位缺失或换档故障码时，先检查该档的动力传动图，然后根据油路图，从离合器油路开始倒着检查到相关的控制阀；作者把它比作照着地图倒推，找回故障的起点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **requires_checking**: 故障现象若是换档打滑、延迟或其他换档品质方面的问题，就需要检查所有的调压油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **requires_checking**: 换档打滑、延迟或其他换档品质问题，还需要检查所有的增压油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **diagnosed_by**: 若是 TCC 锁止故障码或打滑问题，就从变矩器开始倒着往回查，一直回到主调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **has_possible_cause**: 书中强调，从变矩器到主调压阀之间，任何一个中间环节都会导致锁止故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **diagnosed_by**: 通用别克 4T65E 变速器出现换档品质问题时，依照图3-20 所示逐级往回追查，先后涉及七个部件：先查蓄能器，随后依次是蓄能器阀、转矩信号阀、EPC 电磁阀和 AFL 阀，最后是主调压阀与增压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+  Applicability: `{"make":"通用别克","transmission_code":"4T65E"}`  
+- **diagnosed_by**: 若是锁止故障，则从变矩器查起，先查阀体里的锁止控制阀和锁止调压阀，随后检查 AFL 阀与 EPC 电磁阀，再往下是转矩信号调节阀和增压阀，最后到主调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+  Applicability: `{"make":"通用别克","transmission_code":"4T65E"}`  
+- **has_common_fault**: 另一个例子是丰田 U250E：书中的常见故障是离合器容易烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_diagnostic_use**: 对 U250E 离合器烧毁问题的分析路径：在传动图上逐档核对 C0、C1、B1、B2、B3 的作用情况，看有没有离合器在应当工作时得不到足够供油，或在不应工作时油路里仍有油压，然后顺着离合器反查到控制它的油路；本句开头承接上页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_failure_pattern**: 在 U250E 上，C0 与 C1 这两个离合器按书中说法属于经常烧损的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_possible_cause**: 其烧毁的故障根源之一，是阀体中的离合器作用控制阀（图3-21）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_design_attribute**: 这个离合器控制阀因为阀的长度较长，热车时容易发生卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **performs_function**: 该阀的职能是一个开关阀：决定通往 C1（前进档离合器）、C0（直接档离合器）与 B1（2档制动器）油路的油液通断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **leads_to**: 阀卡住时这些离合器、制动器的供油失常：换档过程中有时两个离合器没有一个进入作用状态，发动机在空档上转动，驾驶人换档时会感觉打滑和脱档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **leads_to**: 另一种卡滞后果是有时两个离合器同时处于作用状态，变速器同时处在两个档位上，即书中所称的“打结状态”，换档时能明显感到不顺畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **reduces_atf_flow**: 此外，阀在卡滞状态下会削减流向 C0、C1、B1 的 ATF 流量，极端时这些执行元件完全得不到流量，这正是它们反复烧毁的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **illustrated_by**: 图3-21 为产品渲染图：一只多台阶滑阀正从标注为“U150/U250下阀板”的铝阀板孔中抽出，标注离合器作用控制阀及零件号 27741-18K，另标注弹簧与端塞，左下角是标注“工具包 F-27741-TL18”的工具包和两根杆状工具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e3.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **illustrated_by**: 图3-20 是方框加箭头的油路关系图：主油压进入 AFL阀；AFL阀分出三条去向——EPC电磁阀、1-2、3-4换档电磁阀，以及沿顶部标为主油压的连线进入转矩信号调节阀；EPC电磁阀也指向转矩信号调节阀；转矩信号调节阀分出标为转矩信号的支路进入 1-2、2-3、3-4 蓄压阀框并指向换档品质，同时向下进入增压阀；增压阀经标为增压信号的箭头进入主调压阀；主调压阀分出标为调节主油压的油路，一路回到主油压管线，一路向下进入 TCC锁止作用阀/TCC锁止调压阀框，该框再指向变矩器锁止问题。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e2.  
+  Applicability: `{"make":"通用别克","transmission_code":"4T65E"}`  
+- **tested_by**: 阀体彻底分解之前可用的油路测试手段，书中列举了湿气测试、真空测试、气压测试、光照与滑阀摆动等几种，并说明它们各有长短。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **requires_precondition**: 书中给这些分解前测试定了一个共同前提：先把阀体洗净并彻底吹干，否则测试效果会打折扣。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **has_usage_timing**: 作者纠正“测阀体就要用阀体测试仪”的想法：分解前的旧阀体一般不上测试仪，因为杂质会弄脏测试仪里的测试液；这类综合测试安排在修复完、装好电磁阀之后；修复前后各测一遍既被杂质问题挡住，也因太费时、时间成本过高而不可行，成熟的翻新厂商都只在修复并组装后测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **has_usage_limitation**: 书中的另一个提醒：一线修理工不会拿阀体测试仪去找故障点，那样既费时又对人的要求过高；他们需要的是又快又简单的手段，用来找出阀体上需要修复的磨损部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **illustrated_by**: 图3-22 是三幅圆形特写加一幅矩形照片的拼图：左为阀体上夹装湿气测试板、手指指向油路口的湿气测试；中为标注“4L60E压力调节阀”的阀孔内滑阀端部、间隙透光的特写（光照法）；右为两把旋具插入油路开口摇动滑阀、阀端插有硬币的特写，标注“插入硬币使阀移动到其工作位置”（摆动法）。两处引线标注文字均可辨认。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e2.  
+- **has_procedure**: 光照法的做法：借助高强度手电筒看目测范围内的磨损，间隙大到一定程度时，光线能穿过去而被看到；书中视之为目测范围内有效的观察手段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3.  
+- **has_procedure**: 摆动法的操作（图3-22 右图）：往 4L60E 主调压阀里放一枚硬币，把阀推到它的工作位置——书中特别说明滑阀停着的位置未必就是工作位置——然后用两把一字旋具插进油路开口去摇动滑阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **detects**: 若滑阀或阀孔磨损严重，摇动时手上能感到明显的晃动；书中评价：只要阀被准确放到工作位置，这个办法虽然简单却很有效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **uses_tool**: 湿气测试法（图3-22 中左图）用调低了压力的压缩气，经一块简单的湿气测试板把气吹进待测油路口，该测试板的索奈克斯零件号为 SWAT-P1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **requires_precondition**: 湿气测试对气源有硬性要求：气压必须低于 30lbf/in²；同时要先往被测油路里滴少量 ATF。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **detects**: 判读方式：一旦阀孔或滑阀有磨损，油路里的 ATF 很快就会被气流从相邻油路口顶出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_advantage**: 书中对湿气测试法的评价是简单、有效、花钱极少，过去在国外行业里用得很普遍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_limitation**: 它的短板在于给不出量化结果、数据无从记录，全凭工人手上的经验；面对更精密的电控变速器精度不够用，所以这几年逐步让位给真空测试法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_principle**: 真空测试法的原理：拿真空泵对油路抽真空，磨损越厉害，读数掉得越低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_advantage**: 书中认为真空法精度好、上手容易，还能留下可记录的量化数据，对一线工人来说是最实用的手段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **uses_tool**: 真空测试要配索奈克斯 VACTEST-01K 真空调试台（见图3-23），再接一台真空泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_cost**: 成本方面：比湿气测试法略贵一点，可跟昂贵的阀体测试仪一比，只能算很小的投入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **requires_calibration**: 书中的硬性要求：真空测试台在投入使用前必须先做校验，没校验过的台子读数不作数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2.  
+- **has_calibration_procedure**: 校验共六步，须结合图3-25 的指示来做：先装好台子并确认 TEST 与 CAL 两个接头之间没有接扩口软管；打开电子真空泵；调 PUMP 阀门让真空表（满量程 30inHg）停在 5inHg；用手指堵住台子侧面面板上的标定节流孔；调 BLEED 阀门把读数提到 25inHg；如此往复，直到 5inHg 与 25inHg 两个读数都能稳定达到。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2.  
+- **illustrated_by**: 图3-23 实物照片：深色块体印有 sonnax 标识与 TEST、CAL 两个接口小字，上方装一只真空表，两个滚花旋钮由箭头标注为 BLEED 与 PUMP；一条湿气测试板带压入式接头、放在标注为泡沫垫的黑色垫上；引线另标注软管、扩管口接头螺母，以及修包中不含的真空泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e1.  
+- **illustrated_by**: 图3-24 剖面示意：真空测试板盖住阀体上被测的油路口，空气从阀体下方的开口进入（箭头标“空气”），沿标注为“测试的油路”的通道上行，再穿过测试板与软管被抽走（箭头标“空气”）；阀孔内画有带弹簧的滑阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e3.  
+- **has_calibration_result**: 按上述步骤标定完成后，台子的测试结果就能做到前后一致、可以复现；正式测试时把软管从 CAL 接头拔下，插到湿气测试板的压入式接头上即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e2.  
+- **has_selection_criterion**: 选泵看真空容量——单位时间里能抽走的空气量，书中写作最多要达到 85L/min，并称之为选泵的关键指标；容量不足的泵会让测量失准。图3-26 给出推荐泵型，性能接近的产品都可用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e2.  
+- **requires_precondition**: 要把真空测试做准，先决条件仍是把阀体洗净吹干——残留在油路里的杂质和 ATF 会帮着密封漏点，读数因此失真。书中同时说明清洗吹干虽费时，却是小型修理厂能用的最好办法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_content**: 索奈克斯的阀体改良件目录及其发布的阀体修复资料、技术通报里，都画出了常见阀体上各油路的湿气与真空测试点；被标出的油路正是最常见的失效部位，资料还写明这些部位失效后的症状与成因，以及每个检测点的真空参考标准。书中认为这类信息对维修人员参考价值很高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_reference_standard**: 真空读数的基准：表满量程 30inHg；就书中所给，多数新阀体应能抽到 20～22inHg。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_threshold**: 判断线：真空读数跌破 18inHg，油路就可能有磨损问题，需要修复或更换阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_reference_standard**: 用索奈克斯修复件修过的油路，真空值按书中说法应落在 22～25inHg。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_exception**: 例外情形：个别油路构造不同，最低合格线可能只有 14 或 16inHg，具体到每个油路的数值要看索奈克斯资料的特别标注。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **illustrated_by**: 图3-27 照片：一只手捏着软管端头抵在阀体的油路口上；阀体上方斜放着一块带 sonnax 标识的透明板，引线标注为索奈克斯湿气测试板；板上接头标 335U，阀体上的五个油路口分别标 340U、339U、309U、302U、303U。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e5.  
+  Applicability: `{"make":"大众","transmission_code":"01M/01N"}`  
+- **illustrated_by**: 图3-26 是推荐真空泵的照片：卧式旋片泵，左侧电机、右侧带提手的泵体，顶部有加油口盖等部件，底部为底座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e4.  
+- **has_design_characteristic**: 真空测试台所配真空表的满量程为 30inHg，书中在校验步骤与参考标准两处都提到这一量程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2.  
+- **illustrated_by**: 图3-25 为左右两幅校验步骤示意，中间以波浪线分隔并标“校准步骤”：左图注“调节 PUMP 阀门直至仪表显示为 5inHg”，带圈字母 A 指测试台左侧软管、B 指接至真空电子泵的软管接头、C 指向台上的一个旋钮；右图注“调节 BLEED 阀门直至仪表显示为 25inHg”，D 注明用手指按住小孔、E 指向另一个旋钮，并有接至真空电子泵的标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e1.  
+- **requires_operator_understanding**: 真空测试对人的要求：先弄懂测试原理，动手时清楚自己测的是哪一条油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+- **has_correct_practice**: 摆测试板的要领：只罩住要测的那个油路口（图3-29）；如果把旁边相邻的油路也一起罩进去，读数会偏高、不可信。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+  Counterexamples: 图3-28：测试板把待测油路的相邻油路一并盖住的错误摆位，测得的数据是虚高的
+- **illustrated_by**: 图3-28 照片：一块长条形透明平板测试板压在阀体油路面上，覆盖范围明显不止一个油路口，引线标注“待测油路”指向板下的一处油路口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e2.  
+- **illustrated_by**: 图3-29 照片：手指把一件小板压在阀体单个油路口上，旁边的油路露在外面未被遮住；图上没有文字标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e3.  
+- **allows_custom_tool**: 要测的阀体油路形状各式各样，为了方便，可以自制各种形状的测试板（图3-30）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+- **illustrated_by**: 图3-30 照片：三块透明板料摆在浅色台面上——左侧一块带 sonnax 标识、上缘凸出一个小舌且舌上有细管接头；中间一块长方形板，上端有接头、下端有小孔；右侧一块更大的长方形板，中部有接头。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e4.  
+- **has_position_dependent_standard**: 真空标准随油路位置而变，书中以图3-31 说明：靠两边的油路要抽到 18～20inHg，中间几个位置抽到 12in 就合格（正文单位印作 in）。道理在于边上测的是油路末端的单侧间隙，中间位置的油路两头都开口、一次同时测两侧，间隙相当于加倍，所以读数天然要低一半左右。操作者须对测试原理和油路板构造有基本理解。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+- **illustrated_by**: 图3-31 是阀体油路板照片，上面叠印五个读数标注，自左至右为 20inHg、12inHg、12inHg、18inHg、18inHg；图中没有说明这是哪款变速器的阀体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e5.  
+- **applies_to**: 书中把气吹法的适用对象定位为大型再制造厂，用它换效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **uses_tool**: 气吹法要配按阀体型号量身开发的测试板（图3-32）：压缩气从测试板上的接头吹进油路，气压值在压力表上读出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **performs_function**: 图3-32 中的气缸作用是稳压：维修车间的气源压力本来就不稳，没有它读数会受影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **has_throughput_feature**: 对于由三四块阀板拼成的阀体，专门开发的测试板能把它们一次全部装夹固定，工人只需对着板上各接头逐条油路测过去；效率高，也便于把操作做成标准动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **supports_automation**: 在此之上还能再走一步自动化：进气切换交给设备自动完成，每条油路的测试数据自动存进电脑；数据攒上一段时间，阀板的失效规律就显出来了，厂里据此给这款阀体定出自己的固定修复菜单。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **reads_unit_as**: 推理：第48页正文中“达到 12in 即可”一句的单位印刷不完整，而图3-31 对应中间位置的标注是 12inHg，故把正文 12in 理解为 12inHg。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **has_definition**: 修复菜单的定义（承接上页）：一张列出必须修复的部位和所需修复零件的清单；照单施工，翻新既快又有质量保证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1.  
+- **illustrated_by**: 图3-32 黑白照片：上下两块带脚的平板测试板——上面一块布满成排压入式接头，板面中部放着一副深色垫板状零件；下面一块固定着带电磁阀的阀体，多根透明管从接头引到阀体。右上方是一只横卧的气罐，罐身 CRAFTSMAN 字样可辨；气罐前是装在调压组件上的两块压力表，另有小型调压过滤件与管路。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e2.  
+  Applicability: `{"transmission_code":"09G"}`  
+- **has_advantage**: 气吹法对批量再制造的吸引力：阀体可以不洗就上板测（对比真空法必须先洗后吹干），省下大量清洗和装配工时；工人不必懂阀体或测试原理，对每个接头逐个测压、做记录即可；修不修由管理人员照数据拍板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1.  
+- **has_limitation**: 代价在板子上：测试板必须按型号定制，还得经得住反复拆装，成本因此降不下来，只适合批量生产的场合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1.  
+- **has_contamination_site**: 阀体里的滑阀与阀孔，尤其是同阀套配合的位置，最容易积脏；不靠特殊清洗手段，阀体不分解时这些脏东西很难清干净；有时阀套内的杂质甚至会把阀套和阀芯咬住、难以取下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3.  
+- **tested_by**: 分解之后的最佳测试窗口：把每个阀、每个阀套都拆出来，彻底洗净完全吹干，这时做真空检测的准确度最高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3.  
+- **visually_inspectable_when**: 对带阀套的阀，磨损程度可以直接用眼看：把阀芯从阀套里抽出一点再晃一晃，间隙过大时手感非常明显（图3-33）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3.  
+- **applies_to**: 有些阀还能用垂度测试法来查磨损，书中举的是 4T60E 或 CD4E 的锁止离合器阀（图3-34）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4.  
+  Applicability: `{"transmission_code":"4T60E/CD4E"}`  
+- **has_procedure**: 垂度测试的做法：把阀倒着插回阀孔，阀孔与阀芯工作面之间的间隙会让阀往下垂；垂出多少一旦越过某个量，就说明磨损已经超限。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4.  
+- **has_threshold_basis**: 临界下垂量不是一个通用数：每种阀各有其值，取决于滑阀自身的几何尺寸，可以用相似三角形的关系算出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4.  
+- **uses_tool**: 总成测试的时机与对象：阀体修复之后装上电磁阀，作为一个总成放进阀体测试仪里测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_principle**: 总成测试的原理：测试仪在车外模拟变速器的运转状态，把变速器电控单元绕开，直接驱动电磁阀和阀体；跟前述那些测试完全是两回事，每条油路都有自己的油压读数，介质用 ATF 或专用测试液，属于液压测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_status**: 书中的定位与现状：阀体测试仪是阀体检测的最后一道、也是最顶级的设备；国内专业厂用得很少，原因除了价格高，更在于读懂那一堆油压数据得靠技术功底较深的工程师，一般修理工玩不转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_limitation**: 设备本身的短板：市面上测试仪的阀体驱动还不成熟，碰到 6 档及以上的新型阀体，随机驱动程序很难复现实车行驶状态，测试效果和成功率都上不去；所以国外的再制造厂商都自己给特定阀体写测试程序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_alternative_test**: 对小厂的建议：与其依赖模拟驱动，不如直接在实车上测阀体——书中认为原车总比模拟程序强；前提是厂里得承接整台变速器的维修，并且手头真有实车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **illustrated_by**: 图3-33 照片：阀芯从阀套里抽出一截的特写，圆筒形阀套、伸出的阀芯杆与杆上的横向销槽都清晰可见；图上没有文字标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e1.  
+- **illustrated_by**: 图3-34 圆形特写：铝阀体阀孔里的滑阀杆端朝下伸出，一只带表盘的指针式测表从下往上把测头顶在杆端，旁边有手指扶住；表盘上品牌字样在放大裁块下可辨为 Peacock。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e2.  
+- **illustrated_by**: 图3-35 照片：阀体夹装在测试设备里，测试液四处喷溅；引线标注“严重泄漏”指向其中一处喷油部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e4.  
+- **illustrated_by**: 图3-36 是一台柜式阀体测试仪的照片：前面板印 SuperFlow 标识，顶部是敞开的槽体，右侧悬臂支架上放一台笔记本电脑，设备底下装脚轮；背景有大幅轮廓艺术字，被画框裁掉一部分。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e5.  
+- **uses_tool**: 流量测试法是阀体测试仪之外一种成本低廉的选择：用索奈流量计测油路的泄漏量，尤其是查锁止或散热油路的时候。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **has_capability**: 索奈流量计的两种用法与精度：它精度较高，挂到车上能监测散热器的 ATF 流量（图3-37），接到阀体测试仪或总成测试台上则用来量油路的泄漏流量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **complementary_to**: 流量数据与油压数据的关系：前者是后者的有力补充，而在变矩器、散热器和润滑油路这几处，看流量比看油压更要紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **has_sensitivity**: 灵敏度例证：小到 CD4E 主调压阀平衡油路那种泄漏量，索奈流量计照样能测出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+  Applicability: `{"transmission_code":"CD4E"}`  
+- **requires_companion**: 流量测试的配套要求：单靠流量计不行——它必须接在液压测试机（例如阀体测试仪）上，同时还要配一台带示波功能的万用表或解码器；因为流量计自身那块数码显示器分辨率不够，抓不住流量的细小变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **has_connected_use**: 按正文说明，图3-38 的接法是把索奈流量计探头串进测试仪上的锁止油路，用来盯锁止或散热油路的流量变化；从这组流量数据能推断阀体锁止油路与主调压阀油路的功能状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **illustrated_by**: 图3-38 俯视照片：带电磁阀的阀体装在浅色测试台板上，多根透明管与黑色线缆连到阀体；引线标注“索奈流量计探头”指向左上方的圆筒形探头及其线缆，“散热器油路流量调节阀”指向右上方管路里的一只调节阀；两处标注均可辨认。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e3.  
+- **illustrated_by**: 图3-37 从车内驾驶位拍摄：转向盘、仪表台与后视镜入镜，后视镜下方的垫板上挂着一只带数码显示窗的小型流量计，两根细管往下引。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e2.  
+- **has_advantage**: 书中给索奈流量计的正面评价：测得准，价格也不贵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1.  
+- **has_limitation**: 它的软肋在探头：不耐热，油温一旦上到 90～100℃ 以上，探头就烧了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1.  
+- **has_usage_constraint**: 使用温度约束分两种场景：路试没问题，因为探头装在散热器回油管上，油已经被散热器降过温；上测试台就得盯住测试液的加热温度，书上的原话是“最后在常温下使用”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1.  
+- **has_fault_root**: 本田变速器锁止相关问题的根源，按书中分析在于阀体内的锁止油路设计。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **leads_to**: 锁止油路设计问题的直接后果：变矩器或散热油路的流量上不去，也就是变矩器供油不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **has_common_fault**: 本田变速器经常出现的一类故障：由变矩器供油不足引发变矩器锁止抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **has_common_fault**: 同一根源的另一类常见后果：变矩器内的锁止离合器烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **tested_by**: 书中给出的检测路径：拿索奈流量计监测本田变速器的散热流量并做分析，据此定位阀体内锁止油路的问题，图3-39 即为实例。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **illustrated_by**: 图3-39 是一张折线图：左上角图题“本田MAXA4档和5档”，纵轴标“流量/频率”，刻度为双值标签（0.0/0、0.4/56、0.6/83、0.8/111、1.0/139、1.2/167、1.4/194、1.6/222、1.8/250、2.0/278、2.2/305、2.4/333、2.6/361，未见 0.2 档标签），右上角标“正常流量、差的流量”；横轴分六个行车阶段——热车 P 档、热车怠速、R 档与 D 档、1～3 档加速、4 档与 5 档滑行、TCC 作用、停车后再走；实线代表正常的锁止释放油路流量，虚线代表差的锁止释放油路流量。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田","transmission_code":"MAXA"}`  
+- **has_flow_reference_value**: 图3-39 图内注明的两条判读基准：状态差的油路往往要等转速爬到 1500r/min 以后散热器流量才起得来；而热车怠速工况下正常流量不应低于 0.8。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田"}`  
+- **has_overheat_related_symptoms**: 图3-39 图下列出的高温相关故障现象清单：锁止摩擦片失效、过热故障码为 TC740（图中原文如此）、TCC 锁止抖动，以及工作温度过高，温度区间印作 115～182℃。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田"}`  
+- **remedied_by**: 图3-39 图注还给出修复效果：换上索奈克斯改良型锁止调压阀 98892-04K 之后，油温降到不超过 82℃。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田","transmission_code":"MAXA"}`  
+- **can_check**: 油压表的检查清单（第四节开头）：油泵状态、主油压增压情况、压力调节阀与增压阀的工作状况，以及最低、最高主油压值，都在它的能力范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
+- **can_detect**: 油压表还能干两件看似超范围的事：不拆油底壳就查出滤网壳上的裂缝；判断升档冲击是不是装了非原厂摩擦片造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
+- **has_usage_decline**: 书中观察到的现状：油压表被很多修理人员冷落，有人工具箱里压根没有一个油压表，诊断不靠油压值，只顾一个劲换零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
+- **has_limitation**: 解码器上显示的压力值并不总是实际的油压值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_reference**: 克莱斯勒的 45RFE、545RFE 和 42-48RE 系列变速器采用闭路控制，装有把油压值传给电脑的传感器；而很多其他型号的变速器没有这种传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_meaning**: 在没有油压传感器的变速器上，解码器上看到的压力数据其实是电控单元发给 EPC 电磁阀的命令值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_meaning**: 这个命令值本应与油压表实测的压力相同；若两者一致，说明 EPC 电磁阀、油压调节阀和油泵都工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_limitation**: 如果不用油压表实际测量，就无法断定实际油压是否正常——要记住解码器上的油压值不总是等于实际油压值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_variation**: 只有个别变速器（例如奔驰 722.6）没有任何油压测试口；好在很多变速器为每一条油路都提供了测试口，这是最能充分发挥油压表作用的情形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e2.  
+- **has_use**: 利用各油路的测试口可以单独检测每个离合器油路的压力，再与主油压比较，判断该离合器油路有没有泄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e2.  
+- **applies_when**: 需要使用油压表的情形之一：挂入 D 档时或换档时感觉到打滑或空转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之二：挂入 D 档时感觉到滞后。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之三：挂入 D 档或换档时有冲击、不连续的感觉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之四：遇到变矩器锁止打滑，而变速器上设有变矩器进油和锁止离合器释放油压的检测口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之五：想了解正常的变速器在工作、换档或加速时油压如何变化——不了解正常油压的变化，就很难判断不正常的油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **has_rule**: 油压需要通过汽车路试来检测。有效使用油压表诊断的基本规则之一：所用油压表的量程要比预想的最大油压再大一些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之二：油压要在车辆路试时测量，不要把车放在举升机上测，因为举升机上变速器的载荷与实际行驶时完全不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之三：避免把油压表接进车里——可以把表贴在刮水器上，或请助手在路试时举在车外；油压表破裂把油漏在车内会非常难清洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之四：确保连接油压表的油管远离热源和一切运动的零件（如驱动轴、风扇叶片和连接杆），以免油管损坏并影响读数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之五：如果接了压力表导致路试时机舱盖不能完全关闭，要采取保护措施，防止路试中机舱盖突然弹开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_design_characteristic**: 大多数主油压检测口对油压没有任何限流，油压直接来自油泵或主调压阀；检测口前没有节流，所以即使某个离合器或制动带油路有泄漏，也仍能较准确地测得主油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e5.  
+- **located_at**: 制动带与离合器油路的检测口，大多设在供油节流孔之后、被执行元件之前；这个节流孔通常较小，进入该油路的流量很有限，所以即便离合器油路有泄漏，也不太影响主油压的读数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e5.  
+- **has_example**: 例子：某离合器油路经一个直径 1.65mm 的节流孔供油，安装离合器时活塞上的唇形油封被切坏；供油时不论油压多大，该离合器的油压表都只显示 0 或接近 0，因为泄漏量远大于进油量；而主油压表只显示很小的压降，因为主油压的供油量比经这个 1.65mm 节流孔的供油量大得多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e5.  
+- **has_limit**: 如果某个离合器油路的油压与主油压相差超过 10%，说明该离合器油路有不正常的泄漏；相差小于 10% 属于正常，因为离合器上的密封环并不能完全密封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e1.  
+- **has_reference**: 安装阀体前对各液压执行元件做气压测试时，常能听到一点空气漏出的声音，那就是小于 10% 的正常泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e1.  
+- **measured_by**: 油泵的状态可以用油压表检查：测量怠速时的最低主油压和最高主油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e2.  
+- **has_test_condition**: 电控变速器只要断开 EPC 电磁阀就能得到最高主油压；老式的靠连接杆或连接线控制主油压增压的液控变速器，把机构移到最高油压位置；有些变速器的增压由真空管控制，则断开真空管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e2.  
+- **has_limit**: 不论哪种变速器，一旦创造了产生最高主油压的条件，就应看到怠速时出现最高主油压，否则意味着油泵的容量有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e2.  
+- **may_indicate**: 出现换档冲击时观察主油压的变化：如果主油压在换档前正常而在换档执行后不再正常，说明被执行的那个离合器有泄漏，或者错误的（非原厂的）摩擦片或 ATF 是问题的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e3.  
+- **has_reference**: 不同品牌的摩擦片和 ATF 会使离合器起作用的快慢不同；使用原厂的离合器摩擦片和正确的 ATF 总是最好的做法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e3.  
+- **has_function**: 许多新款车辆由电脑监测换档过程中传动比的变化时间；如果在预期时间内传动比没有变化，电控单元会升高主油压，使离合器或制动带动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e4.  
+- **has_rule**: 如果换档进行前油压已经过高，就要怀疑油压控制系统或输入电控单元的信号出了问题；关键在于查看电控单元的命令：电脑命令油压增高，就应检查变速器以外的地方；电脑命令主油压正常，就要查看变速器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e4.  
+- **may_indicate**: 油压表读数不断波动的原因之一：滤网有裂缝或油泵吸入端漏气。空气可以被压缩而 ATF 不能，空气被油泵压缩时油压下降，进入油泵的 ATF 突然增多时油压升高；这一过程剧烈发生时指针就会来回摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e5.  
+- **may_indicate**: 原因之二：油泵内的叶片定位圈断裂，使叶片在大载荷时发生位置移动。这两种情况通常都伴有异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e5.  
+- **has_reference**: 一些变速器外接油压表时要用转换接头，使用起来有时麻烦；但它能快速、低成本地诊断出故障原因，节省时间和金钱，应当把它作为诊断变速器故障的常规方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e6.  
+- **has_reference**: 分解阀体时阀套或端塞常会卡死在阀孔里拔不出来，这是经常遇到的问题，可以用一些小工具解决；方法有很多，有时需要先在端塞上打个孔，有时不需要，主要目的是牢固地抓牢被卡死的零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p55:e1.  
+- **shown_in_figure**: 图 4-1 展示的是经过改装的拆卸工具：几根长短不一的螺栓、一根长柄且头部带螺纹的旋杆，以及滑动锤等。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p55:e2.  
+- **has_step**: 长短不一的螺栓或长柄带螺纹的旋杆都可以旋入卡死的阀套内，再连上一个螺母，配合滑动锤把阀套敲出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e1.  
+- **has_step**: 如果零件还是出不来，可以在卡死零件的周围（而不是在零件本身上）加一点热，阀孔受热膨胀后就能把零件取出；这些小工具都能从五金店买到，稍加改装即可，非常管用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e1.  
+- **has_step**: 阀套没有开孔、无法使用旋杆时，可从旁边的螺栓孔斜着用钻头打一个通向该阀套的孔，然后取出卡死的阀套或滑阀（图 4-2）；这个孔可以用螺栓头加一个铜垫圈封堵（图 4-3）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e2.  
+- **has_step**: 被卡死的滑阀处在底部封闭的盲孔内时，可以在阀体上钻一个与铝铆钉配合的开口，从开口把卡死的滑阀推出，再把铝铆钉敲入孔内并敲平，使之牢牢固定在开口中把孔堵住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e4.  
+- **has_example**: 具体例子：CD4E 阀体内的蓄能器活塞有时会死死卡在阀孔内拿不出来，在图 4-4 箭头所指处钻孔即可取出；索奈克斯的 CD4E 蓄能器修包里除了改良的替换活塞外还带一个铆钉，它的作用就是封堵拆卸时开的孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e4.  
+- **shown_in_figure**: 图 4-4 的图内文字写明：为拆下卡死的蓄能器活塞，可用直径 1/4m 的钻头在中间的阀体上开孔（其中一个活塞必须先拆下），拆 2-4 档蓄能器活塞则在另一处开孔。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e5.  
+- **has_reference**: 很多小工具在维修阀体时特别实用，关键在于操作者能否发挥各工具的作用，这需要经验和创造力；图 4-5 展示了应放在阀体修理台上的工具，并从正上方 12 点位置起按顺时针方向依次说明。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e1.  
+- **has_tool**: 图 4-5 清单第 1 项是「一字旋具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 在拆卸或测试滑阀时可以当小撬棒来推动滑阀；只能在阀的侧面上使用，不能在阀的边角附近或滑阀工作面上使用，否则会损坏滑阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 2 项是「钩子（镐）或划线针」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 拆卸滑阀时使用；禁止在铝阀的边角处使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 3 项是「牙医用的钩子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 也在拆卸滑阀时使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 4 项是「钢丝」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 非常硬，能方便地伸到物体（比如阀孔）的底部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 5 项是「各种不同的细棍」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 可用来把物体插入阀孔，或用来堵住某些节流孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 6 项是「凿子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 可用来平整阀体表面：阀体表面因碰撞等产生凹陷或划痕会造成阀体与密封垫之间的密封问题，可用这种凿子把阀体平面上划开的材质推回划痕里，再放在平板上用砂纸或锉刀打磨平面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 7 项是「手电筒」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 小型高强度笔形手电筒在检验孔磨损时最有用：既可观察阀孔内壁的磨损，也可用光照法检查滑阀与阀孔之间的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 8 项是「湿气测试片」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 真空测试和湿气测试都要用到，小巧实用、成本极低；透明特性使被盖住的油路对测试者清晰可见。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 9 项是「衬垫刮刀」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 只有一边被磨得很锋利，更换阀体密封垫时使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 10 项是「可控的空气喷嘴和各种专业接头」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 可控流量的喷嘴在国内比较少见；对阀体油路做空气测试时很有用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 11 项是「各种钳子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 拆卸阀体零件时使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 12 项是「金属修整工具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 零件去毛刺用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 13 项是「磁铁」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 用来吸住细小的铁制零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 14 项是「检验硬度用的锉刀」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 用来检查滑阀表面镀膜的硬度（图 4-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 15 项是「带螺纹的端塞拔具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 用来拆下卡住的阀体端塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 16 项是「孔整形工具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 阀孔磨损不严重、只是内壁略有失圆或表面不平整时，可用它整形阀孔；磨损严重时则需要铰孔才能彻底修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 17 项是「定位销」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 正确组装所需。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 18 项是「卡管器」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 阀套装入阀孔内过松时，可用它的小砂轮在阀套外圆上走一圈，使阀套与阀孔配合紧密不松动；普通五金店都能买到。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_purpose**: 很多滑阀表面都有阳极电镀膜，用来让滑阀更耐磨；原厂对不同的阀采用不同硬度级别的镀膜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_type**: Ⅰ型和Ⅱ型膜都是软磨，只有Ⅲ型膜才是硬磨，其硬度是钢的 2 倍；检验硬度用的锉刀就是用来检查滑阀表面镀膜硬度的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **shown_in_figure**: 图 4-6 是用锉刀在滑阀上检验镀膜硬度的操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e2.  
+- **has_reference**: 很多人喜欢用细砂纸清洗阀孔内部，这在国内行业里已成习惯，但缺点是砂纸会损伤阀孔表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_use**: 图 4-7 中的毛刷是清洗阀孔的好办法，不会损伤阀孔内壁；阀孔边缘有毛刺时，可以把它固定在电钻上高速旋转，轻松去除毛刺。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_use**: 图 4-7 下方的百洁布也是清洗阀体的常用工具：把它绑在电钻上高速旋转，能深入阀孔内部清洁，同时又不损伤阀体表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **shown_in_figure**: 图 4-7 展示了毛刷、百洁布等常用工具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e4.  
+- **has_warning**: 用砂纸清洗阀孔最大的坏处是会破坏阀孔边缘的直角：砂纸打磨到这些直角处会产生倒角，破坏滑阀的自清洁作用，杂质因此更容易进入滑阀与阀孔之间的间隙，损坏滑阀和阀体；这类细节在日常操作中普遍被忽略，导致很多不必要的返工。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_step**: 用上述工具清洗阀孔后，吹干阀体并进行真空测试；如果磨损量已经低于临界值，就必须用铰孔来修复磨损的阀孔——用砂纸打磨只会让滑阀间隙越来越大、更容易卡滞并导致过量泄压；铰孔修复工具和操作台另行介绍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_reference**: 很多阀体端塞或改良的滑阀及阀套带有密封圈的设计，例如宝马 6HP 系列阀体（见图 4-8）里就有不少这种端塞，其中一些带 1 个胶圈，另一些带 2 个。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e5.  
+- **has_warning**: 把旧端塞原样装回去虽然容易，但旧端塞上的胶圈往往已经老化，端塞本身也可能在滑阀和弹簧的长时间撞击下变形，由此造成的泄压会引起各种换档故障，而且难以找到故障根源；因此维修阀体时往往需要更换这些端塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e5.  
+- **has_challenge**: 紧配合的胶圈在安装时很难装：硬往阀孔里塞可能把胶圈切坏，端塞也不容易安装到位；很多人蘸一些 ATF 当润滑剂，效果并不很好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e1.  
+- **has_step**: 可以使用图 4-9 中的专用润滑膏：它像肥皂条，在端塞和胶圈上略微涂一些就有很好的润滑效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e1.  
+- **has_warning**: 有些带胶圈的蓄能器活塞或带胶圈的阀套，如果不给胶圈润滑，插入阀孔时胶圈会因搓动而扭曲损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e1.  
+- **has_reference**: 某些阀的密封圈并非柔软的橡胶圈，而是质地硬得多的 PTFE 密封环——图 4-10 里的 4T65E 改良型锁止作用阀便是一例。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e2.  
+- **has_limitation**: 如果只用普通 ATF 润滑，阀上的 PTFE 环固定不住，表面会略高出滑阀表面（图 4-10 右侧），安装时高出的 PTFE 环会把阀卡在阀孔内进退两难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e2.  
+- **has_step**: 使用图 4-9 所示的 O-Lube 润滑膏可以完全粘住 PTFE 环使之定形（图 4-10 左边），阀就能轻松装入阀体；变速器开始运行后温度升高会融化这种润滑膏，对 ATF 没有任何不良影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e2.  
+- **shown_in_figure**: 图 4-8 画出了宝马 6HP 系列上阀板和下阀板中带 O 形圈端塞的位置，并用符号区分尺寸：大号 O 形圈对应直径 17mm 的端塞，小号 O 形圈对应直径 13mm 的端塞（带 O 形密封圈的端塞修包 95740-19K），另有直径 12mm 的内端塞（带 O 形密封圈的内端塞修包 95740-25K）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e4.  
+- **shown_in_figure**: 图 4-9 是 O-Lube 润滑膏的照片，膏体上印有 Sonnax「Slippery Stick」字样。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e3.  
+- **shown_in_figure**: 图 4-10 用两件 4T65E 改良型锁止作用阀对比密封圈定位的不同结果。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e5.  
+- **has_reference**: 阀体（油路板）的检测和修复包括阀孔、阀芯和阀体面三部分；很多人检查阀体时只关注阀芯和阀孔，却忽略了阀体平面的平整度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e1.  
+- **has_reference**: 装配阀体的时候，油路板上下两面各装一块密封隔板，把板的两面封住。隔板通常是钢板，表面一般贴着一层起密封作用的纸垫；隔板压紧到油路板上后，每条油路里的油压就被封在各自的油道内，用来推动各自油道里的阀芯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e1.  
+- **has_consequence**: 一旦油路板的侧面不平，密封垫就封不严，油会带着压力从一条油路窜进隔壁那条。外表看不出漏油，可这种在内部互相窜通的渗漏恰恰是最要命的泄压：它让相关油路的压力忽高忽低，于是冒出种种换档毛病。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e1.  
+- **has_consequence**: 很多人修复阀体时检测到阀体工作不正常，检查阀芯或阀孔却找不出原因，究其原因就是没有检查和平整阀体的上下两个表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e1.  
+- **has_cause**: 阀体面不平整有很多产生因素，其中很多是维修中人为造成的，其实完全可以避免：图 4-11 上方 C 处的凹点，是有些工人拆卸时为了记住单向球的安装位置用冲头打记号造成的；做法本身无可厚非，但记号位置不对会使凹点周围的材质高起，影响密封垫的密封效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e2.  
+- **has_cause**: 图 4-11 的 A 点是撬阀芯时弄伤变形的：不少修理人员在拆阀芯之前，会先拿一字旋具之类从外侧拨一拨阀芯，看它动不动；有时这里的阀芯卡在孔里出不来，就干脆把一字旋具伸进去往外撬，好把阀芯拆下（图 4-11 右侧）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e2.  
+- **has_warning**: 用一字旋具撬动阀芯要非常小心，不能把一字旋具顶在油路板上作为撬动支点，否则很容易把 A 处那样的位置顶得变形，造成该处表面不平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e2.  
+- **has_cause**: 图 4-11 的 B 处同样容易出这类问题：这里的阀套拆的时候常常卡住，不少人图省事拿一字旋具在这里顶阀套，结果把阀体表面顶伤；其实拆阀套得自己做几件专用工具，前文已经讲过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e2.  
+- **shown_in_figure**: 图 4-11「阀体平面的不平整」由几幅照片组成：左侧是覆有纸垫的密封隔板，上方是带 A、B、C 三处损伤的阀体侧面，中部是 C 处凹点的放大，右侧是用工具从外面撬动阀芯的情形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p60:e3.  
+- **has_cause**: 图 4-12 左边箭头指的是那条沿阀板中心弯弯曲曲延伸的主油路。这条油路很长而支撑又少，热车后阀体一膨胀，它的变形量就比别处大；再加上主油压忽高忽低地往上顶，压在它上面的密封钢板很容易在这里被磨坏。所以阀板平面正中那条线上常能见到一道磨得发亮的痕迹，这就表明阀体表面已经不平了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e1.  
+- **has_cause**: 图 4-12 中间两个箭头所指的损伤，是阀体在清洗过程中被其他零件磕碰引起的；只要清洗零件时把各零件分开、避免相互碰撞即可避免；有些人在拆卸阀体时把阀体的上下两半叠在一起，也会在无意间造成阀体平面的损伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e1.  
+- **has_cause**: 还有一个引起阀体平面不平整的原因是阀体变形，这往往是固定或拆卸阀体时没有遵照原厂规定的螺栓紧固力矩或次序造成的：所有阀体螺栓安装时都有一定的顺序，并需按规定力矩紧固（原厂资料中有明确规定），否则阀体受力不均而变形；有些新款阀体拆卸时也要遵照原厂规定的次序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e2.  
+- **has_requirement**: 油泵的工作面和阀体一样需要与密封垫配合，所以也要保证这个工作面没有变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e3.  
+- **measured_by**: 图 4-13 是已变形的油泵，可以从密封垫上颜色不均的图案看出来：图案纹路比较淡的部分说明工作面与密封垫接合不够紧密，可以断定工作面有变形；图 4-11 左侧的密封垫也是同样情况；因此从油泵或阀体密封垫上的印记就能判断它有没有变形——这也是变速器再制造工厂里解体人员对旧件状态做初步评估的一项重要内容。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e3.  
+- **has_reference**: 成熟的变速器再制造工厂或阀体再制造工厂的工艺流程里，都有一步专门平整阀体、油泵以及变速器壳体接合平面；技术粗糙的小型修理厂往往没人专门做这一步，这正是导致变速器返修的多个因素之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e4.  
+- **has_variation**: 图 4-14 是一台由传动带传动的自动打磨机，打磨效率很高，但需要谨慎使用：阀体或油泵放下的瞬间如果有倾斜，就会造成阀体面或油泵面偏磨；因此图 4-15 中的手工打磨设备是更普遍使用的方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e4, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e1.  
+- **has_design_characteristic**: 图 4-15 的手工平整设备：桌面是倾斜的，斜面上铺着平整的大理石板，板上铺细的水砂纸；桌子下方有一个水泵，把水抽到桌面高的一侧，水顺势而下，带走磨下的细屑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e1.  
+- **has_use**: 把阀体面或油泵面放在石板的水砂纸上从不同方向打磨，就能解决阀体面和油泵面的变形问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e1.  
+- **has_reference**: 检查阀体或油泵时，不要只注意阀孔或阀芯是否磨损或卡滞，还要关注密封面的平整度，这样才能减少因内部漏油造成的返修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e2.  
+- **shown_in_figure**: 图 4-12 为阀体密封面上的不平整（箭头所指），图 4-13 为密封面不均匀的油泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e6.  
+- **shown_in_figure**: 图 4-14 为平整机器，图 4-15 为手工平整设备（倾斜桌面的工作台）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e3.  
+- **has_trend**: 如今电控变速器阀体上的毛病，多半表现为铸铝阀孔被磨损，以前常见的滑阀磨损反而退居其次。原因在于制造厂普遍改用铝制滑阀，并在其表面电镀一层坚硬的阳极氧化膜来顶替过去的钢阀；这层膜的硬度能到钢的 2 倍，而滑阀本身却比钢阀轻得多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e4.  
+- **has_consequence**: 滑阀电镀硬膜的优点是滑阀更轻、更耐磨，但也导致阀孔经常被滑阀磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e4.  
+- **has_reference**: 变速器生产厂商所用的阀体制造设备价值昂贵，使阀体修复对普通修理厂来说一直是望而却步的事；如今随着修理技术的发展，即便是小型修理厂也可以自制一些简单的设备，用现有的工具和零件对阀体进行铰孔修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e4.  
+- **has_reference**: 只要操作得当、零件和工具合格，修好的阀体常常比原件更耐用、表现更好：这些老出毛病的位置要换上重新设计过的改良件，它们针对原厂件在此处的失效机理做了改进。国外不少变速器修理厂和再制造厂已经这样成熟地做了很多年，既压低了修复成本，又保持了很高的维修品质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e4.  
+- **has_component**: 要铰孔修复阀体，先得有一个顺手的工作台。书中给出一种花钱少、效果好、大小车间的变速器专修都能用的搭法：备一台普通零件清洗槽，再配一个索奈克斯的阀体万用夹具 VB-FIX，外加套筒、进速手柄（或低速气钻）、切割液和若干小工具就够了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e5.  
+- **has_component**: 图 4-16 是一个标准的零件清洗槽（可从市场购得），一侧有一个泵，用来循环铰孔时所需的切割液；没有连续的切割液供给就会影响铰孔的表面光洁度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e5.  
+- **has_design_characteristic**: 图中清洗槽有点倾斜，是因为它一侧的撑脚被特意切短了一些：这样水溶性的切割液会流向装有水泵的一侧，可以降低所需的切割液用量并避免水泵产生气穴现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p62:e5, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p63:e1.  
+- **has_step**: 随后把水槽推入工作台下面。台面上用台虎钳夹住万用阀体夹具 VB-FIX，流过阀体的切割液便直接落回清洗槽里循环使用（图 4-17）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p63:e1.  
+- **has_component**: 清洗槽应该有一个可拆卸的盖子，不使用时里面的溶液不会蒸发掉；水槽内应该放一块滤网，使从阀体铰孔处流下的切割液在循环使用前就得到过滤，铰孔产生的金属碎屑被截留在过滤网上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p63:e2.  
+- **has_example**: 图 4-16 里还放着一种常用切割液（美孚 Mobilmet S-122）。这种进口产品在国内若买不到，用普通煤油或其他专用的铝合金切削液也行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p63:e2.  
+- **has_step**: 把清洗槽推到工作台旁边（图 4-17）：万用阀体夹具被台虎钳固定在桌上并伸出桌面；切割液从塑料软管流出，可以从下往上也可以从上往下流出，按所修复阀体的实际情况决定；塑料软管可由夹子固定位置；清洗槽位于阀体夹具下方，其高度应使清洗槽尽量接近阀体夹具以减少切割液溅出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p63:e3.  
+- **has_use**: 这样一个简单的阀体修复平台就建好了；不论使用哪种形式的铰刀，都可以在这个统一的平台上进行阀体的铰孔修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p63:e4, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e1.  
+- **shown_in_figure**: 图 4-16 标出了过滤网、切屑、切短的撑脚、切割液与塑料软管；图 4-17 标出了万能阀体夹具与过滤网。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p63:e5.  
+- **has_reference**: 书中拿大众 01M/01N 阀体的主调压阀孔做例子，讲解一遍完整的铰孔修复。01M、01N 的旧阀体跑的里程多了以后，主调压阀孔往往就是磨得最厉害的地方之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e1.  
+- **has_step**: 首先要将阀体定位在阀体修复平台上（图 4-18）：在万用阀体夹具上定位时不能让阀体离定位套太远、超过铰刀的最大可达距离，要尽量把阀体靠近夹具的垂直面板，但也不要紧贴在面板上，要留出一些空隙——铰刀的头部离面板越远，偏离度就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e1.  
+- **has_step**: 然后把阀体夹紧在夹具上（图 4-19）：最好使用一块木块，一块难以很好定位时才用两块木板；有些较旧的阀体有轻微弯曲变形，用两块木板定位会难以使铰刀定位到阀孔中心，所以能只用一块木板最好；也可以用铝板，但木板固定效果更好，而且不容易使阀体变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e2.  
+- **has_warning**: 用 C 形钳把阀体夹紧时，要夹在阀体的平整面上，绝对不能夹在待修复孔的正上方，以免阀孔变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e2.  
+- **has_requirement**: 阀体固定后要确保导引销能自由移动；特别要注意图 4-20 指出的阀孔底部位置，导引销在这里不能有任何不平滑的感觉，否则铰刀到达这里时会偏离中心线。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e3.  
+- **has_step**: 给导引销定位时动作要细：拧紧那 3 个用来固定圆盘的蝶形螺母时，要随时确认导引销仍能像先前一样自如地滑动，并反复检查它的松紧；螺母拧完之后导引销依旧顺滑，才可把它拔下来换上铰刀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e3.  
+- **has_reference**: 导引销、铰刀和铰刀定位套都装在专门的阀体修复工具包里，市面上可按要修的那个阀孔去配相应的工具包；铰完孔之后还要换上专用的改良滑阀，这种滑阀维修市场上同样买得到。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e3.  
+- **has_warning**: 一旦固定好阀体和夹具上的轴承位置，绝对不要再松开任何夹头（本句在 pdf 64 页末截断，余文在 pdf 65）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e4.  
+- **shown_in_figure**: 图 4-18 为修复 01M/01N 主调压阀孔时阀体的定位，图 4-19 为用 C 形钳和木块固定阀体，图 4-20 的图内文字提醒不要让导引销在此处偏离阀孔中心。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e5.  
+- **has_step**: 上一页末句的接续：松开夹头会让原来铰刀的定位完全改变。阀体和铰刀都正确定位以后，打开切割液，铰孔时用进速手柄或气钻都可以。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e1.  
+- **has_step**: 图 4-21 是用气钻铰孔的方式：需要用转向接头（图内标注为“可转回接头”）和套筒来驱动铰刀；转向接头能上下自由晃动，手上气钻的晃动就不会影响铰刀的连续转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e1.  
+- **has_consequence**: 铰孔完成后，阀孔边缘（尤其是出刀口）有时会留下一些毛刺（图 4-22）；不清除的话，新滑阀装进去就会立刻损坏，它的工作表面会被毛刺刮伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e3.  
+- **has_remedy**: 每次铰孔后、安装滑阀前都要检查阀孔边缘有没有毛刺。简单有效的清除办法：用一把尼龙毛刷，或者把百洁布接到一根铁丝上，用气钻带着它在阀孔里快速旋转，来回移动几次就能把毛刺清掉；用百洁布这样做还能让阀孔内表面的光洁度更好（图 4-23）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e3.  
+- **shown_in_figure**: 图 4-22 的放大照片标出了阀孔边缘的毛刺，图 4-23 是用百洁布去毛刺的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e4.  
+- **has_use**: 这套平台用途多样，既能修主阀板，也能修油泵体——通用系列的变速器里，主调压阀和增压阀一般就在油泵体内；图 4-24 是在该平台上修通用 5L40E 油泵的情形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e5.  
+- **has_use**: 在通用 4T65E 变速器里，除主阀板外，阀体盖板上的 AFL 阀也是常见的失效点；这块盖板面积不小，但同样能稳稳地定位在阀体万用夹具上，铰刀方向可随夹具上的球形轴承按阀孔方向灵活调节（图 4-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e5.  
+- **shown_in_figure**: 图 4-24 为修复 5L40E 油泵体；图 4-25 为修复 4T65E 阀体盖板上的 AFL 阀，图中标出铰刀定位套与定位销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e2.  
+- **has_advantage**: 这个平台自制起来花不了多少钱，零件都能从市场上买到，却很灵活，所有阀体修复工作都能在它上面完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e1.  
+- **has_reference**: 作者的看法：变速器专业维修的一大特点是最需要的不是资金而是技术；以为只有昂贵的自动化机器才能修阀体，是一种只会浪费财力的误区。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e1.  
+- **has_reference**: 铰刀成本较高，频繁更换会大幅推高维修成本，使铰孔修复难以有效使用；其实铰刀寿命与使用和保养关系很大——用对、保养得当，一把铰刀至少能用 60 次，一般可以用到 100 次以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_limitation**: 从初学者的实际情况看，让铰刀寿命大幅缩短的原因主要有 2 个：一是铰刀没定位准确，二是刀刃表面堆积了切屑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_cause**: 影响铰刀寿命最大的人为因素是定位不准：铰刀深入到阀孔底部时如果转动越来越费劲，说明它从一开始就没定准，越往里走离阀孔中线越偏；这时还硬转，铰刀就会卡住而损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_symptom**: 用电钻或气钻带动时，会看到铰刀越转越慢；不及时抽出来，刀头就会因过热损坏。抽出时若刀刃已经发黑，说明过热了——应该用切割液冷却并清理铰刀，再放回阀孔往复几次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_reference**: 铰 5HP19 主调压阀孔时这种情况出现得最多，所以一开始就要把铰刀仔细定位好；有时把阀体竖起来定位会更准一些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_cause**: 图 4-26 所示：阀孔最后一段要切削的金属厚度是变化的，铰刀切到这部分时，不同的厚度会对铰刀产生横向拉力，使它越走越偏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e4.  
+- **shown_in_figure**: 图 4-26 为定位不准使铰刀深入阀孔后偏离中线的照片（箭头指示处）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e5.  
+- **has_requirement**: 对这类阀孔一定要仔细定位铰刀：调定位销时，必须让定位销在阀孔里滑动得非常顺、没有拖拽感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e1.  
+- **has_reference**: 如果调定位销时发现它总是不太顺，很可能是阀体本身变形了，这时怎样用夹子固定阀体就很有讲究（参见图 4-19）：用一个还是两个夹子、夹子夹在哪里，都会改变定位销的滑顺程度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e1.  
+- **has_cause**: 图 4-27 是铰刀被拉向一边、铰出的阀孔不圆：原因是铰刀没定位准，或者铰刀穿过铰刀定位套时因磨损而间隙过大；所以铰孔时也要往铰刀定位套处加些切割液来润滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e2.  
+- **has_cause**: 图 4-28 是铰孔后粗糙的表面，原因主要有两个：一是铰刀已经变钝；二是铰孔时润滑不佳、切割液用得不够——铰孔时一定要从多个角度施加切割液，把刀刃充分润滑和冷却。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e1.  
+- **has_cause**: 图 4-29 是铰孔后阀孔偏小，原因之一：铰孔时把铰刀太用力往里推——正常情况下铰刀只需很小的推力就能自己往里走，推得太快会让切削不均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e2.  
+- **has_cause**: 原因之二：切割液润滑不足、铰刀过热，可能是切割液本身质量有问题，也可能是流量太小，需要提高液泵的容量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e2.  
+- **has_cause**: 原因之三：铰刀变钝后也会铰出偏小的阀孔；原因之四：铰刀在孔内定位不正确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e2.  
+- **has_condition**: 图 4-30 是一个完美的铰孔，圆度和表面光洁度都很好，它意味着：润滑液的润滑冷却效果很好，铰刀定位正确，转速正确，推力正确，而且铰刀锋利。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e1.  
+- **shown_in_figure**: 图 4-27 至图 4-30 依次为不圆的铰孔、粗糙的表面光洁度、铰孔后阀孔尺寸偏小和完美的铰孔。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e4.  
+- **has_symptom**: 另一种常遇到的情况：铰刀刚切削时一切正常，越往深处越不切削，也不再自己往里走——这往往是阀孔内和刀刃上堆了铝屑；摸起来像铰刀钝了，其实并没有真正变钝，而是切屑粘在切割刃上，让铰刀失去了应有的切削力（图 4-31）；要及时抽出铰刀清洗，否则很快就会真的变钝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e2.  
+- **shown_in_figure**: 图 4-31 的图内文字写明“每次铰孔后，都会有切屑粘着在刀刃上”，并标出铝屑在刀口上堆积的部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e3.  
+- **has_limitation**: 很多人想当然地以为能看到粘在刀头的铝屑、并用切削液把铰刀洗净；实际上这些铝屑往往肉眼很难看见，在放大镜或电子显微镜下才清清楚楚（图 4-31），而且碎屑是熔化在刀头上的，粘得很紧，一般的切削液洗不掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e4.  
+- **has_use**: 可以用图 4-32 里那把细锉刀（索奈克斯零件号 EZE-LAP-HONE）顺着刀刃把碎屑剔出来——锉刀碰到粘在刀刃上的铝屑时，手上会有明显的感觉（图 4-33）；每次用完铰刀都拿这个工具把刀刃清一遍，光这一步就能让铰刀多用很久。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e4.  
+- **shown_in_figure**: 图 4-32 是铰刀维护工具 EZE-LAP-HONE（实物上印有 EZE-LAP DIAMOND HONE & STONE），图 4-33 是清理铰刀刀刃的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e5.  
+- **has_step**: 抽出铰刀后，还要用压缩气把阀孔内部的切屑清理干净，然后再把铰刀插入继续铰孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e6.  
+- **has_reference**: 有些阀体带盲孔，比如大众 01M/01N 的主调压阀孔末端是封闭的，铰刀进入这一段时切屑很难及时排出（尤其是图 4-34 中圆圈标出的位置），为了防止切屑堆积不得不反复抽出铰刀清洁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e6.  
+- **has_step**: 这时可以用吹气法代替切割液：把压缩气从阀孔末端的一个小节流孔吹进阀孔，切屑就能被有效地、不断地吹出来；刀头上没有切屑粘着，铰刀可以轻松地一直切到阀孔底部，直到铰刀头部碰到孔底（铰刀头部是不切削的）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e6, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e1.  
+- **shown_in_figure**: 图 4-34 标出了大众 01M/01N 阀体中的 8 个盲孔（编号 1 至 8）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e2.  
+- **has_reference**: 图 4-35 是国外专业阀体再制造厂对大众 01M 阀体铰孔修复所用的吹气法：塑料软管用普通的压缩空气对铰孔部位散热和清洁，以此代替液体的切割液（本句在 pdf 70 页末截断，余文在 pdf 71）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e3.  
+- **shown_in_figure**: 图 4-35 标出了铰刀、阀体夹具和压缩空气。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e4.  

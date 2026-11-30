@@ -1,0 +1,1068 @@
+# Automotive book knowledge (canonical-derived)
+
+Source: `book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv`
+
+Review: `GENERATED_REVIEW_PENDING`
+
+This is an original summary, not a reproduction of source text; scope and evidence follow each claim.
+
+- **is_used_in**: 自动变速器在发动机和变速器之间装有一套液力传动装置，发动机的动力经它送入变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **has_design_characteristic**: 教程指出，自动变速器中不设离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **performs_function**: 这套液力传动装置在自动变速器上所起的作用，等同于手动变速器里的离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **has_component**: 在手动变速器上，发动机的动力经离合器送入变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **has_variant**: 液力耦合器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_variant**: 液力变矩器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_variant**: 综合式液力变矩器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_variant**: 带锁止离合器的综合式液力变矩器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **evolved_into**: 按教程给出的演变顺序，液力耦合器之后出现的是液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2.  
+- **evolved_into**: 演变顺序中，液力变矩器之后是综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2.  
+- **evolved_into**: 演变顺序的最后一环是带锁止离合器的综合式液力变矩器，它排在综合式液力变矩器之后。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2.  
+- **has_property**: 现代汽车使用的液力传动装置，就是带锁止离合器的综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_property**: 教程说明这几种液力传动装置是逐步发展而来的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **refers_to**: 术语约定：后续内容如无特殊说明，本书所说的液力变矩器都指带锁止离合器的综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_property**: 液力变矩器是自动变速器里不可缺少的核心组成部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **is_installed_between**: 液力变矩器布置在发动机与变速器之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **performs_function**: 液力变矩器能够平稳地把动力传递过去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **has_design_characteristic**: 液力变矩器允许发动机与变速器之间出现一些滑转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **performs_function**: 有了这种滑转，汽车停车时即使不脱开动力档，发动机也能维持运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **uses_medium**: 液力变矩器以油液（ATF）作为介质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **performs_function**: 液力变矩器借助油液把发动机传来的转矩传递出去并加以增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **is_bolted_to**: 液力变矩器用螺栓与发动机飞轮拧紧固定在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **is_bolted_to**: 液力变矩器也可用螺栓与发动机曲轴后端法兰拧紧固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **rotates_in_sync_with**: 由于上述固定方式，液力变矩器跟发动机同步转动，二者转速相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **has_function_set**: 教程归纳液力变矩器共有八项主要功能：自动离合器作用、自动无级变矩与变速作用、飞轮作用、减振隔振作用、发动机制动作用、过载保护作用、驱动油泵工作、实现机械连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e7, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10.  
+- **performs_function**: 发动机输出的动力经液力变矩器送入自动变速器的输入轴，此时它起的是离合器作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3.  
+- **eliminates_use_of**: 装用自动变速器的汽车因此取消了传统的膜片弹簧式离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3.  
+- **has_advantage**: 驾驶人的劳动强度因此大大减轻。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3.  
+- **performs_function**: 液力变矩器能自动进行无级变矩和无级变速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4.  
+- **varies_with**: 汽车行驶中负荷增大或减小时，液力变矩器的涡轮转矩会随之自动增大或减小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4.  
+- **has_design_characteristic**: 与此同时涡轮的转速也会跟着自动降低或者升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4.  
+- **performs_function**: 液力变矩器内部充满 ATF 时转动质量较大，完全能像传统飞轮那样让发动机运转平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5.  
+- **has_design_characteristic**: 因此，配自动变速器的发动机其飞轮质量较小，只需满足起动发动机的要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5.  
+- **has_design_characteristic**: 液力变矩器靠液力作用实现耦合传动，在锁止离合器分离时主、从动件之间没有刚性连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6.  
+- **performs_function**: 在这种情况下，液力变矩器能靠 ATF 的阻尼吸收并减小发动机的扭振。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6.  
+- **performs_function**: 它还能把这种扭振隔离，不让其传向底盘传动系统，从而使发动机和底盘传动系统的使用寿命得到提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6.  
+- **performs_function**: 汽车下长坡时，液力变矩器的耦合作用能让动力反向传到发动机，由气缸压力对滑行产生制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e7.  
+- **performs_function**: 当行驶工况突然变化造成过载时，液力变矩器对发动机有保护作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e8.  
+- **has_component**: 液力变矩器的轮毂上设有缺口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9.  
+- **has_alias**: 液力变矩器轮毂上的这个缺口又叫油泵驱动轴套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9.  
+- **drives**: 自动变速器油泵由液力变矩器轮毂上的缺口带动工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9.  
+- **performs_function**: 锁止离合器锁止时，液力变矩器可在需要时形成机械连接，把发动机动力以机械方式直接送给变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10.  
+- **has_advantage**: 这种机械连接带来的好处是燃油经济性提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10.  
+- **has_history_event**: 1905年，德国人盖尔曼·费丁格（英文名写作 Dr. Fottinger）创造出液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e11.  
+- **has_history_event**: 这种耦合器被用作蒸汽机的减速器，装在船舶上使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e11, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_history_event**: Sinclair Vickers（教程称其为英国人）在1928年把耦合器创造成功并推向实用化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_component**: 1930年在汽车上试用的那台自动变速器，其组成之一是辛普森式行星齿轮机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_component**: 这台自动变速器的另一个组成件是液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **was_trialed_by**: 1930年，British Daimler Car Corp 这家公司把该自动变速器装上汽车试用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_history_event**: 1940年，这种综合式液力变矩器开始用于汽车自动变速器，并投入批量生产。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_component**: 这里的综合式液力变矩器，其导轮安装在自由轮上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **is_mounted_on**: 该综合式液力变矩器的导轮装在自由轮上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_definition**: 液力耦合器是一种以自动变速器油液为介质来传递动力和转矩的装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_history_event**: 20世纪初，液力耦合器开始用在以蒸汽机为动力的船舶上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_history_event**: 第二次世界大战前夕，克莱斯勒公司率先把液力耦合器装到手动变速器汽车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **requires_component**: 为了在换档时让发动机与变速器彻底分离、减小齿轮冲击，液力耦合器和变速器之间还必须加设一个离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_advantage**: 这种布置下使用液力耦合器的长处是汽车起步平稳、传动系冲击载荷减小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_disadvantage**: 短处之一是驾驶人对离合器的操纵动作并没有被完全省掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_disadvantage**: 短处之二是整个传动系因此变得更重，纵向尺寸也更长。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_disadvantage**: 此外耦合器内部有液流损失，其传动效率低于只用离合器的方案。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_application_status**: 因此，教程称液力耦合器如今在汽车上已被淘汰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_component**: 泵轮是简单液力耦合器的三个基本元件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_component**: 涡轮是简单液力耦合器的三个基本元件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_component**: 壳体是简单液力耦合器的三个基本元件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_structure**: 简单的液力耦合器只含三个基本元件，其中泵轮和涡轮是两个直径相同的工作轮，另一个是壳体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_structure**: 泵轮与涡轮的外形好比一个圆环剖开的两半，各自沿直径方向布置着自中心向外辐射的叶片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 泵轮与涡轮的叶片数通常做得互不相同，为的是避免液流脉动周期性地冲击工作轮而引起振动，让耦合器工作得更平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 泵轮和涡轮大多用铝铸造，也有采用冲压、焊接工艺制造的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 两个工作轮装合后，彼此相对的端面之间留有约3～4mm的空隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_structure**: 两轮的内腔合在一起，构成圆形或者椭圆形的环状空腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **is_filled_with**: 液力耦合器的壳体内充满自动变速器油液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 壳体只有后端与油泵相连，其余部分均处于密封状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **is_connected_to**: 液力耦合器壳体的后端与油泵相连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **is_connected_to**: 液力耦合器的壳体与发动机飞轮连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **is_connected_to**: 泵轮的叶片直接连在耦合器的外壳上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_design_characteristic**: 泵轮的转速和转向都与发动机一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_name_origin**: 由于泵轮的功用如同油泵，故得名泵轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_role**: 泵轮是液力耦合器的输入元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **is_connected_to**: 位于壳体内的涡轮，其中心部分经花键与变速器的输入轴相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_role**: 涡轮是液力耦合器的输出元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **drives**: 涡轮一旦转动，就把动力输入到变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **illustrated_by**: 图3-1把液力耦合器的两个工作轮分开画出：左边一件标注涡轮，右边一件标注泵轮，两件中心都可见由中心向外辐射的叶片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e4.  
+- **has_analogy**: 教程用两只电扇来解释液力耦合器的工作原理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **is_opposed_to**: 电扇 A 与电扇 B 相对安放，两者之间隔着几厘米的距离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **is_driven_by**: 接通电扇 A 的电源后，电源断开的电扇 B 被 A 吹出的空气推动叶片而旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **realizes_mechanism**: 两只电扇借助空气完成了动力传递。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **illustrated_by**: 风扇耦合原理图分左右两幅，都画有通电的电扇 A 和未插电源的电扇 B，箭头表示 A 吹出的气流射向 B。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e3.  
+- **has_limitation**: 实际上空气密度小，靠空气不可能有效地传递动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **has_design_characteristic**: 改用自动变速器油液作传力介质后，液力耦合器的动力传递效率更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **analogous_to**: 在电扇类比中，泵轮扮演电扇 A 的角色。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **analogous_to**: 在电扇类比中，涡轮扮演电扇 B 的角色。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **analogous_to**: 在电扇类比中，自动变速器油液相当于空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **has_design_characteristic**: 泵轮与涡轮彼此间的距离非常近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **rotates_with**: 发动机运转而变速器挂在某一档时，因耦合器与飞轮相连，壳体内的自动变速器油液被泵轮带着一同旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **has_motion**: 这时的液体绕着泵轮轴线作圆周运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **has_motion**: 液体同时在离心力作用下沿泵轮叶片由内缘流向外缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **has_pressure_distribution**: 此时外缘压力较高，内缘压力较低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **is_enclosed_in**: 泵轮和涡轮封闭在同一个壳体内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **is_enclosed_in**: 涡轮和泵轮封闭在同一个壳体内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **has_flow_path**: 被甩到泵轮外缘的油液冲向涡轮外缘，再沿涡轮叶片流向涡轮内缘并返回泵轮，随后又被泵轮甩到外缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **has_flow_path**: 油液就这样先从泵轮流到涡轮，再折回泵轮，在泵轮和涡轮的叶片槽之间不断循环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **applies_torque_to**: 在循环过程中，发动机把旋转力矩施加给泵轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **gives_kinetic_energy_to**: 泵轮随即让原本静止的自动变速器油液获得动能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **transfers_kinetic_energy_to**: 油液冲击涡轮叶片时，把自己的一部分动能交给涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **drives**: 涡轮被推动后带动自动变速器输入轴转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **converts_energy**: 涡轮承担的任务，是把自动变速器油液的一部分动能转化成机械能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **rotates_with**: 发动机驱动耦合器转动时，泵轮里的油液按与泵轮相同的方向回转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7.  
+- **has_motion**: 泵轮转速升高时，离心力驱使油液沿泵轮叶片由内缘流向外缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7.  
+- **has_motion**: 泵轮转速升到一定值后，油液便从泵轮外缘向外喷出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7.  
+- **flows_into**: 从泵轮喷出的油液随即进入涡轮叶片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8.  
+- **is_subject_to_force**: 涡轮叶片一面受到油液的冲击力 Fa，一面受到反作用力 Fb。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8.  
+- **is_resultant_of**: Fc 是冲击力 Fa 与反作用力 Fb 合成的合力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1.  
+- **is_resultant_of**: 反作用力 Fb 与冲击力 Fa 合成合力 Fc。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1.  
+- **drives**: 这个合力 Fc 便是让涡轮朝泵轮相同转向旋转的推动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1.  
+- **illustrated_by**: 转矩传递示意图在标有涡轮、泵轮的两组竖线之间画出流线，流线底部同一起点引出三个力矢量：Fa 指向左下，Fb 指向右下，Fc 竖直向下，三者的终点连成一个三角形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e2.  
+- **has_flow_path**: 油液冲击涡轮叶片并释放能量之后，顺着涡轮叶片由外缘流向内缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e3.  
+- **redirects_flow_to**: 靠涡轮的曲线表面，油液被改变方向并折回泵轮的中心部位，下一个工作循环由此开始。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e3.  
+- **has_phenomenon**: 油液循环流动时会产生涡流运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_effect**: 这种涡流运动会妨碍油液的正常流动，在耦合器的中心部位尤其明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_component**: 涡轮上制作有导环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_component**: 泵轮上制作有导环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **performs_function**: 导环用来引导涡轮与泵轮之间的油液，让油液尽量通畅地流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_effect**: 导环的效果是内部损失减少，传动效率提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **converts_energy**: 泵轮一转动，发动机的机械能就被转换成油液的液体动能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5.  
+- **flows_into**: 油液高速进入涡轮并推动涡轮转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5.  
+- **converts_energy**: 液体动能又变回机械能，经自动变速器的输入轴输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5.  
+- **has_design_characteristic**: 液力耦合器的工作状况完全由其内部液体的流动决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **flows_toward**: 发动机带动泵轮时，泵轮叶片内的油液受离心力作用沿叶片外缘喷出，射向涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **has_flow_form**: 圆周流动（又称环流）是液力耦合器内部油液的流动形式之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **has_flow_form**: 循环流动（又称涡流）是液力耦合器内部油液两种流动形式中的另一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **has_alias**: 圆周流动的别名叫环流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **has_alias**: 循环流动又称涡流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **has_flow_form**: 上述两种流动形式相互复合，形成螺旋状的旋转流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **depends_on**: 泵轮与涡轮二者转速差的大小，决定着这种螺旋状旋转流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **has_direction**: 圆周流动的方向跟泵轮转向一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **is_caused_by**: 泵轮叶片作圆周运动并推动油液，由此引起圆周流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **exerts_force_on**: 遇到转速较低或者静止不动的涡轮叶片时，这股油流就把转动的作用力施加给涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **has_definition**: 所谓循环流动，是油液先从泵轮流到涡轮，再折返泵轮，在两轮叶片槽之间来回循环的油流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **occurs_only_when**: 这种循环流动只有在泵轮与涡轮转速不一致时才会出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **illustrated_by**: 油液流动示意图由三幅小图组成：左图标出涡轮和泵轮，中间一幅是没有任何文字标注的环圈轨迹，右图在一圈小环上分别标注环流与涡流。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e9.  
+- **has_design_characteristic**: 液力耦合器内部油液的这两种运动是同时发生的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10.  
+- **has_dominant_flow**: 泵轮转得快而涡轮因负荷较大转速下降时，耦合器里的油液便以循环流动占主导。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10.  
+- **has_behavior**: 载荷一旦被克服、涡轮转速上升，工作油液的圆周流动速度随之增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10.  
+- **has_characteristic**: 转矩特性是液力耦合器工作特性的主要内容之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e1.  
+- **has_characteristic**: 效率特性是液力耦合器工作特性的另一项主要内容。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e1.  
+- **is_expressed_by**: 转矩特性用变矩比来表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e2.  
+- **has_definition**: 变矩比定义为涡轮输出转矩除以泵轮输入转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e2.  
+- **has_formula**: 变矩比的表达式为 K = Mt / Mp。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e3.  
+- **formula_symbols**: 式中符号 K 代表变矩比，Mt 代表涡轮输出转矩，Mp 代表泵轮输入转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e4.  
+- **has_torque_relation**: 教程依据动量守恒定理指出，对液力耦合器而言，泵轮交给油液的转矩与油液交给涡轮的转矩相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e5.  
+- **has_value**: 因此液力耦合器的变矩比 K = 1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e5.  
+- **is_expressed_by**: 效率特性用传动效率来表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e6.  
+- **has_definition**: 传动效率定义为涡轮输出功率除以泵轮输入功率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e6.  
+- **has_formula**: 效率表达式的第一种形式为 η = Pt / Pp × 100%。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7.  
+- **has_formula**: 效率表达式的第二种形式为 η = Mt·nt / (Mp·np) × 100%（图像中写作 Mt nt 除以 Mp np，t、p 为下标）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7.  
+- **has_formula**: 效率表达式的第三种形式为 η = nt / np × 100%。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7.  
+- **formula_symbols**: 式中 Pt 代表涡轮输出功率，Pp 代表泵轮输入功率，Mt 代表涡轮输出转矩，nt 代表涡轮转速，Mp 代表泵轮输入转矩，np 代表泵轮转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e8.  
+- **has_behavior**: 发动机转速低时泵轮与涡轮的转速差很大：涡轮转速趋近于0，泵轮转速则大于或等于发动机怠速，这时的传动效率同样趋近于0。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e9.  
+- **has_behavior**: 发动机高速运转时两者转速差变小，涡轮转速趋近于泵轮转速，传动效率随之趋近于1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e10.  
+- **has_power_loss_cause**: 泵轮输入功率与涡轮输出功率之间有一个差值，它来自液流冲击、摩擦和发热所造成的功率损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11.  
+- **has_power_loss_cause**: 这些损失的主要根源，是泵轮与涡轮之间存在的相对滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11.  
+- **used_to_express**: 滑动程度通常用滑转率来表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11.  
+- **has_formula**: 滑转率的表达式为 (np − nt) / np × 100%。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e12.  
+- **formula_symbols**: 式中 np 代表泵轮转速，nt 代表涡轮转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e13.  
+- **depends_on**: 滑转率与发动机转速之间的关系极大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **depends_on**: 滑转率与涡轮负荷之间的关系极大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_effect**: 存在一定的滑转率，可以使油液产生足够的循环流动，涡轮从而能从泵轮处得到足够的能量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_optimum**: 高转速轻负荷工况下，当速比约为90%、滑转率为10% 时传动效率达到最高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_behavior**: 但涡轮负荷增加或者泵轮转速降低时，传动效率会大幅下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_behavior**: 如果需要更大的输出转矩，两轮之间的滑转率就会大幅增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_effect**: 滑转率加大后，油液作循环流动的强度增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_effect**: 循环流动增强，涡轮上得到的动能随之增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_behavior**: 涡轮上的动能增加，因而涡轮上产生的转矩增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **performs_function**: 液力耦合器允许车辆在停车时不脱开传动系，而发动机仍能维持怠速运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e15.  
+- **has_derivation_precondition**: 效率表达式由第二种形式化到第三种形式（η = nt / np × 100%），前提是涡轮输出转矩与泵轮输入转矩相等，即 Mt = Mp；这与教程对液力耦合器给出的变矩比 K = 1 相符。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **has_inferred_definition**: 教程把速比约 90% 与滑转率 10% 并列，又给出滑转率 = (np − nt) / np；据此可推得速比就是涡轮转速与泵轮转速之比 nt / np，并且速比 = 1 − 滑转率。教程本身未给速比的定义式。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **operating_characteristic**: 在液力耦合器驱动车辆行驶的情况下，涡轮的转速总是比泵轮转速低；假如泵轮与涡轮的转速相同，那么依靠油液传递动力的过程便会停止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e04.  
+- **occurs_in**: 冲击损失发生于液力耦合器传递动力的过程中：油液回流到泵轮时因涡轮叶片的反作用，流动方向变为与泵轮转向相反；油液以多种方向回跳和散射以致流动受扰动，这种现象称为冲击损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01.  
+- **causes**: 回流油液方向与泵轮转向相反使发动机运转阻力增加（图3-5）；另外油液的动能还会因摩擦转换为热量产生能量损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01.  
+- **torque_ratio_theoretical**: 理论上，液力耦合器输出转矩同输入转矩的比值是1∶1，然而输出转矩与输入转矩始终不会相等，输出转矩更不可能超出输入转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e02.  
+- **max_transmission_efficiency**: 液力耦合器最大的传动效率约为90%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e03.  
+- **efficiency_depends_on**: 液力耦合器的传动效率，同工作液的种类、泵轮与涡轮叶片的形状、汽车的载荷以及发动机的转矩都有关系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e03.  
+- **application_status**: 液力耦合器可传递发动机动力但没有增矩作用，油液流动中产生紊流和大量的热、消耗能量而降低传动效率，所以在现代汽车上已经淘汰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e03.  
+- **development_history**: 别克公司为坦克开发了液力变矩器，这是自动变速器最重要的改进；1948年，这种液力变矩器同其他部件结合起来，成为液力变速器，而最终成为了各种自动变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e05.  
+- **is_defined_as**: 作为又一种连接发动机飞轮与变速器输入轴的液力传动装置，液力变矩器同液力耦合器一样，能够平稳地把发动机动力传送到变速器，并且容许发动机与变速器之间存在少许滑转，这样在停车时即便不脱开动力档，发动机也能够维持运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e06.  
+- **comprises**: 液力变矩器同液力耦合器一样，以油液作为工作介质；不同之处则在于，它在泵轮与涡轮之间加入了双向锁止导轮，从而使来自发动机的转矩得到传递和增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e07.  
+- **mounted_on_rear_of**: 液力变矩器的安装位置与液力耦合器一样，通过螺栓固定在发动机飞轮的后端；因通过螺栓与飞轮相连接，其转速与转向都和发动机相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e07, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e01.  
+- **function**: 正因为液力变矩器的涡轮转速可在一定范围内连续变化，一定的无级变速效果才得以实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e08.  
+- **additional_function**: 液力变矩器的质量比较大，而且分布均匀，在高速旋转的时候能够保持良好的平衡、防止出现振动，同时还兼有一般发动机飞轮的作用；所以配置自动变速器的发动机，其飞轮质量比较小，只需要满足起动发动机的要求即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e08.  
+- **shock_loss_dependency**: 液力耦合器中从泵轮流出的油液推动涡轮叶片时，部分发动机转矩被消耗以补偿冲击损失；泵轮和涡轮间转速差较大或油液涡流速度加快（涡轮转速低）时明显，转速差较小（涡流速度较小、涡轮转速高）时损失较小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e01.  
+- **peak_efficiency_condition**: 泵轮与涡轮的转速近乎相同时，液力耦合器传递转矩时的效率达到最高；而两个部件的转速倘若相差很大，那么传递转矩的效率就很低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e01.  
+- **function_limitation**: 液力耦合器仅仅能把发动机的动力传递出去，却不能改变发动机的输出转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e01.  
+- **design_feature**: 液力变矩器的泵轮和涡轮，其叶片形状经过设计，能够把油液流动的扰动降到最低，并且能够以较少的损失来传递转矩，即便这两个部件的转速相差很大，也依然如此。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e02.  
+- **torque_changing_capability**: 液力变矩器多出了第三个元件，即双向锁止导轮，于是液力变矩器不仅能把发动机的动力传递出去，还可以改变发动机的输出转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e02.  
+- **developed_from**: 液力变矩器以液力耦合器为基础发展而来，目的在于使液力耦合器的性能得到改善。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e03.  
+- **comprises**: 液力变矩器除液力耦合器的泵轮、涡轮、导环和壳体以外，在涡轮和泵轮之间增加双向锁止导轮——组成包含泵轮（结构见图3-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e03.  
+- **comprises**: 液力变矩器组成包含涡轮（结构见图3-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e03.  
+- **comprises**: 液力变矩器组成包含导环（结构见图3-6，涡轮与泵轮均有导环标注）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e03.  
+- **comprises**: 液力变矩器组成包含壳体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e03.  
+- **located_between**: 双向锁止导轮位于液力变矩器的涡轮和泵轮之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e03.  
+- **is_input_element_of**: 作为液力变矩器的输入元件，泵轮被封在变矩器壳体里面，位置靠近自动变速器的那一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0061:e05.  
+- **has_feature**: 泵轮许多呈一定曲率、一定方向的叶片沿径向安装在变矩器壳体上，叶片内缘上有导环，提供一个通道以便油液顺畅流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e01.  
+- **working_principle**: 液力变矩器在发动机运转时以相同的转速、朝相同的方向旋转；泵轮叶片位于变矩器壳体上，叶片内的油液在离心力的作用下由泵轮外缘向外喷出；发动机转速升高时离心力增大，油液的喷射速度也随之升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e01.  
+- **is_output_element_of**: 作为液力变矩器的输出元件，涡轮的安装位置与泵轮相对，借助推力轴承保持着3～4mm的间隙，并且涡轮位于靠近发动机的那一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e02.  
+- **design_feature**: 涡轮里面带有叶片，其形状与泵轮的叶片相类似，但叶片的曲线方向同泵轮叶片的曲线方向相反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e02.  
+- **connected_to**: 涡轮连接着自动变速器的输入轴，并以自动变速器油液为介质，把来自泵轮的转矩传送到变速器的齿轮变速机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e02.  
+- **is_reaction_element_of**: 双向锁止导轮是液力变矩器的反应元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e03.  
+- **size_and_position**: 泵轮或涡轮直径的一半，大约就是导轮的直径；导轮处在泵轮与涡轮之间，同泵轮和涡轮之间保持一定的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e03.  
+- **fixed_to**: 组装在导轮架上的是导轮的许多叶片，它们具有一定的曲率和一定的方向；导轮架的中心部分利用花键槽同自动变速器壳体上的轴相配合，所以导轮被双向地固定于壳体上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e03.  
+- **function_analogy**: 两个电扇组成的耦合器能传递转矩但不能增大转矩；添加管道后空气从电扇B回流到电扇A、增强电扇A吹出的气流；在液力变矩器中双向锁止导轮就起到了这种空气管道的作用（图3-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e04.  
+- **torque_conversion_principle**: 油液经过涡轮之后，导轮叶片会让它重新回流到泵轮，这种回流对泵轮形成冲击，从而达到增大转矩的目的；然而在涡轮同泵轮转速差较小的时候，情况恰恰相反，起的是减矩作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e04.  
+- **operating_condition**: 车速低的情况下，由涡轮内缘流回的液体以逆时针方向冲击双向锁止导轮，被导轮叶片反射之后又以顺时针方向冲击泵轮叶片，结果是泵轮的转矩增大，推动涡轮的转矩也随之增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e04.  
+- **operating_condition**: 车速高的情况下，由涡轮内缘流回的液体以顺时针方向冲击双向锁止导轮，被导轮叶片反射之后又以逆时针方向冲击泵轮叶片，结果是泵轮的转矩减小，推动涡轮的转矩也随之减小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e04.  
+- **has_characteristic**: 液力变矩器的工作特性主要是转矩特性和效率特性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e06.  
+- **is_defined_as**: 转矩特性用变矩比来表示；变矩比是指涡轮输出转矩与泵轮输入转矩的比值，表达式 K = Mt/Mp = (Mp ± Ms)/Mp（Mt、Mp、Ms 分别为涡轮输出转矩、泵轮输入转矩、导轮反作用转矩）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0062:e06.  
+- **torque_ratio_low_speed**: 在低转速的情况下有 K = Mt/Mp = (Mp + Ms)/Mp > 1（车上的实际数值介于1.9～2.5之间），这表明液力变矩器的变矩比要大于液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e02.  
+- **torque_ratio_high_speed**: 处于高转速时有 K = Mt/Mp = (Mp - Ms)/Mp < 1，这表明液力变矩器的变矩比要小于液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e02.  
+- **is_defined_as**: 效率特性是用传动效率来表示的；所谓传动效率，指的就是涡轮输出功率同泵轮输入功率的比值，用式子表示为 η = Pt/Pp × 100%，它又等于 Mtnt/Mpnp × 100%，也等于 K(nt/np) × 100%（原文中分子与分母连写，即 Mt·nt 和 Mp·np）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e03.  
+- **efficiency_vs_coupling**: 液力变矩器低转速时 K>1、K(nt/np)>nt/np，传动效率大于液力耦合器；高转速时 K<1、K(nt/np)<nt/np，传动效率小于液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e04.  
+- **efficiency_vs_turbine_speed**: 当涡轮转速较低时液力变矩器的传动效率高于液力耦合器；当涡轮转速增加到某一数值时两者相等；当涡轮转速继续增大后液力变矩器的传动效率将小于液力耦合器，其输出转矩也随之下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e04.  
+- **application_status**: 液力变矩器可以传递发动机动力，发动机低速运转时可增大输出转矩，高速运转时却降低了输出转矩（由于采用双向锁止导轮的原因），因此这种液力变矩器不适合实际使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e05.  
+- **same_principle_as**: 就转矩的传输原理而言，综合式液力变矩器与液力变矩器是一样的；不同之处在于，导轮并非完全固定不动，而是借助单向离合器支承于导轮支撑套之上（导轮支撑套是固定不动的）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e06.  
+- **supported_via**: 综合式液力变矩器的导轮通过单向离合器支承在导轮支撑套上，导轮支撑套固定不动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e06.  
+- **function**: 离开涡轮的油液被导轮叶片截住，其方向被改变后冲向泵轮叶片的后表面，这时油液作用的方向跟泵轮的旋转方向相同，从而给泵轮施加了一个额外的助推力，以实现增大转矩的目的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0063:e06.  
+- **comprises**: 综合式液力变矩器同液力变矩器相类似，其组成同样包括泵轮、涡轮、导环、壳体以及导轮——组成包含泵轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e01.  
+- **comprises**: 综合式液力变矩器组成包含涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e01.  
+- **comprises**: 综合式液力变矩器组成包含导环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e01.  
+- **comprises**: 综合式液力变矩器组成包含壳体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e01.  
+- **comprises**: 综合式液力变矩器组成包含导轮（单向锁止导轮）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e01.  
+- **component_similarity**: 综合式液力变矩器的泵轮和涡轮的构造与液力变矩器基本相同；导轮则由双向锁止导轮变为单向锁止导轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e01.  
+- **mounted_via**: 导轮从液力变矩器的双向锁止转成单向锁止（也就是由双向锁止导轮变成单向锁止导轮），安装位置同样在泵轮与涡轮之间，并经由导轮支撑套固定在变速器壳体上（图3-8 的图内标注为『单向锁止导轮』）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e01.  
+- **flow_path**: 在综合式液力变矩器里面，工作液的流动总体上是自泵轮流向涡轮的；泵轮旋转起来之后，工作液被离心力由内缘甩向外缘，进入涡轮的外缘，在推动涡轮叶片使涡轮转动之后，工作液受叶片引导进入涡轮的中心部位，随后经由导轮回流至泵轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e02.  
+- **has_flow_type**: 像液力耦合器一样，综合式液力变矩器内的工作液流动也具有环流与涡流两种类型（图3-8）——其一为环流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e03.  
+- **has_flow_type**: 像液力耦合器一样，综合式液力变矩器内的工作液流动也具有环流与涡流两种类型（图3-8）——其二为涡流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e03.  
+- **is_defined_as**: 环流是工作液按泵轮和涡轮的转动方向流动的流动类型。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e03.  
+- **is_defined_as**: 涡流是工作液通过泵轮和涡轮叶片形成的通道进行螺旋形循环的流动类型。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e03.  
+- **flow_speed_dependency**: 两种工作液流动的速度，要视综合式液力变矩器的工作条件和泵轮与涡轮之间的转速差而定：发动机低速运转时，转速差增加，涡流速度随之增加，环流速度则减小；高速运转时，转速差减小，涡流速度随之减小，环流速度则增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e05.  
+- **torque_gain_mechanism**: 涡流是实现综合式液力变矩器转矩增大的途径，所以涡流速度升高时，工作液的动能以及转矩增大的幅度都将增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e05.  
+- **low_speed_flow_state**: 在汽车处于低速的情况下，泵轮同涡轮之间的转速差大，于泵轮和涡轮之间循环流动的工作液，涡流强度大而环流强度小；流经涡轮的液体自中间流出，变矩器中这些来自涡轮的液体将冲击到导轮叶片的前表面上（图3-9）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0064:e06.  
+- **function_at_low_speed**: 导轮处于固定不动的状态，液体因此被导轮叶片前表面所阻挡，进而形成液体反射；反射后带有方向性的液体返回到泵轮叶片上，正是这种带方向性的液体起到了帮助发动机带动泵轮转动的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e01.  
+- **torque_gain_upper_bound**: 变矩器的输出转矩之所以能够提高两倍乃至更多，靠的是流动液体作用于导轮而产生的力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e01.  
+- **max_torque_multiplier**: 转矩增大值与汽车的车速有关，它对于变矩器来说并不是一个恒定值；汽车处在起步阶段时，变矩器的转矩增大值最大，通常能够达到1.8～2.5倍，之后转矩增大值随着车速的提高而逐渐下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e01.  
+- **is_defined_as**: 转矩增大值随车速的提高而逐渐减小；涡轮与泵轮的转速比达到0.8～0.85左右的时候（也就是所谓的耦合点），变矩器的转矩增大值便变为一倍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e01.  
+- **high_speed_torque_reduction**: 随着车速渐渐提高，来自涡轮的液体的作用方向会渐渐偏离导轮叶片的前表面（图3-10），变矩器的输出转矩也相应下降；涡轮与泵轮的转速比到达耦合点时，涡轮喷射出的液体作用于导轮叶片的后表面，这些液体经导轮反射后返回泵轮，反倒成为阻碍泵轮旋转的阻力，于是就会出现输出转矩低于输入转矩的状况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e02.  
+- **inherent_characteristic**: 作用于导轮叶片前表面的液体，随着涡轮转速的升高会逐渐转向叶片的后表面，这是液力变矩器固有的特性，由变矩器的结构所决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e02.  
+- **installed_between**: 为避免汽车处于高速时出现变矩器输出转矩低于输入转矩的现象，现代汽车所用的液力变矩器，全都已经在导轮与导轮支撑套之间装上了单向离合器，这也就是综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e02.  
+- **locks**: 低速（转速差大）时作用在导轮叶片前表面的液体使导轮欲按泵轮旋转的相反方向转动，通过单向离合器锁止使导轮固定，产生增大转矩的效果（图3-11、图3-15a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e05, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e05.  
+- **releases**: 如图3-11、图3-15b所示，在高速（涡轮转速接近泵轮转速）的状态下，作用于导轮叶片后表面的液体，借助单向离合器的超越（释放）而让导轮自由旋转；倘若导轮固定，工作液的流动就会受到阻挡；这时的变矩器实际上已经成为耦合器，只能够传递力矩，作用于导轮叶片的转矩将无法增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e05, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e05.  
+- **failure_mode**: 若单向离合器失效之后的表现是在两个方向上均能自由旋转，那就说明汽车在低速时的加速性能有所减弱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e06.  
+- **failure_mode**: 若单向离合器失效后的表现是两个方向都处于锁止状态，那就表明汽车在高速时动力不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e06.  
+- **diagnosis_method**: 单向离合器属于比较容易损坏的部件，可是变矩器又是不可拆卸的总成，因而只能够依照故障现象来加以判断；变矩器中单向离合器的失效状况，也可以借助自动变速器的失速试验反映出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0065:e06.  
+- **has_type**: 常用的单向离合器有两种不同的形式：滚柱式和楔块式——其一为滚柱式（结构见图3-12）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0066:e02.  
+- **has_type**: 常用的单向离合器有两种不同的形式：滚柱式和楔块式——其二为楔块式（结构见图3-13）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0066:e02.  
+- **structure_and_principle**: 滚柱式单向离合器借助弹簧，将滚柱保持在离合器内、外座圈之间的适当位置上；外座圈内表面上有若干个凸轮状缺口，滚柱因此在弹簧力的作用下处于内座圈与缺口表面之间（图3-12）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0066:e03.  
+- **locking_condition**: 假设某一座圈被固定住，而另一个座圈沿一定方向转动，滚柱就会被楔紧于缺口滚道的狭窄端，那么旋转的座圈同样被锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0066:e03.  
+- **freewheel_condition**: 若该座圈朝相反的方向旋转，滚柱便会向缺口滚道的较宽端移动，滚柱同缺口滚道之间不存在楔紧的趋势，该座圈因而能够自由转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0066:e03.  
+- **comprises**: 楔块式单向离合器包括内外座圈和介于座圈之间的S形的金属楔块（图3-13）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0066:e04.  
+- **locking_condition**: 假设把座圈中的一个固定住，让另一个座圈朝某一方向转动，其结果便是S形楔块竖立起来，把内、外座圈的表面楔紧，于是旋转的那个座圈就被锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e01.  
+- **freewheel_condition**: 该座圈若沿相反方向转动，楔块便会倒下，内外座圈表面也就不存在被楔紧的趋势，此时该座圈便能够自由地转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e01.  
+- **comprises**: 若干滚柱或楔块被安放在单向离合器的内座圈与外座圈之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e02.  
+- **connected_to**: 单向离合器的内座圈借助键槽同导轮支撑套相连接，导轮支撑套则同变速器油泵盖相连接；由于油泵盖是被固定在变速器壳体上的，单向离合器内座圈便无法转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e02.  
+- **outer_race_connected_to**: 单向离合器的外座圈与导轮连接并同步转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e02.  
+- **flow_reversal_at_turbine_exit**: 综合式液力变矩器里面的涡轮叶片是曲线形的，能够实现最有效的转矩传递；不过由涡轮排出的工作液，其流动方向同输入的工作液流动方向相反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e03.  
+- **no_stator_consequence**: 在涡轮转速比较低或者停止转动的情况下，工作液自涡轮流回泵轮的时候，会冲到泵轮叶片的前表面上，从而阻止泵轮旋转，发动机的运转阻力也因此而增加（图3-14a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e03.  
+- **redirects_return_flow**: 工作液流动的方向能够被导轮的叶片再次反过来（图3-14b），于是工作液回流至泵轮的中心部位，从后表面推动泵轮叶片，从而促使泵轮旋转，泵轮的转矩因此而增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e03.  
+- **torque_synthesis**: 导轮能够改变由涡轮流回泵轮的工作液方向，并促使工作液去冲击泵轮叶片的后表面，所以发动机传来的转矩同涡轮回流而来的转矩合成之后再传递到涡轮；换句话讲，泵轮是把原始输入转矩增大之后才传给涡轮的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e03.  
+- **energy_conservation_constraint**: 在传递转矩的过程当中，转矩的增加靠的是涡轮转速的降低，不然的话能量守恒定律就会被破坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e03.  
+- **return_flow_direction_dependency**: 工作液从涡轮回流到导轮时的方向，取决于泵轮与涡轮之间的转速差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0067:e05.  
+- **functional_definition**: 当涡轮转速与泵轮转速之间达到规定的比例时，导轮就会朝着和泵轮相同的方向转动，这一状态被称作耦合器工作点，也叫耦合器点；在抵达耦合器工作点时，不会有转矩增大效果产生，此时综合式液力变矩器的工作情况就跟普通的液力耦合器相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e02.  
+- **speed_ratio_effect**: 涡轮的旋转速比逐渐上升，涡轮与泵轮之间的转速差便开始减小，工作液的涡流速度也开始降低，由导轮增大的转矩量随之开始减小；待速比达到规定值，流经泵轮与涡轮的工作液，其涡流速度便达到最小值，这时的转矩比大致为1∶1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e03.  
+- **coupling_region_behavior**: 由于自涡轮流出的工作液高速地冲击着导轮叶片的后表面，单向离合器便允许导轮按泵轮的旋转方向转动；也就是说，液力变矩器处于耦合器工作区时，会转变成液力耦合器，以免转矩比下降过多。导轮开始转动时所对应的转速，被称作耦合器工作点（图3-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e03.  
+- **has_operating_region**: 综合式液力变矩器的工作区域分为两个：变矩器工作区和耦合器工作区（图3-16）——其一为变矩器工作区，转矩增大仅发生于此区。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e05.  
+- **has_operating_region**: 综合式液力变矩器的工作区域分为两个：变矩器工作区和耦合器工作区（图3-16）——其二为耦合器工作区，以耦合器工作点为界限，仅有转矩传递而无转矩增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e05.  
+- **is_defined_as**: 变矩器工作区是综合式液力变矩器两个工作区域中转矩增大仅发生于此的区域。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e05.  
+- **is_defined_as**: 耦合器工作区是以耦合器工作点为界限、仅有转矩的传递而无转矩增大的工作区域。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e05.  
+- **enables**: 装有自动变速器的车辆之所以起步平稳、又不致造成发动机熄火，原因就在于它可以在变矩器工作区里获得增大了的转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e05.  
+- **torque_gain_condition**: 仅仅由于装上了导轮、工作液的流动方向被改变，综合式液力变矩器才具备了增大转矩的这种作用；而且这种增大转矩的作用也只在涡轮转速远远低于泵轮转速的时候才会发生。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e06.  
+- **coupling_region_state**: 在涡轮转速与泵轮转速彼此接近的情况下，流向导轮叶片的工作液，其方向和来自泵轮的液流方向相同，也就是说，导轮并不起到改变工作液流动方向的作用；此时单向离合器处于释放状态，导轮因而可以相对内座圈自由地转动。此时工作液循环流动的强度很弱，发动机的转矩依靠工作液的圆周流动来传递，综合式液力变矩器由此进入耦合器工作区（图3-16），而在该工作区内并不存在转矩增大的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0068:e06, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e01.  
+- **is_defined_as**: 涡轮固定不动而泵轮仍在旋转时的工况称为失速工况；失速转速是涡轮处于静止时发动机所能达到的最高转速；失速发生在汽车起步或汽车停车时。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e01.  
+- **typical_stall_speed_range**: 目前，综合式液力变矩器的失速转速大多介于2000～3000 r/min这个范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e01.  
+- **engine_power_dependency**: 一般来讲，综合式液力变矩器若与功率较低的发动机配合使用，其失速转速就高；而与功率较高的发动机配合使用时，失速转速则低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e01.  
+- **max_torque_ratio**: 若涡轮完全处于不旋转的状态（例如变速杆位于D位而车辆被制动住的时候），泵轮与涡轮之间的转速差便达到最大值，与此同时，工作液的涡流速度以及转矩增大的作用也达到最大值；也就是说，综合式液力变矩器在失速点时的转矩比最大，该数值通常处于1.7～2.5的范围之内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e02.  
+- **function**: 工作液在失速点时拥有很大的能量，用来克服车辆起步时的静止阻力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e02.  
+- **operating_process**: 发动机处于怠速状态时，其产生的转矩是最小值；在变速杆处于动力档的情况下，用制动器将车辆制动住会使涡轮固定，此时综合式液力变矩器无法克服载荷让涡轮转动；然而一旦涡轮上的载荷减小（也就是抬起制动踏板时），便能迅速地以高转矩旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e03.  
+- **operating_process**: 抬起制动踏板后，施加在涡轮上的载荷随之减小；在加速踏板被踩下的过程中，综合式液力变矩器处于变矩器工作区时的增矩作用很快显现出来，涡轮随之开始旋转，旋转时的转矩要大于发动机产生的转矩，用来克服车辆起步时的阻力，车辆开始起步。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e03.  
+- **operating_process**: 车辆速度升高时，涡轮转速会迅速地向泵轮转速靠拢，变矩比也迅速向1靠拢；在综合式液力变矩器到达耦合器工作点时，导轮便开始旋转，转矩增大的作用随之停止，此后它在耦合器工作区内工作；此时车辆速度和发动机转速成正比，呈直线上升。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e04.  
+- **operating_process**: 当车辆处于从中速到高速的行驶阶段时，综合式液力变矩器所起的作用相当于液力耦合器，涡轮几乎以同泵轮一样的转速旋转；车辆正常起步2～3s之后便会达到液力耦合器工作点，随后进入耦合区；不过，倘若在中速或者高速行驶的过程中，载荷增加使得车速下降，那么它就有可能退回到变矩区工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e04.  
+- **operating_process**: 若驾驶人在车辆行驶过程中把加速踏板放松，泵轮因同发动机相连而以怠速转速运转，涡轮则同输出轴相连、其转速与车速有关；当车速较高时，涡轮转速将会高于泵轮，并反过来带动发动机，使其转速增加，从而产生发动机制动作用；所以涡轮的转速有可能高于泵轮转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e04.  
+- **has_characteristic**: 转矩特性和效率特性是综合式液力变矩器工作特性的主要方面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0069:e05.  
+- **torque_ratio_low_speed**: 综合式液力变矩器处于低转速时，有 K = Mt/Mp = (Mp + Ms)/Mp > 1（在车上实际为1.7～2.5之间），这表明它的变矩比大于液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e01.  
+- **torque_ratio_high_speed**: 综合式液力变矩器高转速时 K = Mt/Mp = 1，说明其变矩比等于液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e01.  
+- **efficiency_vs_coupling**: 综合式液力变矩器低转速时 K>1、K(nt/np)>nt/np，传动效率大于液力耦合器；高转速时 K=1、K(nt/np)=nt/np，传动效率等于液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e02.  
+- **stall_point_efficiency**: 处于失速点时，综合式液力变矩器的泵轮在旋转而涡轮静止不动，此时涡轮所接受的转矩达到最大值，不过由于涡轮并未转动，传动效率为零。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e03.  
+- **efficiency_peak_location**: 在涡轮开始旋转的时候，传动效率便急剧上升，并且在综合式液力变矩器到达耦合点之前，传动效率就已达到最大值；过了最大效率之后，由于从涡轮流出的部分工作液被引向导轮叶片的后表面，传动效率便开始回落。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e03.  
+- **coupling_point_behavior**: 到达耦合点时，自涡轮流出的大部分工作液冲向导轮叶片的后表面，导轮于是开始转动，以免传动效率进一步下滑，综合式液力变矩器也就从此时起转变为液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e03.  
+- **operating_requirement**: 综合式液力变矩器依靠流体来传递能量，正因为如此，泵轮与涡轮之间必须存在转速差；若没有转速差，工作液便不会循环，动力传递也就无从产生。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e03.  
+- **typical_transmission_efficiency**: 工作液因摩擦与冲击而升温，由此带来能量损失以及传动效率的下降，所以对综合式液力变矩器而言，其传动效率无法达到100%，一般能达95%左右。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0070:e03.  
+- **slip_loss**: 前面三个课题的动力传递装置（耦合器、液力变矩器、综合式液力变矩器）都属于软连接机构、采用液力传递动力，泵轮与涡轮之间的转速差最少也有4%～5%，相当于泵轮与涡轮之间存在滑转现象，从而使变矩器内部工作液因摩擦产生一定能量损失，传动效率低、无法达到100%（长期以来配备自动变速器的轿车油耗高的主要症结）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e01.  
+- **purpose**: 出于提高变矩器传动效率并降低燃油消耗的目的，现代汽车所用的液力变矩器全部都是带锁止离合器的综合式液力变矩器，也就是在原来的综合式液力变矩器里加装锁止离合器，以机械的方式把泵轮和涡轮直接相连，从而使转速差问题得到解决，传动效率也因此得到提高，并尽可能地接近100%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e02.  
+- **is_component_of**: 在这种变矩器的锁止离合器内部，放置着一个能够沿轴向移动的锁止活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e03.  
+- **is_defined_as**: 变矩器泵轮和涡轮中的工作液，同锁止活塞后侧的工作液是相通的，并保持一定的油压，这种油压就叫作变矩器油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e03.  
+- **connects**: 阀体上的锁止控制阀，经由自动变速器输入轴中间的控制油道，同锁止活塞前侧的工作液相连通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e03.  
+- **controlled_by**: 速控油压或自动变速器电脑会通过锁止电磁阀，对锁止控制阀实施控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e03.  
+- **comprises**: 泵轮、涡轮、导环、壳体、单向锁止导轮和锁止离合器共同组成了带锁止离合器的综合式液力变矩器的结构——组成当中包含泵轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e04.  
+- **comprises**: 带锁止离合器的综合式液力变矩器组成包含涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e04.  
+- **comprises**: 带锁止离合器的综合式液力变矩器组成包含导环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e04.  
+- **comprises**: 带锁止离合器的综合式液力变矩器组成包含壳体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e04.  
+- **comprises**: 带锁止离合器的综合式液力变矩器组成包含单向锁止导轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e04.  
+- **comprises**: 带锁止离合器的综合式液力变矩器组成包含锁止离合器（除锁止离合器外其他元件均在课题三中讲解过）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e04.  
+- **is_defined_as**: 锁止离合器的简称是TCC，该简称属于英文缩写，对应的英文全称是 Torque Converter Clutch（图3-17）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e05.  
+- **has_type**: 锁止离合器有两种类型：一种是摩擦片同减振盘制成一体；另外一种是摩擦片同锁止活塞制成一体（图3-17中，a所示的是摩擦片同锁止活塞制成一体，b所示的是摩擦片同减振盘制成一体）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e05.  
+- **function**: 借助于锁止离合器，泵轮与涡轮得以直接相连，换句话说，发动机与自动变速器之间形成了机械连接；如此，液力变矩器处于高速比时的能量损耗得以减少，传动效率得到提高，汽车正常行驶时的燃油经济性也得到了改善，同时自动变速器油液过热的现象得以避免。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e05.  
+- **is_positioned_ahead_of**: 在带锁止离合器的综合式液力变矩器内，锁止离合器布置在涡轮的前端一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 构成锁止离合器的元件之一为锁止活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 构成锁止离合器的元件之一为减振盘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 构成锁止离合器的元件之一为涡轮传动板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **is_fastened_to**: 涡轮传动板借助铆钉被固定在涡轮壳的前端面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **is_fastened_to**: 减振盘经由减振弹簧安装到涡轮传动板上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **is_equivalent_to**: 减振盘在构造与功能两方面均等同于手动变速器中离合器从动盘上所装的减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_feature**: 锁止活塞的圆柱面上开有若干条轴向槽，借这些槽与减振盘外缘的凸起相嵌接；活塞随涡轮一同旋转，同时能够沿凸起作前后方向的移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_feature**: 锁止活塞前端面的外缘部位附着摩擦材料，其表面材质与离合器片、制动器片所用者相同，作用是实现锁止离合器的接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 图3-18 分解图中把端盖壳体标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把锁止活塞标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把减振盘标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把涡轮标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把导轮标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把推力轴承标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把泵轮标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **is_controlled_by**: 锁止离合器的动作有锁止信号阀参与控制，两阀共同起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **is_controlled_by**: 锁止离合器的动作有锁止继动阀参与控制，两阀共同起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **has_feature**: 锁止信号阀的阀芯下端承受速控油压，阀芯上端连通的油路与超速档换档阀的油路相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **operates_by**: 锁止离合器共有两种工作状态，状态的切换依靠改变液压油在变矩器内的流动方向来完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **separates_when**: 车速较低时锁止离合器进入分离状态，此刻液压油的流向由阀体内的锁止继动阀决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e4.  
+- **has_oil_flow_path**: 分离状态下加压油液先流到锁止活塞的前侧，再从活塞后侧排出并送往油冷却器；因变矩器内油液发热量大，排出的油须经冷却后才送回变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e4.  
+- **remains_disengaged**: 分离状态下活塞前后两侧油压相等，锁止活塞因此保持脱开，不与变矩器壳体发生接触。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e4.  
+- **locks_when**: 车辆以中、高速行驶（通常约60km/h）时锁止离合器进入锁止状态，此时液压油流向同样由阀体内的锁止继动阀决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e5.  
+- **has_oil_flow_path**: 锁止状态下加压油液改从锁止活塞的后侧进入，而活塞前侧处于泄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e5.  
+- **is_pressed_against**: 锁止状态下活塞被油压推动而紧贴到变矩器壳体上，与壳体连成一体同步旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e5.  
+- **results_in**: 锁止离合器接合后，由于活塞与涡轮相连且泵轮本与壳体一体，活塞贴靠壳体相当于把泵轮与涡轮连成整体，两者转速差变为零，油液不再出现涡流，变矩器内发热随之很小，流出的油无需冷却即直接流回变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e3.  
+- **locks_when**: 锁止离合器投入工作的时机与车速相关联；通常在变矩器进入耦合器工作区之后，车辆以中速到高速行驶期间实施锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e4.  
+- **has_fault_mode**: 锁止离合器是液力变矩器里最易损坏的零件；就 01M、01N 两款变速器的使用经验看，约 6～7 年、行驶 20 万 km 上下即出现锁止离合器磨损打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e5.  
+- **has_symptom**: 锁止离合器磨损打滑的典型症状：车以 60～80km/h 行驶且节气门开度较小时车身出现窜动感；开度加大后窜动消失；松开节气门再踩下时窜动重新变得明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e5.  
+- **labelled_as**: 图3-19 剖视示意图中标注出摩擦片的位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出工作液流的流向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中以“活塞”一词标注出锁止活塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出缓冲装置的位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中以“壳体”一词标注出变矩器壳体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出涡轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出泵轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出导轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **depicts**: 图3-20 剖视示意图内没有任何文字标注，仅以箭头指示锁止工况下液体的流动方向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e2.  
+- **has_failure_cause**: 使用劣质油或油液脏污属于锁止离合器磨损的主要原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e1.  
+- **has_mechanism**: 出自灰底提示段：变矩器内工作液冲击其内部元件，使一部分能量损耗并转化为摩擦热，能量损耗造成传动效率下降；工作液过热时传动效率会进一步降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e1.  
+- **requires**: 出自灰底提示段：为维持变矩器的传动效率，锁止离合器未接合时液压油必须作体外循环，也就是必须流经油冷却器冷却。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e1.  
+- **has_feature**: 早期液控液力式自动变速器的变矩器装有结构简单的离心式锁止离合器：离合器组件以内孔花键与涡轮轴相连，组件外缘布置若干块蹄铁，每块蹄铁表面都贴有摩擦材料衬片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **operates_by**: 离心式锁止离合器随涡轮转速与离心力增大，蹄铁向外甩出并与变矩器壳体内圆表面接触；发动机的一部分动力经外壳、摩擦蹄铁和离合器组件传到涡轮轴，涡轮转速很高时离合器完全锁止，液力变矩与耦合都不再起作用，变为直接机械传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **implies**: 离心式锁止离合器给出的经验信息是：锁止动作应在汽车高速状态下生效，且涡轮转速越高锁止效果越好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **resolves_limitation_of**: 液力控制式锁止离合器的出现，彻底解决了离心式离合器锁止效果完全依赖涡轮转速的问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **has_failure_cause**: 车轮制动器作用时发动机转矩会骤然增大，导致锁止活塞的摩擦材料与壳体内端面严重打滑；打滑频发既缩短锁止离合器寿命，又因油温上升、磨粒增多而影响自动变速器液压油的使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **releases_when**: 车轮制动器起作用时，处于锁止状态的锁止离合器必须迅速释放。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **couples_with**: 油冷却器设置在散热器上，液压油的热量很大一部分靠散热器中的冷却液带走，因此变矩器油温与发动机冷却液温度直接关联。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **results_in**: 锁止离合器起作用时液力变矩与耦合作用失效，叶轮间介质的剪切不复存在，油温迅速下降并连带发动机冷却液温度下降，而过低的冷却液温度会影响发动机正常使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **requires**: 因此在锁止离合器动作之前，对发动机冷却液温度加以控制是必要的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **is_implemented_by**: 上述锁止作用条件只有在电控自动变速器上、借助电子传感器的控制方式才能实现；各轿车的作用条件虽有差异，但基本条件大体一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之一：汽车的车轮制动器处于非制动状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之二：多功能开关指示变速器处于行驶档位，P 位与 N 位下不能锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之三：发动机冷却液温度不得低于规定值，通常为 50～60℃，具体数值因车型而异。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之四：发动机节气门开度不在怠速状态，且节气门位置传感器必须有最小的电压输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之五：车速必须高于 37～65km/h 的车型限值；多数自动变速器在 3 档进入锁止工况，少数则在所有档位都可进入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **has_maintenance_method**: 变矩器内部加装锁止离合器后功能扩大，但故障率与维修费用相应提高；液力变矩器属不可拆装总成，单纯总成更换的做法须改进；国内已开展先切割焊缝、经维修保养后重新焊接并做动平衡的维修方法，用以降低用户维修费用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e4.  
+- **has_fault_mode**: 出自课题导语灰底段：液力变矩器外部变形或磨损会引起漏油与运转跳动；内部单向离合器损坏或轴向间隙不良会使自动变速器运行性能变差，严重时无法运行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e1.  
+- **checked_by**: 目视检查是液力变矩器基本检查的第一项，察看外部有无损伤与裂纹、是否因油液高温而外表发蓝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e2.  
+- **has_rule**: 目视检查的处置规则：连接螺栓损坏则更换；油泵驱动轴套磨损时应仔细检查油泵并更换液力变矩器；轴套表面轻度擦痕或损伤可用细砂布磨光。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e2.  
+- **is_failure_prone_part_of**: 导轮单向离合器是液力变矩器易发生故障的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **results_in**: 单向离合器在锁止方向打滑时，导轮的变矩增矩作用消失，汽车起步或低速时的加速性能变坏，表现为低速区域发动机发闷、车速迟钝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **results_in**: 单向离合器卡住时，变矩器进入耦合区（涡轮转速接近泵轮转速、汽车中高速行驶）后导轮不能转动，从涡轮流出的工作液在导轮处受阻，使中高速动力性能变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **results_in**: 单向离合器在非锁止方向出现半卡滞时，既影响发动机动力输出，又因半卡滞摩擦生热而使变矩器油温升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **has_check_method**: 检查时用图3-21 所示专用工具固定单向离合器的内座圈，在外座圈上施加可测量的转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e4.  
+- **has_limit**: 出自灰底强调段：单向离合器在旋转方向的转矩必须小于 2.5N·m；转矩若超过 2.5N·m，说明单向离合器已经卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e4.  
+- **measured_with**: 图3-21 操作示意图中画出用扭力扳手施加转矩，并另注有自由转动、与导轮花键毂配合、拧紧工具等说明文字。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e5.  
+- **produces_indicator**: 单向离合器处于轻微卡滞阶段时导轮因摩擦而过热，在液力变矩器的驱动毂上能观察到蓝色的过热斑迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e6.  
+- **requires**: 无论单向离合器是卡滞还是打滑，处置办法都是更换整个液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e6.  
+- **has_fault_mode**: 锁止离合器发生故障时会引发多种症状：超速档下车速提升不明显，或锁止离合器振动、有噪声；打滑时容易造成液力变矩器高温；锁止不开时紧急制动会导致发动机熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e1.  
+- **has_feature**: 变矩器内锁止离合器的摩擦片与变速器内其他离合器摩擦片一样，由钢片粘结摩擦材料制成；数量一般仅一块，多的也不过两三块。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e1.  
+- **has_check_method**: 变矩器解体检查是把变矩器剖开解体后对其内部元件进行检查的方法，最为直观彻底，但必须配备专用仪器设备，因此只有专业维修组织才能实施。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e2.  
+- **measured_with**: 方法2 锁止离合器转矩能力试验：模仿实际工作情况通入气压使锁止离合器进入锁止状态，再用扭力扳手测出不打滑的最大扭转力矩；该试验需专用工具，工具可以购买。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e2.  
+- **has_check_method**: 经验分析判断法在没有专用设备及工具的情况下使用，依据一些基本现象与状况来分析锁止离合器是否存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e2.  
+- **should_separate_when**: 汽车高速行驶中紧急制动时，锁止离合器应当分离，让泵轮与涡轮脱离硬性连接，从而避免紧急制动时发动机熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **is_released_via**: 液控液力式自动变速器中，紧急制动车速降低使速控油压降低，进而令锁止继动阀动作、锁止离合器分离；若锁止继动阀或其他控制油压出问题，锁止离合器将不能及时打开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **sends_signal_to**: 驾驶电控液力式自动变速器猛踩制动时，制动踏板会带动制动开关动作，该开关随即把制动信号送给自动变速器电脑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **controls**: 自动变速器电脑接收到制动信号后，向锁止电磁阀发出指令。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **results_in**: 锁止电磁阀接到指令后动作，其动作又驱动锁止阀动作，使锁止离合器分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 液力变矩器杂音可用踩下和放松制动踏板的办法判断：轻踩踏板后杂音立刻消失、放松后又立刻出现且反复测试依旧，即可断定锁止离合器有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_failure_cause**: 杂音的成因包括：变矩器泄油使锁止压力不足，杂音由打滑引起；锁止活塞与变矩器壳体因变形接触不良而打滑；变矩器壳体端面摆动或失去动平衡，旋转时产生共振噪声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 经验判断的第一条：查看自动变速器油里有没有过多的摩擦材料碎屑，或者其他金属屑与脏物。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 经验判断之一：察看变矩器是否出现因过热而发蓝的迹象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_disposition_rule**: 若不存在磨屑、发蓝等情形且变矩器内摩擦材料没有严重磨损，该变矩器可以继续使用；若存在上述现象，则应更换变矩器或送专修厂检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 检查变矩器壳体是否偏摆时，先拆下变速器，把千分表架固定在发动机上、表针指在壳体外端面上，转动壳体一周并观察千分表的摆动量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e4.  
+- **has_limit**: 变矩器壳体的摆动量若超过 0.20mm，应更换新的液力变矩器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e4.  
+- **measured_with**: 图3-22 示出变矩器轴套偏摆量的检查：把千分表架固定在发动机上对轴套测量，图中标注有千分表与变矩器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e5.  
+- **has_check_method**: 检查变矩器轴套是否偏摆时同样先拆下变速器，把千分表固定在发动机上，在飞轮转动一周的过程中读取千分表指针的偏摆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e1.  
+- **has_limit**: 转动飞轮一整圈，如果千分表指针的摆差超过 0.03mm，可换一个安装角度重新装一遍予以校正，并在校正后的位置做好标记，保证以后仍按此位置安装；若怎么校正都不行，就更换液力变矩器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e1.  
+- **has_fault_mode**: 出自灰底强调段：所谓液力变矩器内部干涉，主要说的是导轮与涡轮之间、导轮与泵轮之间发生的干涉；一旦存在干涉，变矩器运转时就会产生噪声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e2.  
+- **has_check_method**: 检查导轮与涡轮间干涉时，把变矩器与飞轮连接侧朝下放在台架上，插入油泵总成并确保油泵驱动轴套与油泵主动齿轮接合；再把变速器输入轴插入涡轮花键，使油泵和变矩器不动，顺时针、逆时针反复转动涡轮轴；转动不顺畅或有噪声即更换液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e3.  
+- **has_check_method**: 检查导轮与泵轮间干涉时，把油泵放在台架上并将变矩器装到油泵上，旋转变矩器使油泵驱动轴套与油泵主动齿轮接合；然后固定油泵并逆时针转动变矩器，转动不顺畅或有噪声即更换液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e4.  
+- **depicts**: 图3-23 示意把变速器输入轴插入涡轮花键的操作，图中标注有变速器输入轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e8.  
+- **depicts**: 图3-23 示意插入油泵总成的操作，图中同时标注有油泵与变矩器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e8.  
+- **is_assembled_onto**: 图3-24 示意把液力变矩器安装到油泵上进行导轮与泵轮干涉检查，图中标注有变矩器与油泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e9.  
+- **has_maintenance_method**: 清洗方法一（须在专业自动变速器维修厂完成）：把变矩器壳体切成两半后清洗部件，检查磨损情况并更换磨损或断裂的部件，再将壳体焊接复原并进行动平衡测试及相关测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e5.  
+- **has_maintenance_method**: 清洗方法二：用专用清洗机清洗——变矩器装到清洗机固定架上，清洗机以加压清洗剂冲洗，其驱动装置在冲洗的同时还驱动变矩器涡轮；清洗约需 15min，可冲掉绝大多数金属颗粒。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e5.  
+- **requires**: 出自灰底强调段：自动变速器发生摩擦片烧蚀、锁止离合器或单向离合器过度磨损等严重故障后，变矩器内往往沉积大量金属碎屑，浸泡清洗无法除净，因此须更换液力变矩器；碎屑大量存在时变速器工作会产生噪声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e6.  
+- **requires**: 如果是因为变速器里的离合器或制动器片磨损，才需要检修或更换变速器，那就要格外留意变矩器内部留存的脏物。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e7.  
+- **has_consequence**: 变矩器内残留杂质若清洗不净，装车后杂质流出可能堵塞滤网并使变速器再次损坏，因此应彻底清洗液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e1.  
+- **requires**: 出自灰底注意事项：拆下变矩器时，宜先做装配标记，装回时按原来的位置安装，避免破坏动平衡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e2.  
+- **requires**: 出自灰底注意事项：更换新的液力变矩器时，一定要注意其型号与原件相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e2.  
+- **requires**: 出自灰底注意事项：变速器总成与变矩器组合时，油泵驱动轴套与油泵主动轮之间的配合键槽要对齐插好，否则紧固固定螺栓时必然造成变矩器或油泵损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e2.  
+- **depicts**: 图3-25 为液力变矩器型号示意，图中变矩器毂部印有 OCDV 代号，并有箭头指向该标记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e3.  
+- **is_defined_as**: 变矩器“无档”指动力在变矩器中的传递中断，其显著特征是在任何档位下都没有一点驱动反应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_failure_cause**: 无档原因之一是变矩器内没有工作液：变矩器的输入元件泵轮与输出元件涡轮之间没有任何机械连接，动力靠工作液传递；没有自动变速器油液就没有传递介质，动力传递无法进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_failure_cause**: 无档原因之二是涡轮与涡轮轴的连接松脱：涡轮叶片与涡轮轴为机械刚性连接，叶片与涡轮花键毂之间靠焊接，花键毂与涡轮轴之间靠花键连接；焊接处裂开或连接花键损坏，动力都无法经涡轮轴输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_failure_cause**: 无档原因之三是涡轮及涡轮轴被卡死：变矩器内出现轴承损坏等情况时，涡轮与涡轮轴容易卡死在导轮轴或其轮毂上，二者不能转动，动力也就无法输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_check_method**: 诊断变矩器无工作液时，先做手动换档试验确认符合任何档都无驱动反应的特征，再检查变速器油位是否正常、档位机构有无故障，之后才把注意力转向变矩器；具体办法之一是拆开自动变速器的冷却油管，检查是否有压力油流过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e5.  
+- **has_check_method**: 冷却油管油压判据：有油压说明变矩器内有足够的工作油液，同时说明油泵在工作（一般变矩器油液流出后就到冷却器）；无油压则有两种可能——油泵及主油路系统工作不正常、不能建立正确的油路压力，或冷却器进油管无油压且变矩器内无工作油液，此时故障原因可能是油道堵塞或控制阀体有故障等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e5.  
+- **has_check_method**: 诊断涡轮轴与涡轮叶片连接松脱时，先排除变矩器以外的故障，再检查换档机构和冷却油道油压；若变矩器内也有油液则进一步做油压测试。当主油路压力正常、进档时有相应正常变化、油质检查未见明显变质和损坏、冷态与热态均无任何反应且变速器内无异响时，才能判断故障原因可能是变矩器内涡轮轴与涡轮花键连接脱落。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e5, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e1.  
+- **has_check_method**: 涡轮轴卡死的故障现象与诊断方法不同于前两类：前两类是动力传递中断，此类是动力在传递过程中受阻。操纵变速杆换档时应能感觉到变速器接合工作时的振动感；发动机空加速正常，进档后再加速时发动机最高转速不超过失速试验时的转速；另一重要现象是挂入各行驶档后汽车像在 P 位一样被死死卡住，使劲推车既不能前进也不能后退，而进 N 位又很正常。出现这种情况应先排除自动变速器控制系统故障的可能，再对变速器解体检查；若未发现故障，则再对变矩器进行检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e2.  
+- **has_symptom**: 传动效率低、油温高的故障现象：发动机工作正常而油耗增加，变速器及变速器油液温度很高，油液很容易变质，严重时还会从加油口处冒白烟；该现象经常出现在一些老式汽车中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之一是涡轮、泵轮及导轮间的叶片间隙过大：推力轴承等磨损使叶片间隙变大，工作时一部分液流能量损失并转化为热能，使油液温度升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之二是导轮单向离合器故障：锁止方向打滑时导轮变矩增矩作用消失，起步或低速时加速性能变坏（低速区发动机发闷、车速迟钝）；单向离合器卡住时，变矩器进入耦合区后导轮不转、从涡轮流出的工作液受阻，使中高速动力性能变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之三是锁止离合器不工作或工作不良：锁止离合器一旦工作，变矩器就相当于刚性机械传动，本身不再有损失；若该锁止时锁不住，就必有一部分能量白白消耗在变矩器里，表现为传动效率偏低、油温过高、变速器过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之四是变矩器中的油液不足或冷却油管堵塞，可通过液压测试进行分析，利用压缩空气检查并清通管道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_symptom**: 液力变矩器不能进入锁止工况时，变速器也无法升入 4 档，因而车速上不去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  
+- **requires**: 发动机冷却液温度在 50～60℃以上、车速高于 37～65km/h，是变矩器进入锁止工况最重要的前提条件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  
+- **has_check_method**: 判断办法：先把车预热，在车速 80～90km/h 时轻轻踩一下制动（只需让踏板离开制动灯开关一点；这个制动开关同时也是让变矩器脱开锁止的信号开关）。锁止一旦解除，发动机负荷变小，转速应当略有上升；如果踩下后转速毫无变化，就说明变矩器并没有处于锁止状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  
+- **has_test**: 接上页的测试方法：踩下制动踏板后，若发动机转速急剧上升，说明变矩器没有进入锁止工况；转速上升缓慢，则说明已经进入锁止工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_component**: 液控自动变速器里，变矩器的锁止主要靠离心式速控阀给出的速控油压、启动锁止信号阀、由 2-3 档换档阀提供的高速档离合器或制动器工作油压（即主油压），以及启动锁止继动阀来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_component**: 电控自动变速器里，变矩器的锁止主要由锁止电磁阀和锁止继动阀负责。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 书中列出变矩器不能进入锁止工况的 11 条原因：锁止信号阀卡滞在不工作的一侧；离心式速控阀卡滞；控制阀体上、下阀体之间的速控油压滤网堵塞；2-3 档换档滑阀卡滞在不工作的一侧；锁止继动阀卡滞在不工作的一侧；锁止电磁阀失效；发动机冷却液温度传感器信号过低；自动变速器油液温度传感器信号过低或过高；自动变速器电脑损坏；节气门位置传感器输出电压过高或中断磨损；节气门拉索过紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_design_characteristic**: 液控变速器里变矩器的锁止由锁止信号阀和锁止继动阀共同控制：锁止信号阀的下端作用着速控油压，速控油压就是它的工作油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_process**: 上下阀体间的速控油压滤网堵塞，或者离心式速控阀卡滞，都会让速控油压过低：锁止信号阀在弹簧作用下停在上方，通往锁止继动阀下端的高速档离合器或制动器主油压被切断，锁止继动阀受上方弹簧作用停在下方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_state**: 这时变矩器锁止活塞后侧的油腔与来自变速器输入轴的进油道相通，锁止离合器处于分离状态；锁止信号阀若卡滞，即使速控油压够了它也不移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_process**: 2-3 档换档阀卡滞在不工作的一侧、变速器升不到 3 档时，即便锁止信号阀移到了工作的一侧，高速档的工作油压也到不了锁止继动阀的下边。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_process**: 锁止继动阀卡滞在下边时，即使它下方已有来自高速档油路的主油压，也向上移动不了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **applies_when**: 此外，锁止电磁阀的失效保护程序退出、发动机冷却液温度过低、自动变速器油温过低以及油温过高时，也都不会进入锁止工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_symptom**: 锁止力矩不足时，锁止工况下锁止活塞与变矩器壳体之间会出现滑动摩擦和高频振动。滑动摩擦的后果是：进入锁止后大约 20min，发动机散热器就会开锅；高频振动的后果是变矩器在锁止工况下一直发出“嗡嗡”的异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 原因一：锁止电磁阀密封不良——书中说大部分变矩器锁止力矩不足都是它造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 原因二：变矩器内油液过脏，使锁止离合器摩擦接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 原因三：变矩器的壳后平面端面圆跳动不小于 0.20mm（原文如此），锁止离合器摩擦环接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1.  
+- **may_cause**: 原因四：油面高度过低，造成工作油压过低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1.  
+- **has_role**: 不论是一般的液控液力式自动变速器，还是更先进的电控液力式自动变速器，本质上都属于液压机械，工作介质就是自动变速器油液，因此必须有一个油液流动的源头——自动变速器油泵（图 4-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1.  
+- **located_at**: 油泵是自动变速器的主要总成之一，一般装在液力变矩器和齿轮变速机构中间，由液力变矩器直接带动（图 4-2），转速与发动机一致；发动机一熄火，油泵也跟着停。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1.  
+- **has_function**: 油泵的作用是产生一定压力的液压油，供给液力变矩器、执行元件、控制系统和阀体，同时向变速器内部需要润滑的部件供油；它的技术状况好坏，对自动变速器的性能和使用寿命影响很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_source**: 油泵工作时输出的就是主油压；主油压经过调节后产生各种不同作用的分支油压，而这些分支油压的压力都不会超过主油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_design_characteristic**: 油泵通过集滤器从油底壳中吸取自动变速器油液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_type**: 自动变速器常用的油泵有三类：内啮合齿轮泵、转子泵和叶片泵；叶片泵里又分定量与变量两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_limit**: 自动变速器的液压系统属于低压系统，工作油压通常不超过 2MPa，所以应用最广泛的仍然是内啮合齿轮泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_component**: 这种泵又叫月牙形齿轮泵（见图 4-3），是自动变速器里用得最普遍的一种。它的主要零件有：主动齿轮（外齿）、从动齿轮（内齿）、月牙形隔板，以及泵壳和泵盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「泵壳」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「从动齿轮」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「主动齿轮」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「泵盖」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「螺栓」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_design_characteristic**: 主、从动齿轮紧密地装在泵体的内腔里，月牙形隔板把主、从动齿轮不啮合的部分分隔开，形成吸油腔和出油腔两个工作腔；主、从动齿轮都紧靠月牙形隔板，三者相互之间只有微小间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_process**: 工作原理（图 4-4）：发动机运转时，主动齿轮由液力变矩器壳体驱动做顺时针旋转（本田车系除外），从动齿轮也被主动齿轮带着做顺时针旋转。在吸油腔一侧，主从动齿轮不断退出啮合，空腔容积不断增大而形成局部真空，工作液从进油口被吸入；随着齿轮旋转，齿间的油液被带到出油腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **shown_in_figure**: 图 4-4 的工作原理图标出了月牙形隔板、主动齿轮、从动齿轮以及进油口、出油口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e2.  
+- **has_process**: 在出油腔内，主从动齿轮不断进入啮合，空腔容积不断减小而产生挤压，工作液被迫从出油口排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **has_design_characteristic**: 内啮合齿轮泵属于容积型泵：油泵的理论泵油量等于排量与转速的乘积；它的排量取决于外齿轮的齿数、模数及齿宽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **has_limitation**: 实际泵油量会小于理论泵油量，因为各密封间隙处总有一定的泄漏；泄漏量与间隙的大小和输出压力有关——间隙越大、压力越高，泄漏量就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **has_definition**: 端隙：主、从动齿轮的端面与油泵体端面之间的间隙，可用塞尺和钢板尺测量（图 4-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **has_definition**: 侧隙：从动齿轮外缘与油泵体之间的间隙，可用塞尺测量（图 4-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **has_definition**: 齿隙指的是主、从动齿轮各自与月牙形隔板之间的间隙，用塞尺量（图 4-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **has_effect**: 决定油泵使用性能的主要是上述三个工作间隙，其中齿轮端面间隙对性能的影响最大；但不论哪一处间隙，总有一定的工作液泄漏。如果因装配或磨损使工作间隙过大，泄漏量就会增加，严重时输出的工作液压力过低，影响系统正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **shown_in_figure**: 图 4-5、图 4-6、图 4-7 分别是端隙、侧隙、齿隙的测量方法示意图（在泵体上用塞尺等量具测量）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e4.  
+- **has_advantage**: 内啮合齿轮泵的特点是结构紧凑、尺寸小、自吸能力强、重量轻、噪声低、流量波动小，在自动变速器中应用最广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5.  
+- **has_component**: 转子泵见图 4-8，它是从内啮合齿轮泵演变出来的一种泵，主要零件包括内转子、外转子、泵壳和泵盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5.  
+- **has_design_characteristic**: 转子泵的内转子是外齿轮，外转子是内齿轮，内外转子不同心、有一定的偏心距；内转子的齿数一般为 6、8、9、10 等，外转子比内转子多一个齿；内转子齿数越多，出油脉动就越小；自动变速器上所用转子泵的内转子通常都是 10 个齿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5.  
+- **has_process**: 发动机运转时，内转子作为主动齿轮带动外转子，内外转子朝相同方向旋转，但外转子的转速每周比内转子慢一个齿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_design_characteristic**: 内转子的齿廓与外转子的齿廓是一对共轭曲线，它保证油泵旋转时不论内外转子转到什么位置，各齿都处于啮合状态——内转子每个齿的齿廓曲线都与外转子每个齿的齿廓曲线相接触，从而在内外转子之间形成数目与内转子齿数相同的工作腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_process**: 工作原理（图 4-9）：工作腔从进油口一侧通过时，内外转子不断退出啮合，空腔容积不断增大而形成局部真空，工作液被从进油口吸入，并随旋转被带到另一个工作腔；在那另一个工作腔内，内外转子不断进入啮合，容积不断减小而产生挤压，工作液被迫从出油口排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_design_characteristic**: 转子泵的排量取决于内转子的齿数、齿形、齿宽以及内外转子的偏心距：齿数越多，齿宽及偏心距越大，排量就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_advantage**: 转子泵的优点是结构简单、尺寸紧凑、运转平稳、噪声低、高速性能良好；缺点是流量脉动大、加工精度要求高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_component**: 叶片泵（图 4-10）由定子、转子、叶片、定位环等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2.  
+- **has_design_characteristic**: 定子固定不动，转子则由液力变矩器带着转，两者中心不重合，相距一个偏心距。定子的内表面是圆柱面；转子上开有一圈等分的径向狭槽，矩形叶片就装在这些槽里，能在槽中来回滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2.  
+- **has_process**: 工作原理：转子一转，离心力就把叶片向外抛，叶片紧贴着定子内壁，一边随转子转动一边在槽里来回滑动，于是一片片相邻的叶片之间便隔出许多工作腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_process**: 叶片沿定子内壁的轮廓滑动时，工作腔的容积不断增大和减小：容积逐渐增大的一侧形成真空，把工作液从进油口吸入；容积逐渐减小的一侧不断挤压工作液，迫使它从出油口排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_design_characteristic**: 定量叶片泵的排量取决于转子直径、转子宽度以及定子与转子之间的偏心距：转子直径越大、宽度越宽、偏心距越大，排量就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_advantage**: 定量叶片泵的优点是泵油量均匀、运转平稳、容积效率高、噪声小；但它结构复杂，对工作液的污染比较敏感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_reference**: 内啮合齿轮泵、转子泵和定量叶片泵这三种油泵的排量都固定不变，称为定量泵；其特点是泵油量随着转速的增大而成正比例增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_limitation**: 油泵排量必须够大，发动机怠速那样的低速工况下才能给变速器各处送上流量和压力都够用的油液，变速器才能正常工作。可是到了中高转速，泵出来的油远远多于实际所需，多余的大部分只能经油压调节阀流回油底壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_limitation**: 油泵泵油量越大，运转阻力也越大，因此定量泵在高转速时增加了发动机的负荷和油耗，造成一定的动力损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_purpose**: 高转速时泵油量过剩会带来动力损失；为避免这一点，现在汽车自动变速器用的叶片泵多数做成排量可以改变的变量叶片泵，福特、马自达、大宇等轿车上用的就是这种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_design_characteristic**: 变量叶片泵的定子不是固定在泵壳上，而是可以绕一个销轴做一定的摆动，以改变定子与转子之间的偏心距，也就是改变工作腔的容积，油泵的排量随之变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_component**: 变量叶片泵（图 4-11）由泵体、叶片、定位环、定位销、回位弹簧、转子和滑动定子等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3.  
+- **has_advantage**: 变量泵输出多少油，看的是自动变速器需要多少，而不是发动机转得多快，所以它比定量泵更省能量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3.  
+- **has_design_characteristic**: 泵运转时，定子处在什么位置，由定子侧面控制腔里的反馈油压决定，这股油压来自调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3.  
+- **has_process**: 工作原理见图 4-12：转速低的时候泵油量不大，调压阀会把反馈油道关小，反馈压力随之下落；回位弹簧于是把定子绕定位销朝顺时针推摆一个角度，定子与转子间的偏心距变大，排量也就上去了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_process**: 转速升高以后，泵油量和出油压力一同上升，调压阀被推开、反馈油道开大，控制腔里的反馈油压随之升高；这股油压顶住定子，让它绕定位销朝逆时针摆回，偏心距变小，排量和泵油量一并降下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「反馈油道」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「出油口」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「定位销」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「转子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「叶片」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「定位环」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「滑动定子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「回位弹簧」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「进油口」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **shown_in_figure**: 图 4-13 把两类泵的泵油曲线画在一起：定量泵那条线随发动机转速一路上升，二者成正比；变量泵则在转速高过某个点以后不再增加，稳定在刚好够维持油路压力的数值上——高转速下油泵的运转阻力因此变小，车的燃油经济性也随之改善。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e2.  
+- **has_warning**: 手动车起动系统坏了，可以推车、溜车把发动机带着转起来；自动变速器的车不能这么干（图 4-14）。因为发动机不转时油泵也不转，变速器里建立不起油压，齿轮变速机构得不到有压力的油液——就算变速杆挂在动力档，齿轮机构依然处于空档，输出轴的动力传不回发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_warning**: 开自动变速器的车，千万别挂着空档滑行，熄火后挂空档滑行更是不行。原因在于滑行时输出轴转得极快，齿轮变速机构跟着高速空转，油泵却不工作或者泵油很少，变速器里那些高速旋转的零件得不到润滑（或润滑不够），就会磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_warning**: 故障车辆被牵引时发动机不工作，油泵也不工作，变速器内没有润滑油压；若被高速或长距离牵引，各旋转部件上的保护润滑油膜就会消失，造成变速器磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_limit**: 因此拖车时的车速要控制在 50km/h 以内，而且每拖一段不得超过 50km。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_warning**: 如果变速器本身有故障或者开始严重漏油，牵引时应悬空驱动轮，或者把整车放在拖车上整体拉走。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_step**: 检修第一步：把油泵从变速器壳体上拆下来——可用专用工具拉出（图 4-15），或用惯性锤拉出（图 4-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解（图 4-17）第 1 步：拆下油泵后端轴颈上的密封环（图 4-18、图 4-19）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解第 2 步：按照对称交叉的顺序依次松开油泵螺栓，打开油泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解第 3 步：用记号笔在主动齿轮和从动齿轮上各作一个记号，然后取出主、从动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解第 4 步：拆下泵壳上的油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_warning**: 分解时注意保护泵体内的各个密封面，别碰伤；也不许拿冲子在齿轮或泵壳上打记号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 检验零件的第 1 项：拿塞尺量三个间隙——从动齿轮外缘与泵体之间的侧隙，主、从动齿轮各自与月牙形隔板之间的齿隙，以及主、从动齿轮端面与泵体端面之间的端隙；量出的数值查表 4-1，超出标准的就要换齿轮、泵壳或者油泵总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e2.  
+- **has_step**: 零件检验第 2 项：检查主动齿轮、从动齿轮和泵壳端面有无肉眼可见的磨损痕迹，如有应更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e2.  
+- **shown_in_figure**: 图 4-18 是密封环的安装位置，图 4-19 表示密封环的接口相互钩住。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e1.  
+- **has_specification_note**: 表 4-1 油泵测量标准：侧隙的标准间隙为 0.07～0.15mm，最大间隙 0.3mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2.  
+- **has_specification_note**: 表 4-1 油泵测量标准：齿隙的标准间隙为 0.11～0.14mm，最大间隙 0.3mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2.  
+- **has_specification_note**: 表 4-1 油泵测量标准：端隙的标准间隙为 0.02～0.05mm，最大间隙 0.1mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2.  
+- **has_step**: 组装之前，先用干净的煤油或汽油把油泵的全部零件洗一遍，洗完在各零件上抹少量自动变速器油，再按下面的步骤装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 1 步：在泵壳上装入新的油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 2 步：把 O 形密封圈全部换成新的，新圈上要抹自动变速器油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 3 步：按与分解时相反的顺序组装油泵各零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 4 步：按照对称交叉的顺序依次拧紧油泵螺栓，拧紧力矩为 10N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 5 步：先在油泵后端轴颈的密封环槽里抹一层凡士林，再装上新的密封环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 6 步：检查油泵的运转性能——把组装后的油泵插入变矩器中并转动油泵，油泵齿轮的转动应平顺、无异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
